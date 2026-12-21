@@ -1,0 +1,3 @@
+intervention,animals,sessions,held_out,paired_trials,behavior_s,progress_s,both_directions,neural_negative,behavior_positive,late_arm_animals,late_arm_sessions,late_arm_paired_trials,late_arm_progress_s,same_sessions_all_progress_s,late_arm_negative,MAE_s
+ALM_silencing,11,22,3905,3346,0.5962690413952507,-0.22600389920971667,10,10,11,11,22,952,-0.10130258072957923,-0.22600389920971667,8,0.5030502827969751
+bilateral_D1SPN_inhibition,6,6,1106,1018,1.5766242130800163,-0.5698533084399918,6,6,6,6,6,509,-0.5203621204034414,-0.5698533084399918,6,0.44251723872227755

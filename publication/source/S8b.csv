@@ -1,0 +1,5 @@
+label,estimate,lower,upper,unit,source
+HVC-1,0.861670600539,,,Difference in correlation,data/birds.tsv
+HVC-2,0.612294099308,,,Difference in correlation,data/birds.tsv
+HVC-3,0.745414499048,,,Difference in correlation,data/birds.tsv
+RA-1,0.908085777961,,,Difference in correlation,data/birds.tsv

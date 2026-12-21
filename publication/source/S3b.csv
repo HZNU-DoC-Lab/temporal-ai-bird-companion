@@ -1,0 +1,5 @@
+label,estimate,lower,upper,unit,source
+GRU / intact,0.395910956307,,,Standardized MAE,data/task-shuffle.tsv
+GRU / shuffle,0.526128635222,0.505997594621,0.543219302706,Standardized MAE,data/task-shuffle.tsv
+LSTM / intact,0.47053716243,,,Standardized MAE,data/task-shuffle.tsv
+LSTM / shuffle,0.597655419268,0.579779250824,0.611971184998,Standardized MAE,data/task-shuffle.tsv

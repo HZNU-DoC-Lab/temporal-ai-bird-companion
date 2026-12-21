@@ -1,0 +1,9 @@
+label,estimate,lower,upper,unit,source
+GRU / time,0.501299807089,,,Standardized MAE,data/primary.tsv
+GRU / + cue,0.474033949015,,,Standardized MAE,data/primary.tsv
+GRU / + count,0.430719353864,,,Standardized MAE,data/primary.tsv
+GRU / + both,0.395910956307,,,Standardized MAE,data/primary.tsv
+LSTM / time,0.637284973158,,,Standardized MAE,data/primary.tsv
+LSTM / + cue,0.594713637145,,,Standardized MAE,data/primary.tsv
+LSTM / + count,0.510655705655,,,Standardized MAE,data/primary.tsv
+LSTM / + both,0.47053716243,,,Standardized MAE,data/primary.tsv

@@ -1,0 +1,33 @@
+file_stem,rows,origin
+F1_groups,741,metric-errors.tsv and model-inputs.tsv. Equal-weight effective groups with average errors and measured features. Subset indicates how many models have any detection.
+F1_shuffle,4,task-shuffle.tsv. Quantiles across shuffled references.
+F2_features,4446,metric-errors.tsv. Errors averaged over nominal variants sharing an effective condition.
+F3_effects,28,effects.tsv. Exported statistics.
+F3_behaviour,11,behavior_summary.tsv. Exported statistics.
+F4_summary,20,tau-effects.tsv. Exported statistics.
+F6_GP,14,H2-decomposition.tsv. Exported statistics.
+S1_controls,10,controls.tsv. Exported statistics.
+S1_coverage,6,model-counts.tsv. Exported statistics.
+S3_tapping,5,H3-tempo.tsv. Exported statistics.
+S3_rates,12,paired.tsv. Exported statistics.
+S3_song,4,birds.tsv. Exported statistics.
+F3_cells,168,"predictions.tsv. Mean across six indices, paired by cell."
+F3_support,2,blocks.tsv. Numbers of blocks passing each screen.
+F4_cells,48,"models.tsv and rate-tau.tsv. Paired change relative to same parent at 1.0, then cell means. Blank if no estimable pair."
+F6_calibration,16,data/figures/human eeg_scores.csv and meg_scores.csv. mode and context identify scoring subsets.
+F5_MEG,24,data/figures/human/meg_duration.csv. All 24 comparisons.
+F5_behaviour,3,T5-human.csv. Aggregate study summaries.
+F4_mouse,2,T10-mouse.csv. Aggregate study summaries.
+Table_levels,5,T12-eeg-levels.csv. Aggregate study summaries.
+Table_changes,4,T8-eeg.csv. Aggregate study summaries.
+F5_times,3,"publication/EVIDENCE.md. Means in seconds, MEG paired direction counts and medians from source aggregates. Positive duration counts use meg_duration.csv."
+S3_cohorts,2,cohorts.tsv. Mouse counts are per intervention. Late trial selection is post-treatment.
+Table_native,48,"models.tsv and rate-tau.tsv. Native device evaluations alone, 59 parent models."
+Table_transfer,40,architecture.tsv. Alternative training scopes. Distinct from primary model.
+Table_mechanisms,3,all-benchmark-scores.tsv. Number of tasks with lowest complexity-adjusted score.
+Table_train,8,training-quality-all-models.tsv. Description over all 4262 runs.
+Table_tapping,6,contrast.tsv. Descriptive ST and SRTT task summaries.
+Table_songforecast,6,forecast.tsv. Separate physical-time dynamics prediction in one bird.
+Table_support,14,support_ranges.tsv. Empirical ranges by architecture.
+Table_threshold,741,"model-inputs.tsv. Largest fraction of trials with no detection across contributing models, for the stricter criterion in Table 12."
+Table_production,30,"model-inputs.tsv. Homogeneous nominal tasks with 5.0 to 5.8 s production before tempo variation, by cue probability. Five seeds per row."

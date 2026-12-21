@@ -1,0 +1,53 @@
+{
+  "schema": "birds-causal-tcn-design/1",
+  "architecture": "causal_tcn_v1",
+  "channels": 40,
+  "kernel_size": 3,
+  "dilations": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "residual": "(input+tanh(causal_conv(input)))/sqrt(2)",
+  "input_projection": "pointwise Conv1d 1to40",
+  "output": "pointwise sigmoid Linear40to1",
+  "normalization": null,
+  "dropout": 0,
+  "temporal_pooling": null,
+  "receptive_field_steps": 4095,
+  "dt_seconds": 0.01,
+  "representation": "40channels after final residual block,at every original10ms point;native evaluation crop and phase sampling",
+  "seed_policy": "Original12conditions xseeds0..4;paired rate_rnn derived_seed for training/validation/evaluation inputs;own initialized TCN parameters",
+  "conditions": {
+    "N": [
+      1,
+      4
+    ],
+    "A": [
+      0,
+      1
+    ],
+    "T": [
+      0.627,
+      1.312,
+      2.744
+    ],
+    "template": "homogeneous"
+  },
+  "first_seed": 0,
+  "original_recipe": "../config/study.yaml",
+  "budget_policy": "Unchanged full budget,AdamW,AMP,batch128/micro16,validation2048/every100,earlystop5000;diagnostic qualification distinct",
+  "metric_scope": "Original six trajectory metrics are observation-defined;no recurrence/tau perturbation claim;all directions retained",
+  "eligibility": "Reported TCN experiment: 12 task conditions at seed 0.",
+  "production_selection_change": false,
+  "protected_inputs": false,
+  "search": "One fixed architecture,not an architecture search"
+}

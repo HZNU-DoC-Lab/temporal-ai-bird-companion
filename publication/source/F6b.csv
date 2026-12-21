@@ -1,0 +1,5 @@
+label,estimate,lower,upper,unit,source
+0.8x,6.8984375,1.83522727273,8.98011363636,Percentage points,data/tau-effects.tsv
+0.9x,4.0390625,1.18465909091,4.74715909091,Percentage points,data/tau-effects.tsv
+1.1x,-5.65364583333,-6.17897727273,-2.75852272727,Percentage points,data/tau-effects.tsv
+1.2x,-9.96875,-10.875,-7.24715909091,Percentage points,data/tau-effects.tsv

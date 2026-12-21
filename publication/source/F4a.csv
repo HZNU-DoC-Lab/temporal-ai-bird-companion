@@ -1,0 +1,5 @@
+label,estimate,lower,upper,unit,source
+Mean,3.59434776782,,,Standardized MAE,data/H2-decomposition.tsv
+Duration,3.48514074842,,,Standardized MAE,data/H2-decomposition.tsv
+Demand GP,3.71266868242,,,Standardized MAE,data/H2-decomposition.tsv
+Shuffle median,3.61061140101,3.50521369349,3.77505705204,Standardized MAE,data/H2-decomposition.tsv

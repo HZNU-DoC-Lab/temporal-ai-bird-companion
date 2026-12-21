@@ -1,0 +1,4 @@
+label,estimate,lower,upper,unit,source
+1.6 s,248.641953852,172.650127809,326.770967802,Three minus one (ms),tables/T5-human.csv
+2.4 s,369.265253701,250.273485744,501.787840206,Three minus one (ms),tables/T5-human.csv
+3.6 s,429.986682855,269.353729668,592.745075933,Three minus one (ms),tables/T5-human.csv

@@ -1,0 +1,6 @@
+label,estimate,lower,upper,unit,source
+Position,9.73492825982,,,Error reduction (%),data/controls.tsv
+Tempo,13.3995538574,,,Error reduction (%),data/controls.tsv
+Fixed,15.711293679,,,Error reduction (%),data/controls.tsv
+Primary,18.81930727,,,Error reduction (%),data/controls.tsv
+Untrained,3.81371004265,,,Error reduction (%),data/controls.tsv

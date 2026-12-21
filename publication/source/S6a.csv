@@ -1,0 +1,3 @@
+label,estimate,lower,upper,unit,source
+ALM,-226.00389921,-333.69021749,-118.01182681,Change (ms),data/H4-intervention-main-table.tsv
+D1,-569.85330844,-712.546241353,-436.850189189,Change (ms),data/H4-intervention-main-table.tsv

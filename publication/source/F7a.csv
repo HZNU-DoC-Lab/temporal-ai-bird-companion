@@ -1,0 +1,12 @@
+label,estimate,lower,upper,unit,source
+HVC numeric 3,0.311591575441,0.148713539529,0.453161616158,Mean across units,frozen/matched-coverage.tsv
+HVC ordered 3,0.334512626189,0.234313144724,0.403665847148,Mean across units,frozen/matched-coverage.tsv
+GRU 2125,0.477809730329,0.0155457598779,0.835737218365,Mean across units,frozen/matched-coverage.tsv
+LSTM 2137,0.393646615522,0.00287364684226,0.853675497169,Mean across units,frozen/matched-coverage.tsv
+EEG 44,0.411542636417,0.281221143804,0.61187407298,Mean across units,frozen/matched-coverage.tsv
+DMFC 1,0.661111173156,0.661111173156,0.661111173156,Mean across units,frozen/matched-coverage.tsv
+ALM 8,0.702206524332,0.667103329975,0.740690541275,Mean across units,frozen/matched-coverage.tsv
+D1 5,0.685295834957,0.658434165823,0.704819400734,Mean across units,frozen/matched-coverage.tsv
+RA 1,0.627360228481,0.627360228481,0.627360228481,Mean across units,frozen/matched-coverage.tsv
+rate-RNN 60,0.467735625186,0,0.926875196003,Mean across units,frozen/matched-coverage.tsv
+TCN 12,0.688523844332,0.539343237181,0.811560143954,Mean across units,frozen/matched-coverage.tsv
