@@ -8,6 +8,45 @@
 
 **批量下载**　[全部图件 ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/figures.zip) · [140 份 CSV 和索引 ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/plotting-data.zip) · [文件校验清单](manifest.json)
 
+## 当前论文绘图源表
+
+[论文绘图代码与说明](visualization/README.zh-CN.md) · [32 份聚合 CSV 与索引](visualization/source/index.csv)
+
+| 源表 | CSV 下载 |
+| --- | --- |
+| F1_groups | [CSV](visualization/source/F1_groups.csv?raw=true) |
+| F1_shuffle | [CSV](visualization/source/F1_shuffle.csv?raw=true) |
+| F2_features | [CSV](visualization/source/F2_features.csv?raw=true) |
+| F3_behaviour | [CSV](visualization/source/F3_behaviour.csv?raw=true) |
+| F3_cells | [CSV](visualization/source/F3_cells.csv?raw=true) |
+| F3_effects | [CSV](visualization/source/F3_effects.csv?raw=true) |
+| F3_support | [CSV](visualization/source/F3_support.csv?raw=true) |
+| F4_cells | [CSV](visualization/source/F4_cells.csv?raw=true) |
+| F4_mouse | [CSV](visualization/source/F4_mouse.csv?raw=true) |
+| F4_summary | [CSV](visualization/source/F4_summary.csv?raw=true) |
+| F5_behaviour | [CSV](visualization/source/F5_behaviour.csv?raw=true) |
+| F5_MEG | [CSV](visualization/source/F5_MEG.csv?raw=true) |
+| F5_times | [CSV](visualization/source/F5_times.csv?raw=true) |
+| F6_calibration | [CSV](visualization/source/F6_calibration.csv?raw=true) |
+| F6_GP | [CSV](visualization/source/F6_GP.csv?raw=true) |
+| S1_controls | [CSV](visualization/source/S1_controls.csv?raw=true) |
+| S1_coverage | [CSV](visualization/source/S1_coverage.csv?raw=true) |
+| S3_cohorts | [CSV](visualization/source/S3_cohorts.csv?raw=true) |
+| S3_rates | [CSV](visualization/source/S3_rates.csv?raw=true) |
+| S3_song | [CSV](visualization/source/S3_song.csv?raw=true) |
+| S3_tapping | [CSV](visualization/source/S3_tapping.csv?raw=true) |
+| Table_changes | [CSV](visualization/source/Table_changes.csv?raw=true) |
+| Table_levels | [CSV](visualization/source/Table_levels.csv?raw=true) |
+| Table_mechanisms | [CSV](visualization/source/Table_mechanisms.csv?raw=true) |
+| Table_native | [CSV](visualization/source/Table_native.csv?raw=true) |
+| Table_production | [CSV](visualization/source/Table_production.csv?raw=true) |
+| Table_songforecast | [CSV](visualization/source/Table_songforecast.csv?raw=true) |
+| Table_support | [CSV](visualization/source/Table_support.csv?raw=true) |
+| Table_tapping | [CSV](visualization/source/Table_tapping.csv?raw=true) |
+| Table_threshold | [CSV](visualization/source/Table_threshold.csv?raw=true) |
+| Table_train | [CSV](visualization/source/Table_train.csv?raw=true) |
+| Table_transfer | [CSV](visualization/source/Table_transfer.csv?raw=true) |
+
 ## 论文图件和分图数据
 
 7 张主图、F4c 和 F5c 两张续图、13 张补图。SVG 可编辑。原图集保留原编号。

@@ -2,7 +2,7 @@
 
 [English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Data](../docs/data-availability.md)
 
-These are the data figures from the author-reviewed manuscript. Figure 1a is a separately prepared illustration reserved pending publication permission. The older publication atlas uses its own layout and numbering.
+These are the data figures from the author-reviewed manuscript. Figure 1a is a separately prepared illustration reserved pending publication permission. The older publication atlas uses its own layout and numbering. Reproduce the manuscript layout directly with the [author visualization workflow](../visualization/README.md) and its [aggregate CSV source tables](../visualization/source/index.csv).
 
 | Figure | Image | Key data inputs |
 | --- | --- | --- |

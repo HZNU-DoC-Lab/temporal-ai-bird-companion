@@ -52,6 +52,15 @@ python scripts/reproduce.py --review-dir outputs/review
 
 The CPU workflow verifies the released tables, recomputes grouped statistics and representative ridge fits, and regenerates the archival statistical-review figures and PDFs. Outputs go under the ignored outputs directory; use a fresh review directory for each run.
 
+### Reproduce the manuscript figure layout
+
+```bash
+python -m pip install -r visualization/requirements.txt
+python visualization/build.py
+```
+
+The [manuscript visualization workflow](visualization/README.md) directly regenerates 59 quantitative panels for Figures 1b–h, 2–5 and S1–S4, plus 13 supplementary tables, from the [aggregate CSVs](visualization/source/index.csv). Outputs are written to the ignored `visualization/build-statistics/`.
+
 ## Figures and analyses
 
 [Plotting workflow](reproducibility/PLOTTING.md) · [Statistical code](analysis.py)
@@ -71,7 +80,7 @@ The CPU workflow verifies the released tables, recomputes grouped statistics and
 | Route | Included | Additional inputs |
 | --- | --- | --- |
 | Main grid and representative comparisons | Model summaries, held-out feature errors, matched predictors and checks | None for the tested aggregate workflow |
-| Data figures and statistical atlas | 140 plotting CSVs and index, manuscript data-figure PNGs, archival SVG/PDF/PNG exports and plotting scripts | Figure 1a publication artwork permission; original manuscript composite layout assembled separately |
+| Data figures and statistical atlas | 140 release plotting CSVs, 32 manuscript-layout aggregate CSVs, figure PNGs, archival exports and both plotting workflows | Figure 1a publication artwork permission |
 | Recurrent and TCN methods | Selected original task, training, evaluation, geometry, mapping and calibration source and recorded settings | Compatible PyTorch environment, checkpoints, original numerical qualification records |
 | Biological analysis | Aggregate summaries, published dataset references and selected method code | Original recordings, mapping data and source preprocessing environment |
 
@@ -84,7 +93,7 @@ See the [reproduction guide](docs/reproduction.md) for the executed checks and [
 | scripts/ | Public release verification and statistical reproduction commands |
 | research/ | Grouped ridge and behavioural-covariate statistical implementation |
 | data/ and results/ | Archived numerical inputs, plotting tables and reference results |
-| paper_figures/ | Current manuscript data figures and source-table map |
+| paper_figures/ and visualization/ | Current manuscript data figures, redraw code and source-table map |
 | publication/ and figures/ | Archival statistical-review figures, tables and redraw code |
 | development/ | Selected original scientific method implementations |
 | docs/ and reproducibility/ | Methods, data access, verification and reproduction instructions |

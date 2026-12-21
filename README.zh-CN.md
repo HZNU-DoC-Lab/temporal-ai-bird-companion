@@ -52,6 +52,15 @@ python scripts/reproduce.py --review-dir outputs/review
 
 CPU 流程核验数据、重算分组统计和代表条件 Ridge 回归，并重绘统计审阅图集、生成 PDF。产物写入忽略的 outputs 目录；重复运行时选择新的审阅输出目录。
 
+### 复现论文图版
+
+```bash
+python -m pip install -r visualization/requirements.txt
+python visualization/build.py
+```
+
+[论文绘图流程](visualization/README.zh-CN.md)使用[聚合 CSV](visualization/source/index.csv)直接生成图 1b–h、图 2–5、补图 S1–S4 的 59 个定量面板及 13 张补充表。结果写入 `visualization/build-statistics/`。
+
 ## 图表与分析
 
 [绘图流程](reproducibility/PLOTTING.md) · [统计代码](analysis.py)
@@ -71,7 +80,7 @@ CPU 流程核验数据、重算分组统计和代表条件 Ridge 回归，并重
 | 路线 | 本库提供 | 其他所需输入 |
 | --- | --- | --- |
 | 主网格与代表条件 | 模型汇总、留出误差、预测器与核验 | 已验证的汇总复算无需其他输入 |
-| 数据图与图集 | 140 份 CSV、索引、论文数据图及可重绘图集 | Figure 1a 待出版许可；论文组合版式独立制作 |
+| 数据图与图集 | 140 份原发布 CSV、32 份论文图版聚合 CSV、索引及两套可重绘图集 | Figure 1a 待出版许可 |
 | 循环网络与 TCN | 原任务、训练、评价、几何等科学实现与配置 | PyTorch 环境、检查点、原数值资格资料 |
 | 生物分析 | 汇总结果、原数据来源及部分方法代码 | 原始记录、映射输入和源分析环境 |
 
@@ -82,7 +91,7 @@ CPU 流程核验数据、重算分组统计和代表条件 Ridge 回归，并重
 | scripts/ | 公开版核验和统计复现入口 |
 | research/ | 分组预测和行为协变量分析 |
 | data/、results/ | 数值输入、绘图表与参考结果 |
-| paper_figures/ | 当前论文数据图及来源映射 |
+| paper_figures/、visualization/ | 论文数据图、绘图代码及来源映射 |
 | publication/、figures/ | 统计审阅图集与重绘代码 |
 | development/ | 原科研方法实现 |
 | docs/、reproducibility/ | 数据、方法与复现说明 |
