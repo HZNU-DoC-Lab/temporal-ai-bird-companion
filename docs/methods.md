@@ -1,5 +1,7 @@
 # Methods
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
+
 ## Timing tasks and models
 
 The grid varies target count, cue probability, base interval and interval template. Trials start with three calibration pulses. The trial clock includes calibration, production and the trailing observation window. The recurrent models use 128 hidden units. The causal TCN uses a fixed 40-channel architecture with 11 residual blocks and a 4,095-sample receptive field. See the original [task and model components](../development/src/timing_geometry/simulation/) and [TCN design](../development/tcn/design.json).

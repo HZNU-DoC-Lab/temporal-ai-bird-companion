@@ -1,14 +1,31 @@
 # Temporal AI Birds｜任务结构与时间动力学
 
-**Task structure predicts temporal dynamics in artificial networks with limited transfer to neural recordings** 的论文配套代码及衍生研究结果。
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat)](#快速上手)
+[![Release](https://img.shields.io/github/v/release/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases)
+[![License](https://img.shields.io/badge/license-MIT-22863a?style=flat)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion)
+[![Stars](https://img.shields.io/github/stars/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/stargazers)
+[![Forks](https://img.shields.io/github/forks/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/forks)
 
 [English](README.md) · [复现](docs/reproduction.md) · [方法](docs/methods.md) · [数据](docs/data-availability.md) · [论文图件](paper_figures/README.md)
 
-## 研究问题
+本仓库提供以下文稿的配套代码和材料。
 
-在计时任务中，除了试次持续时间和间隔模板，计时次数和外部提示概率是否能够帮助预测网络内部活动？本研究训练 GRU 和 LSTM，比较代表条件下的 rate-RNN 和因果 TCN，并分析已有的人类和动物神经记录。
+**Task structure predicts temporal dynamics in artificial networks with limited transfer to neural recordings**
+
+[Temporal AI Birds Research Team, HZNU-DoC-Lab](CITATION.cff)
+
+## 研究概述
+
+我们研究计时次数和外部提示概率能否在时长与间隔模式之外预测神经活动。这两项特征改善了对 GRU 和 LSTM 动力学的预测。将同一映射用于神经记录时，预测误差却高于均值基线。
+
+本研究训练 GRU 和 LSTM，比较代表条件下的 rate-RNN 和因果 TCN，并分析已有的人类和动物神经记录。
 
 在已评价的 4,262 个 GRU/LSTM 模型中，主分析纳入具有完整五种子的 4,160 个模型。等价任务条件整组留出，合并拟合 Ridge 后分别评价两种架构。代表条件比较包含 12 个条件，三种循环网络使用五个种子，TCN 使用首种子。
+
+[![Figure 2](paper_figures/Figure_2.png)](paper_figures/README.md)
+
+**图 2**　不同计时任务中的模型预测。
 
 ## 主要发现
 
@@ -19,7 +36,9 @@
 
 其他结果包含 128 个 GRU/LSTM 对照位置、432 项简单机制、240 项代表模型时间常数扰动和动物补充分析。[完整统计报告](STATISTICAL_RESULTS_REPORT.md)提供分母、效应量与不确定性。
 
-## 快速开始
+## 快速上手
+
+### 环境与命令
 
 从仓库根目录使用 Python 3.12。
 
@@ -29,7 +48,23 @@ python scripts/check_release.py
 python scripts/reproduce.py --review-dir outputs/review
 ```
 
+### 预期输出
+
 CPU 流程核验数据、重算分组统计和代表条件 Ridge 回归，并重绘统计审阅图集、生成 PDF。产物写入忽略的 outputs 目录；重复运行时选择新的审阅输出目录。
+
+## 图表与分析
+
+[绘图流程](reproducibility/PLOTTING.md) · [统计代码](analysis.py)
+
+[分析指南](paper_figures/README.md) · 稿件图与[归档图册](reproducibility/PLOTTING.md)使用不同编号。图 1a 未公开。
+
+| 图号或分析 | 图件、代码或方法 | 来源 |
+| --- | --- | --- |
+| 1b-h | [Figure_1b-h.png](paper_figures/Figure_1b-h.png) | [primary.csv](data/figures/data/primary.csv) |
+| 2 | [Figure_2.png](paper_figures/Figure_2.png) | [metric-errors.csv](data/figures/data/metric-errors.csv) |
+| 3 | [Figure_3.png](paper_figures/Figure_3.png) | [predictions.csv](data/figures/data/predictions.csv) |
+| 4 | [Figure_4.png](paper_figures/Figure_4.png) | [T15-times.csv](data/figures/review/tables/T15-times.csv) |
+| 5 | [Figure_5.png](paper_figures/Figure_5.png) | [H2-decomposition.csv](data/figures/data/H2-decomposition.csv) |
 
 ## 复现范围
 
@@ -54,7 +89,7 @@ CPU 流程核验数据、重算分组统计和代表条件 Ridge 回归，并重
 
 <a id="gallery"></a>
 
-## 图表与数据
+## 数据获取
 
 - [全部 140 份绘图 CSV 与索引](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/plotting-data.zip)
 - [全部 99 个图件文件](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/figures.zip)
@@ -69,3 +104,7 @@ CPU 流程核验数据、重算分组统计和代表条件 Ridge 回归，并重
 ## 许可
 
 本项目自有软件采用 [MIT License](LICENSE)，第三方源记录及图件遵循原许可。见[第三方声明](docs/third-party-notices.md)。
+
+## 联系与反馈
+
+如有代码或复现问题，请在 [Issues](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/issues) 中附上所用版本和运行命令。

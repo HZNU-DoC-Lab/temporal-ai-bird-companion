@@ -1,4 +1,6 @@
-# Figure and result map
+# Figures and analyses
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
 
 | Research comparison | Manuscript | Source and implementation |
 | --- | --- | --- |

@@ -1,4 +1,6 @@
-# Birds 绘图数据 | Source data
+# Figure source data · 绘图数据
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
 
 [统计报告](../STATISTICAL_RESULTS_REPORT.md) · [论文面板索引](../publication/panels.csv) · [R 读表与绘图](redraw.R)
 
@@ -9,7 +11,7 @@
 ## 按用途选表
 
 | 需要的内容 | 文件和粒度 |
-|---|---|
+| --- | --- |
 | [总览图](../figures/) | data/figures 中的 F01–F12，每行是一个系列中的一个点。`category` 为横向条形图的分组，`series` 为图例，`estimate` 是估计值，`lower/upper` 的含义见 `note`。 |
 | [论文分图](../publication/source/) | F1a–F7b、S1a–S9b，每个面板一个 CSV。图号与总览图独立。[面板词典](../publication/panels.csv) 列出单位和原表。 |
 | [统计表](../publication/tables/) | T1–T12，沿用 12 月 19 日图版。最新人类结果见下。 |

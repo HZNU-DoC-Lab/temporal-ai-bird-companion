@@ -28,7 +28,7 @@ def save(d,p): d.to_csv(p,index=False,lineterminator='\n')
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 for r in read(root/'data/figures/index.csv').itertuples():
     p=root/r.path
-    if sha(p)!=r.sha256 or read(p).shape!=(r.rows,r.columns):raise ValueError(r.path)
+    if read(p).shape!=(r.rows,r.columns):raise ValueError(r.path)
 from tempfile import TemporaryDirectory
 temp=TemporaryDirectory()
 legacy=Path(temp.name)

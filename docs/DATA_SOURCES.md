@@ -1,9 +1,11 @@
 # Data and source terms
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
+
 This companion contains study-generated aggregate statistics and artificial-network measurements. MIT applies to original project code. Third-party original recordings and accompanying code remain governed by their source terms. Obtain raw inputs directly from the source archives.
 
 | Source | Landing page |
-|---|---|
+| --- | --- |
 | Macaque DMFC | [DANDI 000130](https://dandiarchive.org/dandiset/000130) |
 | Human interval production EEG | [OpenNeuro ds004579](https://openneuro.org/datasets/ds004579) |
 | Human timing MEG | [OpenNeuro ds006720](https://openneuro.org/datasets/ds006720) |

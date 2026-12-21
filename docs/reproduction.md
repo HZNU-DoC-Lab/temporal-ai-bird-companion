@@ -1,5 +1,9 @@
 # Reproduction guide
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
+
+The manuscript images and the [archival atlas](../reproducibility/PLOTTING.md) use different numbering. Figure 1a is not distributed.
+
 ## Verified CPU workflow
 
 Create a clean Python 3.12 environment. From the repository root:
@@ -31,3 +35,7 @@ Rscript reproducibility/redraw.R
 ```
 
 The Python workflow has been executed for the release. The R script is a separate reading and redraw example. See [plotting guide](../reproducibility/PLOTTING.md).
+
+## File checks
+
+The public checks use the inventory to locate required files. Archived digests describe the original snapshot. They are not compared with the working copy.

@@ -1,9 +1,11 @@
 # Current manuscript figures and source tables
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Data](../docs/data-availability.md)
+
 These are the data figures from the author-reviewed manuscript. Figure 1a is a separately prepared illustration reserved pending publication permission. The older publication atlas uses its own layout and numbering.
 
 | Figure | Image | Key data inputs |
-|---|---|---|
+| --- | --- | --- |
 | 1b–h | [PNG](Figure_1b-h.png) | [primary](../data/figures/data/primary.csv), [models](../data/figures/data/model-inputs.csv), [held-out errors](../data/figures/data/metric-errors.csv), [shuffle](../data/figures/data/task-shuffle.csv) |
 | 2 | [PNG](Figure_2.png) | [primary](../data/figures/data/primary.csv), [models](../data/figures/data/model-inputs.csv), [errors](../data/figures/data/metric-errors.csv) |
 | 3 | [PNG](Figure_3.png) | [behaviour](../data/figures/data/behavior_summary.csv), [predictions](../data/figures/data/predictions.csv), [support](../data/figures/data/support.csv), [tau](../data/figures/data/tau-effects.csv) |

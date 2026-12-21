@@ -1,11 +1,13 @@
-# Temporal AI Birds | Figure atlas
+# Figure atlas
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
 
 [Supplementary Information](Supplementary_Information.pdf) · [Panel data](panels.csv) · [Checks](checks.csv) · [Tables and methods](CONSISTENCY.md) · [Rebuild](../reproducibility/README.md)
 
 Review edition · 19 December 2026. These are new renderings from archived estimates. The original project gallery uses F01–F12. F1–F7 follow the seven paper themes. S1–S9 are indexed within this edition.
 
 | ID | Scientific comparison | Source data | Exports |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | F1 | Detecting a target and timing it accurately are distinct outcomes | [a](source/F1a.csv) · [b](source/F1b.csv) | [PDF](figures/F1.pdf) · [SVG](figures/F1.svg) · [PNG](figures/F1.png) |
 | F2 | Task information improves held-out predictions in the large grid | [a](source/F2a.csv) · [b](source/F2b.csv) | [PDF](figures/F2.pdf) · [SVG](figures/F2.svg) · [PNG](figures/F2.png) |
 | F3 | The gain depends on architecture and comparison set | [a](source/F3a.csv) · [b](source/F3b.csv) | [PDF](figures/F3.pdf) · [SVG](figures/F3.svg) · [PNG](figures/F3.png) |
