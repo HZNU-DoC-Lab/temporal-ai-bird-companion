@@ -1,0 +1,15 @@
+/private_materials/
+/outputs/
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+*.pt
+*.zip
+*.mat
+*.nwb
+*.edf
+*.nii*
+*.pem
+*.key
+.DS_Store

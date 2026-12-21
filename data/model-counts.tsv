@@ -1,0 +1,7 @@
+scope	architecture	models	seeds	cells	no_detection	excluded_incomplete_seed_set	miss_trials	trials
+all	gru	2125	5	431	670	70.0	131794	340000
+all	lstm	2137	5	430	818	32.0	150027	341920
+representative	gru	60	5	12	10		2955	9600
+representative	lstm	60	5	12	14		3276	9600
+representative	rate_rnn	60	5	12	38		6976	9600
+representative	tcn	12	1	12	0		228	1920

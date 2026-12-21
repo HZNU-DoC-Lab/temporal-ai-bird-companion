@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the companion and original datasets."
+title: "Temporal AI Birds: paper companion"
+type: software
+authors:
+  - name: "Temporal AI Birds Research Team, HZNU-DoC-Lab"
+version: "0.1.0"
+date-released: "2026-12-21"
+repository-code: "https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion"
+license: MIT

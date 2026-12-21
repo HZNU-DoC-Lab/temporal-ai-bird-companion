@@ -1,0 +1,433 @@
+cell	model	tau	eval_seed	seed	arch	N	A	seconds	method	kind	trials	empty	expected	detected	all_requested	event_fraction	trial_coverage	mean_abs_s	mean_signed_s	mean_abs_normalized
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s0	1.0	73065027	0	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__tcn__s0	1.0	73065027	0	tcn	1	0.0	0.627	reuse	tcn	160	28	160	132	132	0.825	0.825	0.04182461101390728	-0.03547523142894693	0.05438631407225677
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__gru__s0	1.0	4070468909	0	gru	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__lstm__s0	1.0	2135709737	0	lstm	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s0	1.0	712703163	0	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__tcn__s0	1.0	712703163	0	tcn	1	0.0	1.312	reuse	tcn	160	46	160	114	114	0.7125	0.7125	0.14917898417087655	-0.14558150584579854	0.08853069711263108
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__gru__s0	1.0	1771663799	0	gru	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s0	1.0	4230237002	0	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__tcn__s0	1.0	4230237002	0	tcn	1	0.0	2.744	reuse	tcn	160	33	160	127	127	0.79375	0.79375	0.18513978627004207	-0.18282156605642283	0.052146406100612656
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__tcn__s0	1.0	2349597755	0	tcn	1	1.0	0.627	reuse	tcn	160	23	160	137	137	0.85625	0.85625	0.024871665676370114	-0.01787079792655521	0.033155952681655436
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s0	1.0	3170488928	0	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__tcn__s0	1.0	3170488928	0	tcn	1	1.0	1.312	reuse	tcn	160	33	160	127	127	0.79375	0.79375	0.055760389864161305	-0.04953619292361538	0.03403190669296021
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s0	1.0	4019281943	0	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__tcn__s0	1.0	4019281943	0	tcn	1	1.0	2.744	reuse	tcn	160	37	160	123	123	0.76875	0.76875	0.12947535230591636	-0.12713587068865767	0.05505145711570424
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__lstm__s0	1.0	3661271088	0	lstm	4	0.0	0.627	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__tcn__s0	1.0	1797442620	0	tcn	4	0.0	0.627	reuse	tcn	160	8	640	538	120	0.840625	0.75	0.19002651473755444	-0.14065109139738205	0.26341291272234857
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__gru__s0	1.0	1779587015	0	gru	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__lstm__s0	1.0	250399883	0	lstm	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s0	1.0	1242599342	0	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__tcn__s0	1.0	1242599342	0	tcn	4	0.0	1.312	reuse	tcn	160	0	640	600	132	0.9375	0.825	0.4949513333050912	-0.21802226309759826	0.3618281132261615
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__lstm__s0	1.0	2313294395	0	lstm	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s0	1.0	2279588169	0	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__tcn__s0	1.0	2279588169	0	tcn	4	0.0	2.744	reuse	tcn	160	20	640	481	98	0.7515625	0.6125	0.7027091401522058	0.16271394539500833	0.2383601891689329
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__tcn__s0	1.0	2435594129	0	tcn	4	1.0	0.627	reuse	tcn	160	0	640	601	138	0.9390625	0.8625	0.09844065410427572	0.06053888675194244	0.19011633813325607
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s0	1.0	1245704277	0	rate_rnn	4	1.0	1.312	all_missing	transfer	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__tcn__s0	1.0	1245704277	0	tcn	4	1.0	1.312	reuse	tcn	160	0	640	606	130	0.946875	0.8125	0.1410853714267748	0.06880888244071391	0.12622345985532515
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__tcn__s0	1.0	1147397864	0	tcn	4	1.0	2.744	reuse	tcn	160	0	640	560	111	0.875	0.69375	0.5695513576970918	0.2849332152490001	0.201118100059611
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s1	1.0	1802965817	1	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__lstm__s1	1.0	589297333	1	lstm	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s1	1.0	1038934525	1	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__gru__s1	1.0	3822281639	1	gru	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__lstm__s1	1.0	593835418	1	lstm	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s1	1.0	2552789324	1	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s1	1.0	2761993427	1	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__gru__s1	1.0	717889742	1	gru	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s1	1.0	3415879906	1	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__lstm__s1	1.0	3628593533	1	lstm	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s1	1.0	2872668403	1	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s1	1.0	2573675263	1	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s1	1.0	2848908296	1	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s2	1.0	2365581934	2	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__gru__s2	1.0	3199588630	2	gru	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__lstm__s2	1.0	1508137808	2	lstm	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s2	1.0	426597204	2	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s2	1.0	330905484	2	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s2	1.0	3794803035	2	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s2	1.0	4044910450	2	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s2	1.0	814053840	2	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s2	1.0	546382700	2	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__gru__s2	1.0	411274585	2	gru	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__lstm__s2	1.0	3001730238	2	lstm	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s2	1.0	4230867175	2	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s2	1.0	784555910	2	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s3	1.0	3149504275	3	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s3	1.0	2489087992	3	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__gru__s3	1.0	3654382501	3	gru	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s3	1.0	2216183374	3	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s3	1.0	3119372389	3	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__gru__s3	1.0	2171341237	3	gru	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__lstm__s3	1.0	2995066812	3	lstm	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s3	1.0	995043156	3	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__gru__s3	1.0	2769226852	3	gru	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__lstm__s3	1.0	2070466439	3	lstm	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s3	1.0	1003932180	3	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s3	1.0	863625282	3	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s4	1.0	497884537	4	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__lstm__s4	1.0	4138618651	4	lstm	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s4	1.0	514263233	4	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s4	1.0	3885117634	4	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s4	1.0	1117596326	4	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__lstm__s4	1.0	880444589	4	lstm	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s4	1.0	1029959728	4	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__lstm__s4	1.0	455775397	4	lstm	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s4	1.0	1501287061	4	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s0	0.8	73065027	0	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s0	0.9	73065027	0	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s0	1.1	73065027	0	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s0	1.2	73065027	0	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s0	0.8	712703163	0	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s0	0.9	712703163	0	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s0	1.1	712703163	0	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s0	1.2	712703163	0	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s0	0.8	4230237002	0	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s0	0.9	4230237002	0	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s0	1.1	4230237002	0	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s0	1.2	4230237002	0	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s0	0.8	3170488928	0	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s0	0.9	3170488928	0	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s0	1.1	3170488928	0	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s0	1.2	3170488928	0	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s0	0.9	4019281943	0	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s0	1.1	4019281943	0	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s0	1.2	4019281943	0	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s0	0.8	1242599342	0	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s0	0.9	1242599342	0	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s0	1.1	1242599342	0	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s0	1.2	1242599342	0	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s0	0.8	2279588169	0	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s0	0.9	2279588169	0	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s0	1.1	2279588169	0	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s0	1.2	2279588169	0	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s0	0.8	1245704277	0	rate_rnn	4	1.0	1.312	all_missing	transfer	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s0	0.9	1245704277	0	rate_rnn	4	1.0	1.312	all_missing	transfer	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s0	1.1	1245704277	0	rate_rnn	4	1.0	1.312	all_missing	transfer	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s0	1.2	1245704277	0	rate_rnn	4	1.0	1.312	all_missing	transfer	160	160	640	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s1	0.8	1802965817	1	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s1	0.9	1802965817	1	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s1	1.1	1802965817	1	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s1	1.2	1802965817	1	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s1	0.8	1038934525	1	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s1	0.9	1038934525	1	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s1	1.1	1038934525	1	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s1	1.2	1038934525	1	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s1	0.8	2552789324	1	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s1	0.9	2552789324	1	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s1	1.1	2552789324	1	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s1	1.2	2552789324	1	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s1	0.9	2761993427	1	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s1	1.1	2761993427	1	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s1	1.2	2761993427	1	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s1	0.8	3415879906	1	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s1	0.9	3415879906	1	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s1	1.1	3415879906	1	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s1	1.2	3415879906	1	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s1	0.8	2872668403	1	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s1	0.9	2872668403	1	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s1	1.1	2872668403	1	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s1	1.2	2872668403	1	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s1	0.8	2573675263	1	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s1	0.9	2573675263	1	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s1	1.1	2573675263	1	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s1	1.2	2573675263	1	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s1	1.1	2848908296	1	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s1	1.2	2848908296	1	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s2	0.8	2365581934	2	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s2	0.9	2365581934	2	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s2	1.1	2365581934	2	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s2	1.2	2365581934	2	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s2	0.8	426597204	2	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s2	0.9	426597204	2	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s2	1.1	426597204	2	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s2	1.2	426597204	2	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s2	0.8	330905484	2	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s2	0.9	330905484	2	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s2	1.1	330905484	2	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s2	1.2	330905484	2	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s2	0.8	3794803035	2	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s2	0.9	3794803035	2	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s2	1.1	3794803035	2	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s2	1.2	3794803035	2	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s2	0.8	4044910450	2	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s2	0.9	4044910450	2	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s2	1.1	4044910450	2	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s2	1.2	4044910450	2	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s2	0.9	814053840	2	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s2	1.1	814053840	2	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s2	1.2	814053840	2	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s2	0.8	546382700	2	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s2	0.9	546382700	2	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s2	1.1	546382700	2	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s2	1.2	546382700	2	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s2	0.8	4230867175	2	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s2	0.9	4230867175	2	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s2	1.1	4230867175	2	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s2	1.2	4230867175	2	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s2	1.2	1801387903	2	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s2	0.8	784555910	2	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s2	1.1	784555910	2	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s2	1.2	784555910	2	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s3	0.8	3149504275	3	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s3	0.9	3149504275	3	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s3	1.1	3149504275	3	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s3	1.2	3149504275	3	rate_rnn	1	0.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s3	0.8	2489087992	3	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s3	0.9	2489087992	3	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s3	1.1	2489087992	3	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s3	1.2	2489087992	3	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s3	0.8	2216183374	3	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s3	0.9	2216183374	3	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s3	1.1	2216183374	3	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s3	1.2	2216183374	3	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s3	0.8	3119372389	3	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s3	0.9	3119372389	3	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s3	1.1	3119372389	3	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s3	1.2	3119372389	3	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s3	1.1	3485064973	3	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s3	1.2	3485064973	3	rate_rnn	1	1.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s3	0.8	995043156	3	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s3	0.9	995043156	3	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s3	1.1	995043156	3	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s3	1.2	995043156	3	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s3	0.8	1003932180	3	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s3	0.9	1003932180	3	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s3	1.1	1003932180	3	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s3	1.2	1003932180	3	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s3	0.8	863625282	3	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s3	0.9	863625282	3	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s3	1.1	863625282	3	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s3	1.2	863625282	3	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s3	1.1	3708310193	3	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s3	1.2	3708310193	3	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s4	0.8	497884537	4	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s4	0.9	497884537	4	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s4	1.1	497884537	4	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__rate_rnn__s4	1.2	497884537	4	rate_rnn	1	0.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s4	0.8	514263233	4	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s4	0.9	514263233	4	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s4	1.1	514263233	4	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__rate_rnn__s4	1.2	514263233	4	rate_rnn	1	0.0	2.744	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s4	0.8	3885117634	4	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s4	0.9	3885117634	4	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s4	1.1	3885117634	4	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s4	1.2	3885117634	4	rate_rnn	1	1.0	0.627	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s4	0.8	1117596326	4	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s4	0.9	1117596326	4	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s4	1.1	1117596326	4	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s4	1.2	1117596326	4	rate_rnn	1	1.0	1.312	all_missing	native	160	160	160	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s4	0.8	1029959728	4	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s4	0.9	1029959728	4	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s4	1.1	1029959728	4	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__rate_rnn__s4	1.2	1029959728	4	rate_rnn	4	0.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s4	0.8	1501287061	4	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s4	0.9	1501287061	4	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s4	1.1	1501287061	4	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__rate_rnn__s4	1.2	1501287061	4	rate_rnn	4	0.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s4	1.2	3983828023	4	rate_rnn	4	1.0	1.312	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s4	1.1	550055109	4	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s4	1.2	550055109	4	rate_rnn	4	1.0	2.744	all_missing	native	160	160	640	0	0	0.0	0.0			
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__gru__s0	1.0	867037601	0	gru	1	0.0	0.627	readout	native	160	1	160	159	159	0.99375	0.99375	0.05277994412740763	-0.0497080310694866	0.07342123595027193
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__lstm__s0	1.0	2824983777	0	lstm	1	0.0	0.627	readout	native	160	22	160	138	138	0.8625	0.8625	0.043861994368688935	-0.035019241711401285	0.05725560732862056
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__lstm__s0	1.0	499347284	0	lstm	1	0.0	2.744	readout	native	160	31	160	129	129	0.80625	0.80625	0.07135189872704245	-0.06418504637134041	0.020507890008345433
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__gru__s0	1.0	3349049037	0	gru	1	1.0	0.627	readout	native	160	36	160	124	124	0.775	0.775	0.06134125786332378	-0.05756348770552428	0.0831171674425037
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__lstm__s0	1.0	539619591	0	lstm	1	1.0	0.627	readout	native	160	29	160	131	131	0.81875	0.81875	0.15922862531516147	-0.15342128953590234	0.20673724209807434
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s0	1.0	2349597755	0	rate_rnn	1	1.0	0.627	readout	native	160	86	160	74	74	0.4625	0.4625	0.008686502562768886	-0.003719608300604174	0.013308283162481916
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__gru__s0	1.0	153360360	0	gru	1	1.0	1.312	readout	native	160	33	160	127	127	0.79375	0.79375	0.17326780736983674	-0.16634875045751019	0.10702227669670546
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__lstm__s0	1.0	1746914960	0	lstm	1	1.0	1.312	readout	native	160	24	160	136	136	0.85	0.85	0.09402607384164753	-0.08764541774735271	0.05805336643504247
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__gru__s0	1.0	2441310696	0	gru	1	1.0	2.744	readout	native	160	60	160	100	100	0.625	0.625	0.00887199113105182	-0.0010380626384181202	0.0033968473703570932
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__lstm__s0	1.0	2561522800	0	lstm	1	1.0	2.744	readout	native	160	41	160	119	119	0.74375	0.74375	0.1799736295985773	-0.16945419914887952	0.055533534903363664
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__gru__s0	1.0	38762751	0	gru	4	0.0	0.627	readout	native	160	0	640	615	136	0.9609375	0.85	0.1138813584329065	-0.07826418399889323	0.15777892038372068
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s0	1.0	1797442620	0	rate_rnn	4	0.0	0.627	readout	native	160	0	640	575	125	0.8984375	0.78125	0.16220997472373763	-0.017646823563848845	0.2649156618618596
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__gru__s0	1.0	1076682531	0	gru	4	0.0	2.744	readout	native	160	33	640	127	0	0.1984375	0.0	0.5373522960176845	-0.10281763521690748	0.20697160392471578
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__gru__s0	1.0	148589619	0	gru	4	1.0	0.627	readout	native	160	0	640	602	137	0.940625	0.85625	0.1380741864950691	-0.04220974375659364	0.21604408862231717
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__lstm__s0	1.0	2218717919	0	lstm	4	1.0	0.627	readout	native	160	3	640	558	123	0.871875	0.76875	0.12970187254888496	0.000890763737593617	0.21642593972878454
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s0	1.0	2435594129	0	rate_rnn	4	1.0	0.627	readout	native	160	0	640	552	110	0.8625	0.6875	0.1575953487313972	0.08431282006503922	0.28917407700567566
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__gru__s0	1.0	135120764	0	gru	4	1.0	1.312	readout	native	160	0	640	622	142	0.971875	0.8875	0.34055071661712355	0.0031332231628819524	0.26997199167246366
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__lstm__s0	1.0	3564987315	0	lstm	4	1.0	1.312	readout	native	160	10	640	468	103	0.73125	0.64375	0.30349692913180426	0.18292922284595126	0.24119369522126569
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__gru__s0	1.0	3010219371	0	gru	4	1.0	2.744	readout	native	160	31	640	505	124	0.7890625	0.775	0.24057545377708023	-0.14453275232985707	0.07569481194628173
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__lstm__s0	1.0	1496566637	0	lstm	4	1.0	2.744	readout	native	160	19	640	529	123	0.8265625	0.76875	0.5085895350411684	-0.12009815884766867	0.17301423671072289
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s0	1.0	1147397864	0	rate_rnn	4	1.0	2.744	readout	native	160	60	640	258	41	0.403125	0.25625	1.209405292287359	1.1370185034540552	0.4286355773386447
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__gru__s1	1.0	4181420019	1	gru	1	0.0	0.627	readout	native	160	42	160	118	118	0.7375	0.7375	0.06874342185831404	-0.05414922100528991	0.09487436804222643
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__lstm__s1	1.0	787232391	1	lstm	1	0.0	0.627	readout	native	160	11	160	149	149	0.93125	0.93125	0.13936671382056096	-0.11764050763357546	0.1855314764674062
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__gru__s1	1.0	2229230973	1	gru	1	0.0	1.312	readout	native	160	44	160	116	116	0.725	0.725	0.09571252572647003	-0.08698527703497559	0.06168235955542825
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__gru__s1	1.0	1993692687	1	gru	1	1.0	0.627	readout	native	160	22	160	138	138	0.8625	0.8625	0.04429939652612401	-0.04074699048993506	0.05444672952832928
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__lstm__s1	1.0	329797134	1	lstm	1	1.0	0.627	readout	native	160	45	160	115	115	0.71875	0.71875	0.07770081775950823	-0.07182219270820112	0.1060974012761093
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s1	1.0	2687213740	1	rate_rnn	1	1.0	0.627	readout	native	160	39	160	121	121	0.75625	0.75625	0.01524832098932569	-0.01087441879253062	0.02134620873234791
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__gru__s1	1.0	1236237441	1	gru	1	1.0	1.312	readout	native	160	33	160	127	127	0.79375	0.79375	0.16168089535131272	-0.15797146336246856	0.10076252137379241
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__lstm__s1	1.0	4203228529	1	lstm	1	1.0	1.312	readout	native	160	27	160	133	133	0.83125	0.83125	0.11488765412618511	-0.11110060784706666	0.06800803341851805
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s1	1.0	3129074012	1	rate_rnn	1	1.0	1.312	readout	native	160	35	160	125	125	0.78125	0.78125	0.08755842671904773	-0.08467025260848089	0.051517432460581894
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__gru__s1	1.0	3057503354	1	gru	1	1.0	2.744	readout	native	160	32	160	128	128	0.8	0.8	0.37490813843520054	-0.36799349142208176	0.10965282908084223
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__lstm__s1	1.0	3879835739	1	lstm	1	1.0	2.744	readout	native	160	62	160	98	98	0.6125	0.6125	0.1745806684052257	-0.15306158632055178	0.05502048754199948
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__gru__s1	1.0	1565041350	1	gru	4	0.0	0.627	readout	native	160	0	640	636	156	0.99375	0.975	0.08338588497434349	-0.07219008591230296	0.15091894125916736
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__lstm__s1	1.0	2816485074	1	lstm	4	0.0	0.627	readout	native	160	14	640	531	127	0.8296875	0.79375	0.06526455595303012	0.026403716076281704	0.12007832850418862
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s1	1.0	2842012571	1	rate_rnn	4	0.0	0.627	readout	native	160	0	640	567	122	0.8859375	0.7625	0.16843630193363607	0.012040171052725254	0.2867809005381602
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__lstm__s1	1.0	306266857	1	lstm	4	0.0	1.312	readout	native	160	0	640	562	125	0.878125	0.78125	0.3836816590403391	-0.04085096994849471	0.3014510331048792
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__gru__s1	1.0	2291178836	1	gru	4	0.0	2.744	readout	native	160	29	640	139	0	0.2171875	0.0	0.09991008453224319	0.08057278525998778	0.04797705180045149
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__gru__s1	1.0	536581900	1	gru	4	1.0	0.627	readout	native	160	24	640	520	127	0.8125	0.79375	0.0635807166209326	-0.03815773562950668	0.08903036002908457
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__lstm__s1	1.0	115027112	1	lstm	4	1.0	0.627	readout	native	160	0	640	575	127	0.8984375	0.79375	0.19515161519439309	-0.008513175102815887	0.3276036500034533
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s1	1.0	42558951	1	rate_rnn	4	1.0	0.627	readout	native	160	0	640	569	124	0.8890625	0.775	0.1631282677075126	-0.03810470242838651	0.2554112567819197
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__gru__s1	1.0	1981543916	1	gru	4	1.0	1.312	readout	native	160	0	640	572	125	0.89375	0.78125	0.24722437740700667	0.12048719911086593	0.22337382649135273
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__lstm__s1	1.0	2175221261	1	lstm	4	1.0	1.312	readout	native	160	27	640	528	131	0.825	0.81875	0.19401865288893866	-0.18118380193818487	0.11951741798775246
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__gru__s1	1.0	2351784780	1	gru	4	1.0	2.744	readout	native	160	17	640	534	126	0.834375	0.7875	0.21958920003137475	0.16490019186968244	0.09403751633721176
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__lstm__s1	1.0	3163168218	1	lstm	4	1.0	2.744	readout	native	160	0	640	543	101	0.8484375	0.63125	1.200200800930868	0.17592878444313814	0.4536886244622674
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__gru__s2	1.0	2442461332	2	gru	1	0.0	0.627	readout	native	160	24	160	136	136	0.85	0.85	0.04618639681005674	-0.038459388386332824	0.06484758873479818
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__lstm__s2	1.0	3762595885	2	lstm	1	0.0	0.627	readout	native	160	46	160	114	114	0.7125	0.7125	0.009393936933561846	0.005973730697675986	0.01716244022811362
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__gru__s2	1.0	489190365	2	gru	1	0.0	2.744	readout	native	160	65	160	95	95	0.59375	0.59375	0.11725850478377929	-0.10973343550223898	0.03601616067087091
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__lstm__s2	1.0	3133642341	2	lstm	1	0.0	2.744	readout	native	160	44	160	116	116	0.725	0.725	0.05141521687663471	-0.04044361957900343	0.014534113734294918
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__gru__s2	1.0	1102451877	2	gru	1	1.0	0.627	readout	native	160	24	160	136	136	0.85	0.85	0.05077337528925803	-0.046732359994391605	0.0639435354314131
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__lstm__s2	1.0	2695586318	2	lstm	1	1.0	0.627	readout	native	160	55	160	105	105	0.65625	0.65625	0.06374797338257222	-0.05872081662277276	0.08435588371285364
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__gru__s2	1.0	1517449973	2	gru	1	1.0	1.312	readout	native	160	27	160	133	133	0.83125	0.83125	0.19882934796028204	-0.19353348588978714	0.12029282302791643
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__lstm__s2	1.0	1276000495	2	lstm	1	1.0	1.312	readout	native	160	27	160	133	133	0.83125	0.83125	0.16991740089381055	-0.1640721823651629	0.10449197525905445
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__gru__s2	1.0	3550839071	2	gru	1	1.0	2.744	readout	native	160	43	160	117	117	0.73125	0.73125	0.19183278716724164	-0.1726555559419672	0.058089281248160936
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__lstm__s2	1.0	3708924778	2	lstm	1	1.0	2.744	readout	native	160	31	160	129	129	0.80625	0.80625	0.3153440253577111	-0.30407152420317063	0.09194973862014152
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__gru__s2	1.0	3917297155	2	gru	4	0.0	0.627	readout	native	160	0	640	544	127	0.85	0.79375	0.08538041845276381	0.045946093674842876	0.16299542430859415
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__lstm__s2	1.0	3765080744	2	lstm	4	0.0	0.627	readout	native	160	0	640	609	129	0.9515625	0.80625	0.07081360738358575	-0.011609196606161045	0.11290044720579472
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s2	1.0	3339896072	2	rate_rnn	4	0.0	0.627	readout	native	160	0	640	560	111	0.875	0.69375	0.2224176728088918	0.035827382021337076	0.37313652870146014
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__gru__s2	1.0	2849658167	2	gru	4	0.0	1.312	readout	native	160	0	640	173	0	0.2703125	0.0	0.024155264142107422	0.022301954990667536	0.022628669515235213
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__lstm__s2	1.0	2609854471	2	lstm	4	0.0	1.312	readout	native	160	0	640	596	118	0.93125	0.7375	0.21488435547696647	-0.021909321888088293	0.14679916835641346
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__gru__s2	1.0	3898673847	2	gru	4	1.0	0.627	readout	native	160	9	640	546	131	0.853125	0.81875	0.20360137834978412	-0.11658201239330934	0.2976332324666443
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__lstm__s2	1.0	3068140123	2	lstm	4	1.0	0.627	readout	native	160	2	640	559	126	0.8734375	0.7875	0.1556786629258192	-0.0019113325452653263	0.26308396568166886
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s2	1.0	2444801679	2	rate_rnn	4	1.0	0.627	readout	native	160	3	640	549	118	0.8578125	0.7375	0.1709925762270581	0.009573620505757899	0.2877547165335415
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__gru__s2	1.0	2508744765	2	gru	4	1.0	1.312	readout	native	160	0	640	561	127	0.8765625	0.79375	0.13868838183708643	0.10348620463441802	0.13249382210271665
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__lstm__s2	1.0	2241066006	2	lstm	4	1.0	1.312	readout	native	160	0	640	580	130	0.90625	0.8125	0.21795370756307997	0.1449787781056943	0.20393534525688342
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s2	1.0	1801387903	2	rate_rnn	4	1.0	1.312	readout	native	160	0	640	640	160	1.0	1.0	0.5806810118570038	-0.5749850231766206	0.45433143266650333
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__gru__s2	1.0	2122027778	2	gru	4	1.0	2.744	readout	native	160	30	640	454	87	0.709375	0.54375	1.3391952582569466	0.5900338428199222	0.42354776557992985
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__lstm__s2	1.0	3214353790	2	lstm	4	1.0	2.744	readout	native	160	34	640	438	83	0.684375	0.51875	0.769950742839298	0.14804731635781246	0.24895945384620027
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__gru__s3	1.0	1703048307	3	gru	1	0.0	0.627	readout	native	160	11	160	149	149	0.93125	0.93125	0.020199693799405824	-0.005820747175563714	0.03002977239502901
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__lstm__s3	1.0	2037437439	3	lstm	1	0.0	0.627	readout	native	160	2	160	158	158	0.9875	0.9875	0.04579953218034215	-0.039228144243260536	0.0620182894529323
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__gru__s3	1.0	572617933	3	gru	1	0.0	1.312	readout	native	160	48	160	112	112	0.7	0.7	0.008603065274596653	0.002515688426551358	0.006635624285311497
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__lstm__s3	1.0	3998089479	3	lstm	1	0.0	1.312	readout	native	160	13	160	147	147	0.91875	0.91875	0.015252478643122316	-0.006900950261363251	0.011901001604952803
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__lstm__s3	1.0	3216285923	3	lstm	1	0.0	2.744	readout	native	160	33	160	127	127	0.79375	0.79375	0.061755142217967955	-0.0586998723837788	0.01802229686437545
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__gru__s3	1.0	2796398509	3	gru	1	1.0	0.627	readout	native	160	32	160	128	128	0.8	0.8	0.010066484676787814	-0.007931827417850392	0.01324588878858687
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__lstm__s3	1.0	3402736459	3	lstm	1	1.0	0.627	readout	native	160	31	160	129	129	0.80625	0.80625	0.022492765047392387	-0.0202172922284865	0.028844484977530175
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s3	1.0	4006146905	3	rate_rnn	1	1.0	0.627	readout	native	160	62	160	98	98	0.6125	0.6125	0.007491199767519074	0.0010577916205782834	0.011899468767444235
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__gru__s3	1.0	798987960	3	gru	1	1.0	1.312	readout	native	160	53	160	107	107	0.66875	0.66875	0.04151432782432408	-0.03514837539789714	0.026694181933721795
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__lstm__s3	1.0	1639727268	3	lstm	1	1.0	1.312	readout	native	160	51	160	109	109	0.68125	0.68125	0.08165283599887349	-0.07630207355680577	0.05270627319834294
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__gru__s3	1.0	3041368768	3	gru	1	1.0	2.744	readout	native	160	34	160	126	126	0.7875	0.7875	0.35823814268518295	-0.33985505040745434	0.10382929640941368
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__lstm__s3	1.0	3922413832	3	lstm	1	1.0	2.744	readout	native	160	32	160	128	128	0.8	0.8	0.09994253393561894	-0.08943199080898606	0.029482175299672436
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s3	1.0	3485064973	3	rate_rnn	1	1.0	2.744	readout	native	160	148	160	12	12	0.075	0.075	1.1482363288958186	-1.132776413132712	0.41794886227573097
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__gru__s3	1.0	3857269359	3	gru	4	0.0	0.627	readout	native	160	0	640	595	127	0.9296875	0.79375	0.20932433516123602	-0.12187093984713818	0.3061311961601391
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__lstm__s3	1.0	1547734407	3	lstm	4	0.0	0.627	readout	native	160	0	640	603	125	0.9421875	0.78125	0.10715839695951919	-0.0031077982943709254	0.1521687134094231
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s3	1.0	1165805467	3	rate_rnn	4	0.0	0.627	readout	native	160	0	640	596	125	0.93125	0.78125	0.09117988435769424	-0.021075415106769316	0.1446584955376467
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__gru__s3	1.0	1383147429	3	gru	4	1.0	0.627	readout	native	160	13	640	576	140	0.9	0.875	0.12283248481303032	-0.10250211291531079	0.16498647837369357
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__lstm__s3	1.0	2481569541	3	lstm	4	1.0	0.627	readout	native	160	0	640	582	132	0.909375	0.825	0.21731136139579346	-0.06085219833143312	0.3436272738694479
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s3	1.0	2657872985	3	rate_rnn	4	1.0	0.627	readout	native	160	0	640	578	126	0.903125	0.7875	0.1263259878610682	0.01860323644803081	0.2215475799301208
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__gru__s3	1.0	3915050706	3	gru	4	1.0	1.312	readout	native	160	12	640	548	131	0.85625	0.81875	0.20495103240610746	-0.17553676930651813	0.13109193948679404
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__lstm__s3	1.0	3998194629	3	lstm	4	1.0	1.312	readout	native	160	6	640	614	153	0.959375	0.95625	0.17879136289850903	-0.17036815150574497	0.1111380248872086
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__gru__s3	1.0	1238041830	3	gru	4	1.0	2.744	readout	native	160	17	640	498	89	0.778125	0.55625	1.002015642178851	0.9795206362162019	0.3455666572949222
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__lstm__s3	1.0	2906215288	3	lstm	4	1.0	2.744	readout	native	160	28	640	518	124	0.809375	0.775	0.19479777991034422	-0.10916953601260979	0.05886583220018251
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s3	1.0	3708310193	3	rate_rnn	4	1.0	2.744	readout	native	160	156	640	4	0	0.00625	0.0	4.256844725548765	2.9239512175122515	1.4943437867756206
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__gru__s4	1.0	918276639	4	gru	1	0.0	0.627	readout	native	160	2	160	158	158	0.9875	0.9875	0.08507451494693283	-0.08174811701389646	0.11057770464658338
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__lstm__s4	1.0	812909265	4	lstm	1	0.0	0.627	readout	native	160	6	160	154	154	0.9625	0.9625	0.014314799020340056	-0.009436550913216747	0.029285205968247643
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s4	1.0	1127990308	4	rate_rnn	1	0.0	0.627	readout	native	160	38	160	122	122	0.7625	0.7625	0.050074305531140104	-0.046445320674063026	0.06260023578405229
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__gru__s4	1.0	654746886	4	gru	1	0.0	1.312	readout	native	160	26	160	134	134	0.8375	0.8375	0.18626951989381849	-0.1833964614460004	0.11294484647706168
+N1_A0_T1.312_Hhomogeneous	N1_A0_T1.312_Hhomogeneous__lstm__s4	1.0	4011349338	4	lstm	1	0.0	1.312	readout	native	160	32	160	128	128	0.8	0.8	0.08000787295899797	-0.07572051929240432	0.04895497280712978
+N1_A0_T2.744_Hhomogeneous	N1_A0_T2.744_Hhomogeneous__gru__s4	1.0	4256309807	4	gru	1	0.0	2.744	readout	native	160	128	160	32	32	0.2	0.2	0.730969154919723	-0.714325341850264	0.20955330594325505
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__gru__s4	1.0	4202497024	4	gru	1	1.0	0.627	readout	native	160	16	160	144	144	0.9	0.9	0.030049809496211347	-0.02504362012180312	0.040931317440976035
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__lstm__s4	1.0	3841813194	4	lstm	1	1.0	0.627	readout	native	160	33	160	127	127	0.79375	0.79375	0.04878514064561348	-0.04457946770411983	0.06383738812933132
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__gru__s4	1.0	1718437658	4	gru	1	1.0	1.312	readout	native	160	29	160	131	131	0.81875	0.81875	0.16093378210725978	-0.15399007451989205	0.10034151665829598
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__lstm__s4	1.0	1958419413	4	lstm	1	1.0	1.312	readout	native	160	32	160	128	128	0.8	0.8	0.13626070443749377	-0.13244392682344158	0.08374136487810371
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__gru__s4	1.0	1825416546	4	gru	1	1.0	2.744	readout	native	160	59	160	101	101	0.63125	0.63125	0.17217460286643926	-0.14414178298030486	0.05394822712334938
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__lstm__s4	1.0	360083802	4	lstm	1	1.0	2.744	readout	native	160	55	160	105	105	0.65625	0.65625	0.19279033791553293	-0.18004235531848603	0.06045345294331179
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s4	1.0	2209325935	4	rate_rnn	1	1.0	2.744	readout	native	160	110	160	50	50	0.3125	0.3125	0.14476039410430444	-0.12019477585243349	0.04820017232387005
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__gru__s4	1.0	4162009203	4	gru	4	0.0	0.627	readout	native	160	0	640	598	130	0.934375	0.8125	0.1434611721277749	-0.0696288078492151	0.2128085960726223
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__lstm__s4	1.0	804848664	4	lstm	4	0.0	0.627	readout	native	160	37	640	447	96	0.6984375	0.6	0.07269537237180242	0.06762515210664236	0.1491734630245733
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s4	1.0	2880198302	4	rate_rnn	4	0.0	0.627	readout	native	160	3	640	564	123	0.88125	0.76875	0.15495127971946476	0.011757790476171712	0.2612970326542223
+N4_A0_T1.312_Hhomogeneous	N4_A0_T1.312_Hhomogeneous__gru__s4	1.0	2269743666	4	gru	4	0.0	1.312	readout	native	160	2	640	549	122	0.8578125	0.7625	0.26603367112817683	0.10486136376490574	0.22317882991678092
+N4_A0_T2.744_Hhomogeneous	N4_A0_T2.744_Hhomogeneous__gru__s4	1.0	2976245949	4	gru	4	0.0	2.744	readout	native	160	154	640	6	0	0.009375	0.0	0.06890922551844418	-0.06890922551844418	0.027138361454555743
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__gru__s4	1.0	4169688770	4	gru	4	1.0	0.627	readout	native	160	0	640	567	128	0.8859375	0.8	0.29925918073059704	-0.16346551879488444	0.4394528159757642
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__lstm__s4	1.0	307684439	4	lstm	4	1.0	0.627	readout	native	160	21	640	523	128	0.8171875	0.8	0.10368319271603892	-0.03973000499406176	0.1564196260483539
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s4	1.0	1270067910	4	rate_rnn	4	1.0	0.627	readout	native	160	0	640	580	127	0.90625	0.79375	0.1481214153011435	-0.01835688784020444	0.24095542195408645
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__gru__s4	1.0	3934487851	4	gru	4	1.0	1.312	readout	native	160	29	640	520	128	0.8125	0.8	0.3188600115396921	-0.27847760613471684	0.19868026572264028
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__lstm__s4	1.0	1229976159	4	lstm	4	1.0	1.312	readout	native	160	0	640	551	127	0.8609375	0.79375	0.20014378148274845	0.012014580327404857	0.16309359455148284
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s4	1.0	3983828023	4	rate_rnn	4	1.0	1.312	readout	native	160	0	640	637	157	0.9953125	0.98125	0.7237264594444534	-0.7031119775318901	0.5438618280309312
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__gru__s4	1.0	328743935	4	gru	4	1.0	2.744	readout	native	160	31	640	501	124	0.7828125	0.775	0.3817755921753104	-0.2660231974667419	0.11997402171562838
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__lstm__s4	1.0	336318867	4	lstm	4	1.0	2.744	readout	native	160	20	640	521	121	0.8140625	0.75625	0.5878304080075978	-0.10744504559941048	0.20945371171989707
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s4	1.0	550055109	4	rate_rnn	4	1.0	2.744	readout	native	160	156	640	4	0	0.00625	0.0	2.655416348866307	-1.2556384279614614	0.9935367718306057
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s0	0.8	2349597755	0	rate_rnn	1	1.0	0.627	readout	native	160	119	160	41	41	0.25625	0.25625	0.01368916248646252	-0.0027240662503334985	0.020847448982361343
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s0	0.9	2349597755	0	rate_rnn	1	1.0	0.627	readout	native	160	103	160	57	57	0.35625	0.35625	0.00940464912213007	-0.002122876469824632	0.015463592850293476
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s0	1.1	2349597755	0	rate_rnn	1	1.0	0.627	readout	native	160	86	160	74	74	0.4625	0.4625	0.015786530685559807	-0.01307137028935157	0.021254997016380263
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s0	1.2	2349597755	0	rate_rnn	1	1.0	0.627	readout	native	160	104	160	56	56	0.35	0.35	0.015682936575585924	-0.014502053683806517	0.020440053186952824
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s0	0.8	4019281943	0	rate_rnn	1	1.0	2.744	readout	native	160	124	160	36	36	0.225	0.225	1.6617519264658727	-1.654621925214271	0.6115613773994042
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s0	0.8	1797442620	0	rate_rnn	4	0.0	0.627	readout	native	160	23	640	541	131	0.8453125	0.81875	0.36154353943094386	-0.3341127842372546	0.5005332861109076
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s0	0.9	1797442620	0	rate_rnn	4	0.0	0.627	readout	native	160	3	640	605	141	0.9453125	0.88125	0.22862225971439418	-0.15371750096352685	0.3255353644768061
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s0	1.1	1797442620	0	rate_rnn	4	0.0	0.627	readout	native	160	0	640	534	106	0.834375	0.6625	0.16537389902777094	0.10811938747448602	0.30737952818468856
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s0	1.2	1797442620	0	rate_rnn	4	0.0	0.627	readout	native	160	0	640	467	78	0.7296875	0.4875	0.23508656333168187	0.20670870379175937	0.43062340525638193
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s0	0.8	2435594129	0	rate_rnn	4	1.0	0.627	readout	native	160	0	640	571	107	0.8921875	0.66875	0.28929481118563716	-0.09565357983810363	0.413317708027759
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s0	0.9	2435594129	0	rate_rnn	4	1.0	0.627	readout	native	160	0	640	553	106	0.8640625	0.6625	0.2035361073790299	0.02385352947616129	0.3067065366923649
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s0	1.1	2435594129	0	rate_rnn	4	1.0	0.627	readout	native	160	2	640	506	103	0.790625	0.64375	0.17391547575574887	0.14802757753631343	0.33029092503751806
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s0	1.2	2435594129	0	rate_rnn	4	1.0	0.627	readout	native	160	4	640	413	70	0.6453125	0.4375	0.3330703829043998	0.31537016732543754	0.597575696443847
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s0	0.8	1147397864	0	rate_rnn	4	1.0	2.744	readout	native	160	36	640	370	58	0.578125	0.3625	1.380405174623063	0.40519308435595125	0.528594553357131
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s0	0.9	1147397864	0	rate_rnn	4	1.0	2.744	readout	native	160	26	640	332	40	0.51875	0.25	1.33665589007058	1.0706780268416636	0.45985120960210174
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s0	1.1	1147397864	0	rate_rnn	4	1.0	2.744	readout	native	160	106	640	109	8	0.1703125	0.05	2.4697277228192913	2.070460693470116	0.847874424245802
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s0	1.2	1147397864	0	rate_rnn	4	1.0	2.744	readout	native	160	143	640	20	0	0.03125	0.0	3.967665015357002	3.0891048797911824	1.2535823783434414
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s1	0.8	2687213740	1	rate_rnn	1	1.0	0.627	readout	native	160	93	160	67	67	0.41875	0.41875	0.011392845691016154	0.001391102447739419	0.020457491105977214
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s1	0.9	2687213740	1	rate_rnn	1	1.0	0.627	readout	native	160	44	160	116	116	0.725	0.725	0.01241623740703259	-0.00396488137769942	0.020185467138311403
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s1	1.1	2687213740	1	rate_rnn	1	1.0	0.627	readout	native	160	47	160	113	113	0.70625	0.70625	0.01234158101400583	-0.008490883344796932	0.016641359639142095
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s1	1.2	2687213740	1	rate_rnn	1	1.0	0.627	readout	native	160	79	160	81	81	0.50625	0.50625	0.00889344444447438	-0.004013430548682131	0.01213129471919111
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s1	0.8	3129074012	1	rate_rnn	1	1.0	1.312	readout	native	160	2	160	158	158	0.9875	0.9875	0.39368128817897585	-0.3915680377576365	0.255368986495008
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s1	0.9	3129074012	1	rate_rnn	1	1.0	1.312	readout	native	160	17	160	143	143	0.89375	0.89375	0.2155899964462474	-0.21200793229069365	0.13214978236778194
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s1	1.1	3129074012	1	rate_rnn	1	1.0	1.312	readout	native	160	53	160	107	107	0.66875	0.66875	0.023826373513485922	-0.014788463648842506	0.014312576061674106
+N1_A1_T1.312_Hhomogeneous	N1_A1_T1.312_Hhomogeneous__rate_rnn__s1	1.2	3129074012	1	rate_rnn	1	1.0	1.312	readout	native	160	78	160	82	82	0.5125	0.5125	0.012279254078138338	0.011735352688280264	0.008521127154439432
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s1	0.8	2761993427	1	rate_rnn	1	1.0	2.744	readout	native	160	158	160	2	2	0.0125	0.0125	1.174071288919993	-1.1579044376982188	0.5011011814619126
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s1	0.8	2842012571	1	rate_rnn	4	0.0	0.627	readout	native	160	0	640	616	136	0.9625	0.85	0.3452402574834864	-0.20935283069452576	0.4934897045102199
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s1	0.9	2842012571	1	rate_rnn	4	0.0	0.627	readout	native	160	0	640	603	133	0.9421875	0.83125	0.23264882463748096	-0.10245539752265918	0.34178940573320804
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s1	1.1	2842012571	1	rate_rnn	4	0.0	0.627	readout	native	160	0	640	511	97	0.7984375	0.60625	0.18559684258483816	0.12627872935824455	0.339370489836369
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s1	1.2	2842012571	1	rate_rnn	4	0.0	0.627	readout	native	160	0	640	449	71	0.7015625	0.44375	0.26990171524941303	0.2380815374862338	0.48842028028075096
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s1	0.8	42558951	1	rate_rnn	4	1.0	0.627	readout	native	160	0	640	629	151	0.9828125	0.94375	0.36552994335943817	-0.33491978038957715	0.5007948927509106
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s1	0.9	42558951	1	rate_rnn	4	1.0	0.627	readout	native	160	2	640	611	140	0.9546875	0.875	0.2409685429036527	-0.17536920360413702	0.33534893344765254
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s1	1.1	42558951	1	rate_rnn	4	1.0	0.627	readout	native	160	2	640	506	95	0.790625	0.59375	0.20465435248733915	0.14470541768055387	0.3748545227267952
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s1	1.2	42558951	1	rate_rnn	4	1.0	0.627	readout	native	160	2	640	433	67	0.6765625	0.41875	0.26841232592157915	0.25510977476223995	0.4814701483596936
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s1	0.8	2848908296	1	rate_rnn	4	1.0	2.744	readout	native	160	0	640	640	160	1.0	1.0	2.2332517620339054	-2.2279214546418453	0.8181216049981105
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s1	0.9	2848908296	1	rate_rnn	4	1.0	2.744	readout	native	160	4	640	482	65	0.753125	0.40625	1.792604551687506	-0.5182007865458349	0.6479949283575456
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s2	0.8	814053840	2	rate_rnn	1	1.0	2.744	readout	native	160	147	160	13	13	0.08125	0.08125	0.7700990044783921	-0.7592497789217943	0.3117275285831112
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s2	0.8	3339896072	2	rate_rnn	4	0.0	0.627	readout	native	160	0	640	574	103	0.896875	0.64375	0.3672521499007215	-0.31382936913276055	0.5137869527907262
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s2	0.9	3339896072	2	rate_rnn	4	0.0	0.627	readout	native	160	0	640	564	102	0.88125	0.6375	0.2633377923482731	-0.118474666806429	0.393067237965892
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s2	1.1	3339896072	2	rate_rnn	4	0.0	0.627	readout	native	160	1	640	479	86	0.7484375	0.5375	0.27416472442656814	0.20623550992489587	0.4929773593590034
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s2	1.2	3339896072	2	rate_rnn	4	0.0	0.627	readout	native	160	10	640	365	53	0.5703125	0.33125	0.4344135024305905	0.3962590244618729	0.7564457099400225
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s2	0.8	2444801679	2	rate_rnn	4	1.0	0.627	readout	native	160	0	640	635	156	0.9921875	0.975	0.2328624750977097	-0.22182724571423687	0.3207334235975351
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s2	0.9	2444801679	2	rate_rnn	4	1.0	0.627	readout	native	160	4	640	587	135	0.9171875	0.84375	0.18429678848623074	-0.09901767767771838	0.27459073108518606
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s2	1.1	2444801679	2	rate_rnn	4	1.0	0.627	readout	native	160	5	640	494	94	0.771875	0.5875	0.18130156924326227	0.1381031764548532	0.3360297627994786
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s2	1.2	2444801679	2	rate_rnn	4	1.0	0.627	readout	native	160	18	640	399	61	0.6234375	0.38125	0.2865902474718249	0.27008460900193126	0.5104616852191093
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s2	0.8	1801387903	2	rate_rnn	4	1.0	1.312	readout	native	160	0	640	640	160	1.0	1.0	0.5806810118570038	-0.5749850231766206	0.45433143266650333
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s2	0.9	1801387903	2	rate_rnn	4	1.0	1.312	readout	native	160	0	640	640	160	1.0	1.0	0.5806810118570038	-0.5749850231766206	0.45433143266650333
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s2	1.1	1801387903	2	rate_rnn	4	1.0	1.312	readout	native	160	122	640	45	0	0.0703125	0.0	1.7268991791612147	1.5767583756708996	1.2024329974949013
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s2	0.9	784555910	2	rate_rnn	4	1.0	2.744	readout	native	160	141	640	20	0	0.03125	0.0	3.47571550822002	2.6595314460726347	1.2050915100190078
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s3	0.8	4006146905	3	rate_rnn	1	1.0	0.627	readout	native	160	103	160	57	57	0.35625	0.35625	0.004999472715196124	0.0029342858151243088	0.01014137433272793
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s3	0.9	4006146905	3	rate_rnn	1	1.0	0.627	readout	native	160	70	160	90	90	0.5625	0.5625	0.007185550019946977	0.003257199964460655	0.013191856330437745
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s3	1.1	4006146905	3	rate_rnn	1	1.0	0.627	readout	native	160	53	160	107	107	0.66875	0.66875	0.00870347195364333	-0.0012940833654303966	0.012353276458586138
+N1_A1_T0.627_Hhomogeneous	N1_A1_T0.627_Hhomogeneous__rate_rnn__s3	1.2	4006146905	3	rate_rnn	1	1.0	0.627	readout	native	160	83	160	77	77	0.48125	0.48125	0.006861820569176859	0.0009068182908635984	0.009448568521760275
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s3	0.8	3485064973	3	rate_rnn	1	1.0	2.744	readout	native	160	44	160	116	116	0.725	0.725	1.7934915638790403	-1.7837610934163644	0.6726112292363623
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s3	0.9	3485064973	3	rate_rnn	1	1.0	2.744	readout	native	160	89	160	71	71	0.44375	0.44375	1.2739902147072502	-1.248777701506345	0.45534833029404814
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s3	0.8	1165805467	3	rate_rnn	4	0.0	0.627	readout	native	160	0	640	629	149	0.9828125	0.93125	0.3733674466795589	-0.34639590269504095	0.5141958602928985
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s3	0.9	1165805467	3	rate_rnn	4	0.0	0.627	readout	native	160	0	640	617	137	0.9640625	0.85625	0.18888473726196608	-0.14802020636134217	0.2582245905746478
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s3	1.1	1165805467	3	rate_rnn	4	0.0	0.627	readout	native	160	0	640	532	98	0.83125	0.6125	0.14717469294936142	0.10978241809082287	0.2707979988524051
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s3	1.2	1165805467	3	rate_rnn	4	0.0	0.627	readout	native	160	0	640	433	68	0.6765625	0.425	0.3470146917460224	0.3138527629844691	0.6120376990726208
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s3	0.8	2657872985	3	rate_rnn	4	1.0	0.627	readout	native	160	0	640	614	140	0.959375	0.875	0.21470814926142423	-0.19344038890239218	0.29506640828425185
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s3	0.9	2657872985	3	rate_rnn	4	1.0	0.627	readout	native	160	0	640	608	138	0.95	0.8625	0.15711854287412383	-0.0692235845425849	0.24304920917989523
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s3	1.1	2657872985	3	rate_rnn	4	1.0	0.627	readout	native	160	0	640	514	99	0.803125	0.61875	0.17540458219058824	0.14763133165419967	0.3282458663470295
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s3	1.2	2657872985	3	rate_rnn	4	1.0	0.627	readout	native	160	4	640	440	69	0.6875	0.43125	0.27000043966898063	0.25743484403361433	0.4926145025469274
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s3	0.8	3708310193	3	rate_rnn	4	1.0	2.744	readout	native	160	0	640	639	159	0.9984375	0.99375	2.2401289763742236	-2.218624568903927	0.8135581031084269
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s3	0.9	3708310193	3	rate_rnn	4	1.0	2.744	readout	native	160	33	640	367	59	0.5734375	0.36875	2.243377342272388	-0.7665360930346201	0.8081666072047674
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s4	0.8	1127990308	4	rate_rnn	1	0.0	0.627	readout	native	160	55	160	105	105	0.65625	0.65625	0.21771667502091244	-0.20225562036328168	0.2907692025268345
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s4	0.9	1127990308	4	rate_rnn	1	0.0	0.627	readout	native	160	45	160	115	115	0.71875	0.71875	0.12954892678143437	-0.1185563690363328	0.1654632133200293
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s4	1.1	1127990308	4	rate_rnn	1	0.0	0.627	readout	native	160	59	160	101	101	0.63125	0.63125	0.018088442243621862	-0.015553956196291475	0.023261527238881127
+N1_A0_T0.627_Hhomogeneous	N1_A0_T0.627_Hhomogeneous__rate_rnn__s4	1.2	1127990308	4	rate_rnn	1	0.0	0.627	readout	native	160	83	160	77	77	0.48125	0.48125	0.013136587631660526	-0.007705858701360307	0.017675638907050817
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s4	0.8	2209325935	4	rate_rnn	1	1.0	2.744	readout	native	160	84	160	76	76	0.475	0.475	0.41911309270532604	-0.39696011718984286	0.15074248618586117
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s4	0.9	2209325935	4	rate_rnn	1	1.0	2.744	readout	native	160	112	160	48	48	0.3	0.3	0.19140396677239266	-0.1754107423590868	0.07001609097954277
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s4	1.1	2209325935	4	rate_rnn	1	1.0	2.744	readout	native	160	121	160	39	39	0.24375	0.24375	0.36526009713658897	-0.34188450610867327	0.10901105361569371
+N1_A1_T2.744_Hhomogeneous	N1_A1_T2.744_Hhomogeneous__rate_rnn__s4	1.2	2209325935	4	rate_rnn	1	1.0	2.744	readout	native	160	150	160	10	10	0.0625	0.0625	0.39263100026224274	-0.36464500924788634	0.10706501201435659
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s4	0.8	2880198302	4	rate_rnn	4	0.0	0.627	readout	native	160	0	640	618	138	0.965625	0.8625	0.34226673002675767	-0.20113478766750767	0.48782936168058383
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s4	0.9	2880198302	4	rate_rnn	4	0.0	0.627	readout	native	160	0	640	596	128	0.93125	0.8	0.25342434302061645	-0.07007421412727022	0.3702808220365241
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s4	1.1	2880198302	4	rate_rnn	4	0.0	0.627	readout	native	160	2	640	511	100	0.7984375	0.625	0.16802341208095203	0.12916511366691635	0.3166001096679518
+N4_A0_T0.627_Hhomogeneous	N4_A0_T0.627_Hhomogeneous__rate_rnn__s4	1.2	2880198302	4	rate_rnn	4	0.0	0.627	readout	native	160	4	640	417	65	0.6515625	0.40625	0.30588493409107226	0.2717420821212087	0.5518990682579253
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s4	0.8	1270067910	4	rate_rnn	4	1.0	0.627	readout	native	160	0	640	630	152	0.984375	0.95	0.3378128844312765	-0.3179106799902815	0.45880503967861297
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s4	0.9	1270067910	4	rate_rnn	4	1.0	0.627	readout	native	160	0	640	608	138	0.95	0.8625	0.23463690323398775	-0.14753382169381207	0.33998146305064597
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s4	1.1	1270067910	4	rate_rnn	4	1.0	0.627	readout	native	160	3	640	533	107	0.8328125	0.66875	0.15619616827238753	0.11349980963478694	0.29527349542356274
+N4_A1_T0.627_Hhomogeneous	N4_A1_T0.627_Hhomogeneous__rate_rnn__s4	1.2	1270067910	4	rate_rnn	4	1.0	0.627	readout	native	160	4	640	445	74	0.6953125	0.4625	0.23300385279199498	0.21543659659482312	0.42760804356905846
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s4	0.8	3983828023	4	rate_rnn	4	1.0	1.312	readout	native	160	0	640	640	160	1.0	1.0	0.7127579872913854	-0.707487379349809	0.535116317947139
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s4	0.9	3983828023	4	rate_rnn	4	1.0	1.312	readout	native	160	0	640	640	160	1.0	1.0	0.7127579872913854	-0.707487379349809	0.535116317947139
+N4_A1_T1.312_Hhomogeneous	N4_A1_T1.312_Hhomogeneous__rate_rnn__s4	1.1	3983828023	4	rate_rnn	4	1.0	1.312	readout	native	160	130	640	32	0	0.05	0.0	1.9942466847094327	1.6829242909893787	1.5970168452347828
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s4	0.8	550055109	4	rate_rnn	4	1.0	2.744	readout	native	160	0	640	620	144	0.96875	0.9	2.4146436487916385	-2.248875959112311	0.8837001865041143
+N4_A1_T2.744_Hhomogeneous	N4_A1_T2.744_Hhomogeneous__rate_rnn__s4	0.9	550055109	4	rate_rnn	4	1.0	2.744	readout	native	160	71	640	199	23	0.3109375	0.14375	2.218955717507252	-0.11491294114318716	0.8156806566255838

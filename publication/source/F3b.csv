@@ -1,0 +1,4 @@
+label,estimate,lower,upper,unit,source
+GRU,18.3455014747,,,Error reduction (%),data/effects.tsv
+LSTM,28.6932844601,,,Error reduction (%),data/effects.tsv
+rate-RNN,-0.528543085127,,,Error reduction (%),data/effects.tsv
