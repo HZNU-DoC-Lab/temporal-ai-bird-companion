@@ -1,5 +1,7 @@
 # 研究图表下载 · 2026-12-20
 
+[English](README.md) · [中文](README.zh-CN.md) · [Reproduction](docs/reproduction.md) · [Results](paper_figures/README.md) · [Data](docs/data-availability.md)
+
 公开下载。两份 ZIP 分别保留图号和仓库相对路径。CSV 包内另附索引，索引不计入 140 份。
 
 **论文数据图**　[当前正文与补充材料图表](paper_figures/README.md) · [统计审阅版 PDF 生成说明](publication/REVIEW.md)
@@ -11,7 +13,7 @@
 7 张主图、F4c 和 F5c 两张续图、13 张补图。SVG 可编辑。原图集保留原编号。
 
 | 图号 | 内容 | 图件 | 分图数据 |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | F1 | Detecting a target and timing it accurately are distinct outcomes | [PDF](publication/figures/F1.pdf?raw=true) · [SVG](publication/figures/F1.svg?raw=true) · [PNG](publication/figures/F1.png?raw=true) | [A CSV](publication/source/F1a.csv?raw=true) · [B CSV](publication/source/F1b.csv?raw=true) |
 | F2 | Task information improves held-out predictions in the large grid | [PDF](publication/figures/F2.pdf?raw=true) · [SVG](publication/figures/F2.svg?raw=true) · [PNG](publication/figures/F2.png?raw=true) | [A CSV](publication/source/F2a.csv?raw=true) · [B CSV](publication/source/F2b.csv?raw=true) |
 | F3 | The gain depends on architecture and comparison set | [PDF](publication/figures/F3.pdf?raw=true) · [SVG](publication/figures/F3.svg?raw=true) · [PNG](publication/figures/F3.png?raw=true) | [A CSV](publication/source/F3a.csv?raw=true) · [B CSV](publication/source/F3b.csv?raw=true) |
@@ -42,7 +44,7 @@
 ## 总览图
 
 | 编号 | 图件与数据 |
-|---|---|
+| --- | --- |
 | F01 | [SVG](figures/F01.svg?raw=true) · [PNG](figures/F01.png?raw=true) · [CSV](data/figures/F01.csv?raw=true) |
 | F02 | [SVG](figures/F02.svg?raw=true) · [PNG](figures/F02.png?raw=true) · [CSV](data/figures/F02.csv?raw=true) |
 | F03 | [SVG](figures/F03.svg?raw=true) · [PNG](figures/F03.png?raw=true) · [CSV](data/figures/F03.csv?raw=true) |

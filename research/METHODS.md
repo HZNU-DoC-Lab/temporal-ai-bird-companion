@@ -1,5 +1,7 @@
 # Statistical methods
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
+
 [Results](../README.md) · [Data dictionary](../docs/DATA.md) · [Run locally](../reproducibility/README.md)
 
 ## Unit of analysis

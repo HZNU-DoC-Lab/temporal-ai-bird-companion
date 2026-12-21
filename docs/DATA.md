@@ -1,9 +1,11 @@
 # Data guide · 数据与使用范围
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
+
 This research companion contains statistical tables and artificial model measurements. Original recordings, trial-level human observations, individual correspondence keys, credentials, experiment dispatchers, model weights, private proposals and historical Git objects are excluded. The distributed tables consist of study-generated aggregate statistics and artificial-network measurements. The original recording repositories retain their own terms.
 
 | Tables in [data](../data) | Sampling unit and interpretation |
-|---|---|
+| --- | --- |
 | model-inputs, training-quality-all-models, model-counts | One artificial model per cell, architecture and seed. Model names encode the task. Nominal cells can map to one effective group. |
 | metric-errors, primary, task-shuffle, architecture | Held-out absolute errors by feature or grouped summary. D = actual duration, N = count, A = cue probability. Use the all-ready template-adjusted cohort for the main result. The separate architecture table contains additional fits with different training scopes. |
 | paired_behavior, models, support, errors-three, errors-four | Matched models, event summaries and original held-out errors for 12 representative cells. Seed 0 appears in both panels. The models table includes baseline and perturbed readouts. |

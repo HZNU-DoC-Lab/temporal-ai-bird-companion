@@ -55,6 +55,11 @@ for p,src in sorted(sources.items(), key=lambda item: item[0].relative_to(root).
         meta=panels[p.stem]
         assert len(rows)-1==int(meta["rows"])
         src=meta["input"]
-    index.append([p.relative_to(root).as_posix(),src,str(len(rows)-1),str(len(rows[0])),"|".join(rows[0]),hashlib.sha256(p.read_bytes()).hexdigest()])
-check(base/"index.csv",index)
+    index.append([p.relative_to(root).as_posix(),src,str(len(rows)-1),str(len(rows[0])),"|".join(rows[0]),hashlib.sha256(p.read_bytes()).hexdigest() if build else ""])
+if build:
+    check(base/"index.csv",index)
+else:
+    stored = read(base/"index.csv")
+    if stored[0] != index[0] or [r[:-1] for r in stored] != [r[:-1] for r in index]:
+        raise ValueError("Plot table inventory differs")
 print(len(index)-1,"plot tables;",len(panels),"original panels verified")

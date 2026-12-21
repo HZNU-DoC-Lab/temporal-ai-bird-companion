@@ -1,9 +1,11 @@
-# Final scientific checks | 20 December 2026
+# Scientific checks · 20 December 2026
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
 
 Basis: approved stage contracts, recovered study plan and retained analyses. The original proposal Word file was not available for line-by-line verification. No claim of an independent protected test follows from the document checks.
 
 | Stage | Original question and check | Evidence and result | Boundary and location |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 00-02 | Task identity, inputs, numerical qualification | Existing engineering and calibration evidence reused | [Methods](../research/METHODS.md). No new training qualification |
 | 03-04 | H1. Which models produced target behavior? | [Counts](../data/model-counts.tsv) and T1 retain misses. Conditional error excludes undefined errors | F1. Seeds repeat training within task |
 | 05-06 | H1. Could the input or a simpler process account for the result? | T7 frozen predictor, matched networks and untrained controls. [Behavioral scores](../data/all-benchmark-scores.tsv) compare three mechanisms | S2-S3. Some gain without training |

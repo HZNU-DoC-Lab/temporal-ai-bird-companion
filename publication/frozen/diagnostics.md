@@ -1,5 +1,7 @@
 # Birds 公开数据统计结果报告 · 2026-12-19
 
+[English](../../README.md) · [中文](../../README.zh-CN.md) · [Reproduction](../../docs/reproduction.md) · [Results](../../paper_figures/README.md) · [Data](../../docs/data-availability.md)
+
 本批为已查看公开数据的探索性诊断。沿用原冻结预测、原事件划分、原质量门槛。没有训练、调参或保护评分。区间按原程序以人员、动物或事件时钟组为单位重采样 2,000 次，取 2.5% 和 97.5% 分位。描述性分析，无多重检验校正，不代表独立验证。
 
 ## H2　人脑 EEG

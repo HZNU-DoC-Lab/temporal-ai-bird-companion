@@ -1,14 +1,31 @@
 # Temporal AI Birds: task structure and temporal dynamics
 
-Code and derived results for **Task structure predicts temporal dynamics in artificial networks with limited transfer to neural recordings**.
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat)](#getting-started)
+[![Release](https://img.shields.io/github/v/release/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases)
+[![License](https://img.shields.io/badge/license-MIT-22863a?style=flat)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion)
+[![Stars](https://img.shields.io/github/stars/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/stargazers)
+[![Forks](https://img.shields.io/github/forks/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/forks)
 
 [中文](README.zh-CN.md) · [Reproduction](docs/reproduction.md) · [Methods](docs/methods.md) · [Data](docs/data-availability.md) · [Manuscript figures](paper_figures/README.md)
 
-## Research question
+This repository contains code and supporting materials for the following manuscript.
 
-Can the number of required timed responses and the probability of external cues predict internal temporal activity beyond trial duration and interval pattern? We trained GRUs and LSTMs across a timing-task grid, compared representative rate RNNs and a causal TCN, and examined timing-related geometry in existing human and animal recordings.
+**Task structure predicts temporal dynamics in artificial networks with limited transfer to neural recordings**
+
+[Temporal AI Birds Research Team, HZNU-DoC-Lab](CITATION.cff)
+
+## Overview
+
+We tested whether response count and cue probability predict temporal dynamics beyond trial duration and interval structure. These features improved predictions for GRUs and LSTMs. The same mapping performed worse than a mean baseline on neural recordings.
+
+We trained GRUs and LSTMs across a timing-task grid, compared representative rate RNNs and a causal TCN, and examined timing-related geometry in existing human and animal recordings.
 
 The primary analysis uses 4,160 networks with complete five-seed coverage, from 4,262 evaluated GRU/LSTM models. Equivalent task conditions are held out together. The pooled ridge predictor is evaluated separately within each architecture. Representative comparisons cover 12 conditions; the recurrent families use five seeds and the TCN uses seed 0.
+
+[![Figure 2](paper_figures/Figure_2.png)](paper_figures/README.md)
+
+**Figure 2.** Model predictions across timing tasks.
 
 ## Main findings
 
@@ -19,7 +36,9 @@ The primary analysis uses 4,160 networks with complete five-seed coverage, from 
 
 The study also reports 128 GRU/LSTM control positions, 432 simple mechanisms, 240 representative rate-network perturbations and complementary animal analyses. See the [statistical results report](STATISTICAL_RESULTS_REPORT.md) and [figure-to-result map](docs/results-map.md) for denominators, effect sizes and uncertainty.
 
-## Quick start
+## Getting started
+
+### Environment and commands
 
 Use Python 3.12 from a clean checkout.
 
@@ -29,9 +48,25 @@ python scripts/check_release.py
 python scripts/reproduce.py --review-dir outputs/review
 ```
 
+### Expected outputs
+
 The CPU workflow verifies the released tables, recomputes grouped statistics and representative ridge fits, and regenerates the archival statistical-review figures and PDFs. Outputs go under the ignored outputs directory; use a fresh review directory for each run.
 
-## Reproduction coverage
+## Figures and analyses
+
+[Plotting workflow](reproducibility/PLOTTING.md) · [Statistical code](analysis.py)
+
+[Analysis guide](paper_figures/README.md) · The manuscript images and the [archival atlas](reproducibility/PLOTTING.md) use different numbering. Figure 1a is not distributed.
+
+| Figure or analysis | Figure, code or method | Source |
+| --- | --- | --- |
+| 1b-h | [Figure_1b-h.png](paper_figures/Figure_1b-h.png) | [primary.csv](data/figures/data/primary.csv) |
+| 2 | [Figure_2.png](paper_figures/Figure_2.png) | [metric-errors.csv](data/figures/data/metric-errors.csv) |
+| 3 | [Figure_3.png](paper_figures/Figure_3.png) | [predictions.csv](data/figures/data/predictions.csv) |
+| 4 | [Figure_4.png](paper_figures/Figure_4.png) | [T15-times.csv](data/figures/review/tables/T15-times.csv) |
+| 5 | [Figure_5.png](paper_figures/Figure_5.png) | [H2-decomposition.csv](data/figures/data/H2-decomposition.csv) |
+
+## Reproduction scope
 
 | Route | Included | Additional inputs |
 | --- | --- | --- |
@@ -54,7 +89,7 @@ See the [reproduction guide](docs/reproduction.md) for the executed checks and [
 | development/ | Selected original scientific method implementations |
 | docs/ and reproducibility/ | Methods, data access, verification and reproduction instructions |
 
-## Data and figure downloads
+## Data availability
 
 - [All 140 plotting CSVs and the index](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/plotting-data.zip)
 - [All 99 figure files](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/figures.zip)
@@ -69,3 +104,7 @@ Use the software citation in [CITATION.cff](CITATION.cff) and the fixed [v0.1.0 
 ## License
 
 The original project software is released under the [MIT License](LICENSE). Third-party recordings and artwork follow their respective terms. See [third-party notices](docs/third-party-notices.md).
+
+## Contact
+
+For questions about the code or results, [open an issue](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/issues). Include the version and the command you ran.

@@ -1,11 +1,13 @@
 # Results by original stage
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
+
 [12 月 19 日补充](../publication/README.md) · Stage09–15 新增行为和公开数据诊断，Stage16–17 增补独立图表和复现检查。Herbst 的同人配对只覆盖行为，猕猴跨任务对应仍缺材料。
 
 [Statistical report](../README.md) · [Methods](../research/METHODS.md) · [Figure index](../README.en.md#gallery)
 
 | Stage | 原任务 | 本版实际结果与证据 | 范围 |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 00 | 原方案与来源 | [版本与结果身份](../reproducibility/version.json) | 原始方案在受控位置 |
 | 01 | 读入与预处理 | [数据来源与单位](../docs/DATA.md) | 导出指标，保留权限边界 |
 | 02 | 资格与恢复 | [代表集覆盖](../data/rate-counts.tsv) | 一份跨设备权重单列补充 |

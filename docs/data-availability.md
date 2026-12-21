@@ -1,5 +1,7 @@
 # Data availability
 
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md)
+
 The released [CSV index](../data/figures/index.csv) lists 140 files with paths, fields, row counts and SHA-256 checksums. They comprise artificial-network measurements, statistical error summaries, aggregate biological results and figure source tables. The downloadable ZIP includes each file and its index.
 
 The [current manuscript figure map](../paper_figures/README.md) identifies the source tables for each main and supplementary data figure. The archival statistical atlas is documented separately. Figure 1a awaits publication permission.

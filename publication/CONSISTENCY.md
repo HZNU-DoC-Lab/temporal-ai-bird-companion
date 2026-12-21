@@ -1,11 +1,13 @@
-# Reading the evidence | 结果与来源
+# Reading the evidence · 结果与来源
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
 
 [Figure atlas](README.md) · [December diagnostics](frozen/diagnostics.md) · [Panel index](panels.csv) · [Reproduction](../reproducibility/README.md)
 
 This statistical companion preserves the December 18 representative cohort. It adds December 19 exploratory summaries, without updating the original model fits, thresholds, or protected evaluation. Positive error reduction means improved prediction. A positive excess loss means worse prediction. Signs in the graphics encode numeric direction only.
 
 | Question | Paper atlas | Original gallery | Interpretation |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | H1 | F1–F3, S1–S3, S9 | F01–F07 | The gated models benefit in the full grid. The rate model does not show the same aggregate advantage in the representative set. |
 | H2 | F4, F5b, F7, S4, S8 | F08–F09 and song tables | Frozen GP losses exceed the mean for DMFC and EEG. Descriptive song correlations do not measure cross-species transfer. |
 | H3 | F5a, S5, S7 | F10 plus new human behavior | Human responses span longer periods with three intervals. The macaque result compares two phases of a continuous task. |
@@ -16,7 +18,7 @@ IDs refer to this atlas. F1–F7 are re-rendered summaries of the paper themes. 
 ## Tables and analysis units
 
 | Table | Unit and interpretation |
-|---|---|
+| --- | --- |
 | [T1 Behavior](tables/T1-behavior.csv) | The all-available, four-way and three-way rows reuse models. Never add them. Misses count toward detection. Conditional timing error averages only models with an observed event. |
 | [T2 Architecture](tables/T2-architectures.csv) | One held-out task group is the unit of prediction. P0 and P1 use different baselines. Fold extrema describe loss differences, not confidence limits. The same seed index does not guarantee the same trial stream. |
 | [T3 Frozen GP](tables/T3-transfer.csv) | Six metrics, one macaque record with seven contexts and 15 EEG participants. Shuffled quantiles are empirical reference ranges. |

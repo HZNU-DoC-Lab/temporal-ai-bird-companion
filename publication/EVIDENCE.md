@@ -1,4 +1,6 @@
-# Public source audit and analysis boundaries | 20 December 2026
+# Data sources and analysis scope · 20 December 2026
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
 
 ## H3. Which clock belongs to which neuron?
 
@@ -19,7 +21,7 @@ Neural progress differs even among retained trials without a lick before 1.4 sec
 Equal-person means in seconds. The archived behavior and MEG panels were checked against their task hashes before aggregation. For behavior use each person's relative reproduction multiplied by target seconds. For MEG use first-to-last response times on accepted trials. Subtracting the two columns recovers T5 and T14 respectively. No participant key leaves the analysis site. Source runs birds-public-local-meg-behavior-d920c142cd09 and birds-duration-d30dff3daf17.
 
 | Target | N behavior | One | Three | N MEG | One MEG | Three MEG | Trials |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 |1.6|23|1.7268764704469381|1.9755184242984891|20|1.7598997465695343|1.9942484042553192|1899|
 |2.4|23|2.119122075529457|2.488387329230852|20|2.1717085933806146|2.5162413284381744|1909|
 |3.6|23|2.7627215733888377|3.1927082562442184|20|2.8432031471631207|3.212237209952205|1911|
@@ -27,7 +29,7 @@ Equal-person means in seconds. The archived behavior and MEG panels were checked
 Within-person endpoint separation, three minus one. The final two columns summarize paired differences across people. Counts describe direction only. They do not define a new test. Source is the hash-verified differences.tsv of the same MEG run, aggregated independently within duration.
 
 | Target | People | Positive | Mean | Median |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 |1.6|20|15|0.2566185704026027|0.2686601522476284|
 |2.4|20|16|0.25265301393819894|0.26281033458295566|
 |3.6|20|11|0.14280703198924166|0.0895266436962161|

@@ -1,4 +1,6 @@
-# Review edition | 20 December 2026
+# Review edition · 20 December 2026
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
 
 The [statistical report](../STATISTICAL_RESULTS_REPORT.md) and [evidence matrix](COVERAGE.md) explain what changed. The original [19 December atlas](README.md) stays intact. This edition places new analyses beside the figures they qualify. This paper companion contains the generator and reviewed data. The [download index](../DOWNLOADS.md) lists the figures and 140 plotting tables. The four review PDFs can be regenerated locally. The new CSVs are also checked against regenerated tables by review.py.
 

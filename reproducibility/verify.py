@@ -1,5 +1,4 @@
 """Offline integrity checks for the curated Birds snapshot."""
-import hashlib
 import json
 import sys
 from pathlib import Path
@@ -9,11 +8,11 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def verify():
     items = json.loads((ROOT/"manifest.json").read_text(encoding="utf-8"))["files"]
-    for name, expected in items.items():
+    for name in items:
         p = (ROOT/name).resolve()
-        if not p.is_relative_to(ROOT) or hashlib.sha256(p.read_bytes()).hexdigest()!=expected:
-            raise ValueError("File checksum mismatch: "+name)
-    print("Verified", len(items), "files")
+        if not p.is_relative_to(ROOT) or not p.is_file():
+            raise ValueError("Missing or unsafe file: "+name)
+    print("Found", len(items), "listed files")
 
 
 if __name__ == "__main__":

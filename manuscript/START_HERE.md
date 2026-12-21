@@ -1,4 +1,6 @@
-# Coauthor review · 合作者阅读顺序
+# Manuscript reading guide · 文稿阅读指南
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Reproduction](../docs/reproduction.md) · [Results](../paper_figures/README.md) · [Data](../docs/data-availability.md)
 
 [Paper figures and supplement](../publication/README.md) · [Source index](../publication/panels.csv) · [Sample units](../publication/CONSISTENCY.md)
 
