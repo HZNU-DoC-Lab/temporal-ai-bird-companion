@@ -1,0 +1,28 @@
+# Data guide and scope
+
+[English](../README.md) · [中文](../README.zh-CN.md) · [Methods](methods.md) · [Figures and analyses](results-map.md) · [Reproduction guide](reproduction.md) · [Data sources](data-availability.md) · [Downloads](../DOWNLOADS.md)
+
+[Manuscript figures](paper_figures/README.md) · [Statistical methods](research/METHODS.md)
+
+This research companion contains statistical tables and artificial model measurements. Original recordings, trial-level human observations, individual correspondence keys, credentials, experiment dispatchers, model weights, private proposals and historical Git objects are excluded. The distributed tables consist of study-generated aggregate statistics and artificial-network measurements. The original recording repositories retain their own terms.
+
+| Tables in [data](../data) | Sampling unit and interpretation |
+| --- | --- |
+| [model-inputs](../data/aggregates/model-inputs.tsv) · [training-quality-all-models](../data/aggregates/training-quality-all-models.tsv) · [model-counts](../data/aggregates/model-counts.tsv) | One artificial model per cell, architecture and seed. Model names encode the task. Nominal cells can map to one effective group. |
+| [metric-errors](../data/aggregates/metric-errors.tsv) · [primary](../data/aggregates/primary.tsv) · [task-shuffle](../data/aggregates/task-shuffle.tsv) · [architecture](../data/aggregates/architecture.tsv) | Held-out absolute errors by feature or grouped summary. D = actual duration, N = count, A = cue probability. Use the all-ready template-adjusted cohort for the main result. The separate architecture table contains additional fits with different training scopes. |
+| [paired_behavior](../data/aggregates/paired_behavior.tsv) · [models](../data/aggregates/models.tsv) · [support](../data/aggregates/support.tsv) · [errors-three](../data/aggregates/errors-three.tsv) · [errors-four](../data/aggregates/errors-four.tsv) | Matched models, event summaries and original held-out errors for 12 representative cells. Seed 0 appears in both panels. The models table includes baseline and perturbed readouts. |
+| [blocks](../data/aggregates/blocks.tsv) · [geometry](../data/aggregates/geometry.tsv) · [predictions](../data/aggregates/predictions.tsv) · [effects](../data/aggregates/effects.tsv) · [support_ranges](../data/aggregates/support_ranges.tsv) · [behavior_summary](../data/aggregates/behavior_summary.tsv) | Reference outputs of the behaviour sensitivity branch. The geometry estimates use within-block centring. Drop-cell bounds exclude one condition at a time. |
+| [controls](../data/aggregates/controls.tsv) · [primary-controls-all-models](../data/aggregates/primary-controls-all-models.tsv) · [all-benchmark-scores](../data/aggregates/all-benchmark-scores.tsv) | Frozen predictor transfer and separate simple timing mechanisms. The 32 primary controls overlap existing models. |
+| [H2-decomposition](../data/aggregates/H2-decomposition.tsv) · [shuffle-losses](../data/aggregates/shuffle-losses.tsv) · [four-final](../data/aggregates/four-final.tsv) | Aggregate errors only. DMFC uses one macaque from DANDI 000130. [EEG15](methods.md#interval-production-eeg) covers 463 trials from 15 eligible controls among the 45 controls in OpenNeuro ds004579. The earlier 44-person sample includes EEG15. Eligibility here starts with the 45 available controls. The four-feature scores use separate model labels and eligibility rules. |
+| [birds](../data/aggregates/birds.tsv) · [forecast](../data/aggregates/forecast.tsv) | Series labels are local to the exported table. Three HVC summaries and one RA summary. Physical-time prediction uses its own horizon and sample counts. |
+| [H3-tempo](../data/aggregates/H3-tempo.tsv) · [paired](../data/aggregates/paired.tsv) · [preference](../data/aggregates/preference.tsv) · [contrast](../data/aggregates/contrast.tsv) | Interval and firing-rate summaries within the synchronisation–continuation task. ST and SRTT yield four descriptive feature contrasts. Event-clock groups cannot establish simultaneous recording. |
+| [H4-intervention-main-table](../data/aggregates/H4-intervention-main-table.tsv) · [cohorts](../data/aggregates/cohorts.tsv) | Mouse effects and session counts aggregated by protocol. Negative neural progress means a lag relative to control. |
+| [rate-tau](../data/aggregates/rate-tau.tsv) · [tau-effects](../data/aggregates/tau-effects.tsv) · [rate-counts](../data/aggregates/rate-counts.tsv) | Model perturbations, leave-one-cell-out ranges and native versus supplemental coverage. The 60-parent panel is distinct from the historical 57-parent batch. |
+
+## Reading the measurements
+
+- The 12 representative cells combine count, cue level and base interval. The total trial duration includes calibration, production and trailing time. Milliseconds appear in SCT summaries and seconds in network timing-error columns.
+- Missing values remain blank. No-detection models have no conditional timing error. A zero for the sum of detected errors per expected target has a separate definition.
+- The figures and [export lineage](../data/reference/verification/executions.csv) point to the exact tables. Files listed under Results come from the archived results layer, Final from the merged statistical layer and Scope from the terminal reconciliation. Hashes in that CSV refer to the original members before column selection. [Manifest](../MANIFEST.csv) hashes refer to the exported files.
+
+For raw data or controlled reruns, request access from the source custodians through the project lead. Use the applicable source terms. No protected evaluation data are distributed here.

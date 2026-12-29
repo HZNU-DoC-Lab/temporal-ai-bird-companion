@@ -1,0 +1,4 @@
+label,estimate,lower,upper,unit,source
+ordinal sequence,180,,,Conditions,results/mechanisms.csv
+phase oscillator,0,,,Conditions,results/mechanisms.csv
+scalar accumulator,252,,,Conditions,results/mechanisms.csv

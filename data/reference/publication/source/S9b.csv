@@ -1,0 +1,4 @@
+label,estimate,lower,upper,unit,source
+GRU,26.8551617186,,,Adjusted reduction (%),data/effects.tsv
+LSTM,35.9833652128,,,Adjusted reduction (%),data/effects.tsv
+rate-RNN,-9.39452224907,,,Adjusted reduction (%),data/effects.tsv

@@ -1,0 +1,5 @@
+label,estimate,lower,upper,unit,source
+GRU,62.1041666667,,,% of targets,data/behavior_summary.tsv
+LSTM,46,,,% of targets,data/behavior_summary.tsv
+rate-RNN,30.3958333333,,,% of targets,data/behavior_summary.tsv
+TCN,86.375,,,% of targets,data/behavior_summary.tsv

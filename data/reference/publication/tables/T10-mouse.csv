@@ -1,0 +1,3 @@
+intervention,independent_animals,sessions,behavior_delay_seconds,behavior_ci_low,behavior_ci_high,neural_progress_seconds,neural_ci_low,neural_ci_high,point_verified_from_local_trial_source,neural_point_verified_from_original_trial_source,arm,animals,seconds,lo,hi,negative
+ALM_silencing,11,22,0.596269041395,0.443477740566,0.76480751821,-0.22600389921,-0.33369021749,-0.11801182681,True,True,ALM_silencing,11,-0.10130258073,-0.182261021363,-0.0195918197307,8
+bilateral_D1SPN_inhibition,6,6,1.57662421308,0.854019887685,2.37897210518,-0.56985330844,-0.712546241353,-0.436850189189,True,True,bilateral_D1SPN_inhibition,6,-0.520362120403,-0.625760686152,-0.420915849388,6

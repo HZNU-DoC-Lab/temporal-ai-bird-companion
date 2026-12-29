@@ -1,0 +1,11 @@
+category,series,estimate,lower,upper,unit,title,scope,note
+Fold 1,GRU,23.081376432751632,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 2,GRU,26.083994755583184,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 3,GRU,19.02128329282204,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 4,GRU,21.71050319678971,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 5,GRU,13.233224874735704,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 1,LSTM,21.569223337468856,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 2,LSTM,29.13246204623676,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 3,LSTM,33.05944720723064,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 4,LSTM,24.368627387101903,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.
+Fold 5,LSTM,24.598521448165467,,,Error reduction (%),Both recurrent families improve in every fold,Five outer folds  •  a fold contains all seeds of a task group,The folds share training observations. Their spread is descriptive.

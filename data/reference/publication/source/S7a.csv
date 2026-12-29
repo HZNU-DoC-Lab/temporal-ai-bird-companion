@@ -1,0 +1,7 @@
+label,estimate,lower,upper,unit,source
+450 ms,10.9375384846,7.82830897184,14.1535543024,Milliseconds,data/paired.tsv
+550 ms,-5.66638740946,-9.12436890973,-2.28589653763,Milliseconds,data/paired.tsv
+650 ms,-11.3078434792,-15.5298328355,-7.03662100186,Milliseconds,data/paired.tsv
+850 ms,-16.2941141893,-21.9923693204,-10.3704445929,Milliseconds,data/paired.tsv
+1000 ms,-71.0946807594,-77.5713219296,-65.0480701493,Milliseconds,data/paired.tsv
+overall,-18.6850974705,-21.8389070836,-15.4982937836,Milliseconds,data/paired.tsv

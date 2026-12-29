@@ -1,0 +1,5 @@
+label,estimate,lower,upper,unit,source
+HVC-1,0.603052097401,,,Held-out correlation,data/birds.tsv
+HVC-2,0.375342872356,,,Held-out correlation,data/birds.tsv
+HVC-3,0.438653864592,,,Held-out correlation,data/birds.tsv
+RA-1,0.632124678057,,,Held-out correlation,data/birds.tsv

@@ -1,0 +1,5 @@
+label,estimate,lower,upper,unit,source
+GRU,185.188334648,,,Mean absolute error (ms),data/behavior_summary.tsv
+LSTM,186.278819822,,,Mean absolute error (ms),data/behavior_summary.tsv
+rate-RNN,384.474279576,,,Mean absolute error (ms),data/behavior_summary.tsv
+TCN,231.91793006,,,Mean absolute error (ms),data/behavior_summary.tsv

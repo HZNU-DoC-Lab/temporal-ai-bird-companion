@@ -1,0 +1,7 @@
+label,estimate,lower,upper,unit,source
+Boundary,-30.0024726304,,,Error reduction (%),data/primary.tsv
+Dimension,8.86063843232,,,Error reduction (%),data/primary.tsv
+Rotation,20.8423393494,,,Error reduction (%),data/primary.tsv
+Sequence,56.1835369889,,,Error reduction (%),data/primary.tsv
+Scaling,6.34597428773,,,Error reduction (%),data/primary.tsv
+Closure,20.6580039037,,,Error reduction (%),data/primary.tsv

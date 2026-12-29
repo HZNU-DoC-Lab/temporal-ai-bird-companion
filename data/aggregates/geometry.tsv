@@ -1,0 +1,85 @@
+panel	spec	contrast	metric	estimate	drop_cell_min	drop_cell_max	estimable_deletions	cells
+four	duration	lstm minus gru	rotationality	0.188829220263	0.124509947655	0.241698526553	12	12
+four	duration	lstm minus gru	participation_ratio	0.13066874476	-0.0939142123365	0.288250629759	12	12
+four	duration	lstm minus gru	sequentiality	-0.0785748790472	-0.0911423706236	-0.0552976754379	12	12
+four	duration	lstm minus gru	boundary_convergence	2.60456553894	1.13390640353	3.13233069717	12	12
+four	duration	lstm minus gru	trajectory_closure	-1.82465326477	-2.02856800882	-1.53953242372	12	12
+four	duration	lstm minus gru	temporal_scaling_gamma	0.323375868293	0.0964430965263	0.59090799065	12	12
+four	duration	rate_rnn minus gru	rotationality	0.00244947634528	-0.112979287997	0.0834207736352	12	12
+four	duration	rate_rnn minus gru	participation_ratio	-0.0650950324055	-0.328728403466	0.113377751238	12	12
+four	duration	rate_rnn minus gru	sequentiality	-0.0636290322925	-0.0990486580285	-0.0248217676007	12	12
+four	duration	rate_rnn minus gru	boundary_convergence	0.80735170045	-1.45047831898	1.31704411109	12	12
+four	duration	rate_rnn minus gru	trajectory_closure	-0.80979071438	-1.06325144884	-0.499367858601	12	12
+four	duration	rate_rnn minus gru	temporal_scaling_gamma	0.499023718143	0.167025526229	0.643246678612	12	12
+four	duration	tcn minus gru	rotationality	0.232580459963	0.156737362426	0.268993503944	12	12
+four	duration	tcn minus gru	participation_ratio	5.721010688	4.98082023989	6.1549142341	12	12
+four	duration	tcn minus gru	sequentiality	-0.170716871432	-0.188877155764	-0.139740414593	12	12
+four	duration	tcn minus gru	boundary_convergence	0.169004748729	-0.641237635545	0.400938730117	12	12
+four	duration	tcn minus gru	trajectory_closure	0.103528707691	-0.0236664117449	0.310300577952	12	12
+four	duration	tcn minus gru	temporal_scaling_gamma	0.148057477561	-0.109568934325	0.303335877668	12	12
+four	adjusted	lstm minus gru	rotationality	0.221178397681	0.162411953837	0.262703402991	12	12
+four	adjusted	lstm minus gru	participation_ratio	0.142213232986	-0.0835360656525	0.394770006649	12	12
+four	adjusted	lstm minus gru	sequentiality	-0.080389312206	-0.0918646434764	-0.0563777200284	12	12
+four	adjusted	lstm minus gru	boundary_convergence	2.69334285786	1.07475673182	3.1023597872	12	12
+four	adjusted	lstm minus gru	trajectory_closure	-1.87444328746	-2.08775013113	-1.60602664201	12	12
+four	adjusted	lstm minus gru	temporal_scaling_gamma	0.287826448205	0.0285215614052	0.567661638123	12	12
+four	adjusted	rate_rnn minus gru	rotationality	0.158767207155	0.0757979445784	0.273937959454	12	12
+four	adjusted	rate_rnn minus gru	participation_ratio	0.428810434668	0.013447232538	0.94657288031	12	12
+four	adjusted	rate_rnn minus gru	sequentiality	-0.11860271758	-0.138210132628	-0.0971318438466	12	12
+four	adjusted	rate_rnn minus gru	boundary_convergence	2.49638822344	0.879935385011	3.06929348907	12	12
+four	adjusted	rate_rnn minus gru	trajectory_closure	-1.42888302316	-1.6278257656	-1.13353936778	12	12
+four	adjusted	rate_rnn minus gru	temporal_scaling_gamma	0.485516290657	0.0169480534733	0.967997420937	12	12
+four	adjusted	tcn minus gru	rotationality	0.120174083537	0.0649616638824	0.182090708928	12	12
+four	adjusted	tcn minus gru	participation_ratio	5.12307144974	4.39393393597	5.57660759753	12	12
+four	adjusted	tcn minus gru	sequentiality	-0.146767863217	-0.181839374124	-0.122473140739	12	12
+four	adjusted	tcn minus gru	boundary_convergence	-0.162447669491	-1.15179184594	0.512561789491	12	12
+four	adjusted	tcn minus gru	trajectory_closure	0.471182813079	0.274409776264	0.634156230473	12	12
+four	adjusted	tcn minus gru	temporal_scaling_gamma	0.293722654445	-0.0349889620821	0.50591745286	12	12
+four	unique_R2	architecture	rotationality	0.0754613890073	0.040087724285	0.118633380765	12	12
+four	unique_R2	architecture	participation_ratio	0.371867579783	0.328003045698	0.413152478121	12	12
+four	unique_R2	architecture	sequentiality	0.253996272276	0.203312916321	0.362329515919	12	12
+four	unique_R2	architecture	boundary_convergence	0.0678747383096	0.0293380629068	0.195414852224	12	12
+four	unique_R2	architecture	trajectory_closure	0.40593878932	0.354339599434	0.454997235512	12	12
+four	unique_R2	architecture	temporal_scaling_gamma	0.0417109264495	0.00156861759015	0.140308322573	12	12
+four	unique_R2	behavior	rotationality	0.259241701879	0.223486064285	0.340998233951	12	12
+four	unique_R2	behavior	participation_ratio	0.0387555925652	0.0285316469325	0.068402373475	12	12
+four	unique_R2	behavior	sequentiality	0.0901232318739	0.0569230025205	0.155778168369	12	12
+four	unique_R2	behavior	boundary_convergence	0.095681560635	0.047450142842	0.243790525644	12	12
+four	unique_R2	behavior	trajectory_closure	0.0792029466742	0.051287939201	0.131841712544	12	12
+four	unique_R2	behavior	temporal_scaling_gamma	0.126968015556	0.0899563534741	0.187206327073	12	12
+three	duration	lstm minus gru	rotationality	0.0583960352904	0.0169869643028	0.0888154769075	12	12
+three	duration	lstm minus gru	participation_ratio	0.195912709145	0.0837929483674	0.289077510434	12	12
+three	duration	lstm minus gru	sequentiality	-0.0281941055049	-0.0342308889989	-0.0168053018696	12	12
+three	duration	lstm minus gru	boundary_convergence	0.29084472693	-0.34021819127	0.641814076199	12	12
+three	duration	lstm minus gru	trajectory_closure	-1.11760009943	-1.25626697716	-0.958638984296	12	12
+three	duration	lstm minus gru	temporal_scaling_gamma	0.125233351716	-0.00795772478753	0.214241505677	12	12
+three	duration	rate_rnn minus gru	rotationality	-0.0108953795247	-0.100780682297	0.0268566335615	12	12
+three	duration	rate_rnn minus gru	participation_ratio	-0.243450544672	-0.417462117865	-0.139360264291	12	12
+three	duration	rate_rnn minus gru	sequentiality	-0.0493252828747	-0.0668022355408	-0.0240947268241	12	12
+three	duration	rate_rnn minus gru	boundary_convergence	0.00920391139174	-1.35964067044	0.350548735145	12	12
+three	duration	rate_rnn minus gru	trajectory_closure	-1.01562420088	-1.11484963441	-0.723892764468	12	12
+three	duration	rate_rnn minus gru	temporal_scaling_gamma	0.541976063569	0.43064528564	0.630086628015	12	12
+three	adjusted	lstm minus gru	rotationality	0.0827278589455	0.0561532069216	0.0933596475481	12	12
+three	adjusted	lstm minus gru	participation_ratio	0.207258424776	0.13084255339	0.316024478976	12	12
+three	adjusted	lstm minus gru	sequentiality	-0.03081770712	-0.0371583260576	-0.0203344868329	12	12
+three	adjusted	lstm minus gru	boundary_convergence	0.213835110151	-0.395410392436	0.649645469304	12	12
+three	adjusted	lstm minus gru	trajectory_closure	-1.16175199452	-1.32193927055	-1.0148276407	12	12
+three	adjusted	lstm minus gru	temporal_scaling_gamma	0.092336579632	-0.0668414775291	0.186561158058	12	12
+three	adjusted	rate_rnn minus gru	rotationality	0.167221717551	0.0671059547098	0.241374323643	12	12
+three	adjusted	rate_rnn minus gru	participation_ratio	0.44323507065	0.226005752773	0.542738599406	12	12
+three	adjusted	rate_rnn minus gru	sequentiality	-0.107050358048	-0.12385242321	-0.0736287246401	12	12
+three	adjusted	rate_rnn minus gru	boundary_convergence	-0.151122141497	-0.642432211564	0.398876528978	12	12
+three	adjusted	rate_rnn minus gru	trajectory_closure	-1.5697878944	-1.79522296716	-1.13310036738	12	12
+three	adjusted	rate_rnn minus gru	temporal_scaling_gamma	0.441982043686	0.088537089235	0.649773041312	12	12
+three	unique_R2	architecture	rotationality	0.0446739833581	0.0115962755505	0.0892197026371	12	12
+three	unique_R2	architecture	participation_ratio	0.0381182914377	0.0124976268388	0.0533214005752	12	12
+three	unique_R2	architecture	sequentiality	0.163983094695	0.0924552653214	0.209953674597	12	12
+three	unique_R2	architecture	boundary_convergence	0.000946145847688	0.000321007240827	0.0233126271292	12	12
+three	unique_R2	architecture	trajectory_closure	0.217398231666	0.166366521022	0.278086262745	12	12
+three	unique_R2	architecture	temporal_scaling_gamma	0.0342287307175	0.00523061914748	0.0674072861898	12	12
+three	unique_R2	behavior	rotationality	0.162123566808	0.127132718161	0.212278291682	12	12
+three	unique_R2	behavior	participation_ratio	0.225278972226	0.184779495003	0.270835513359	12	12
+three	unique_R2	behavior	sequentiality	0.125752758763	0.0963940378475	0.19429977617	12	12
+three	unique_R2	behavior	boundary_convergence	0.0334943012893	0.0323388930423	0.0871461926141	12	12
+three	unique_R2	behavior	trajectory_closure	0.0693629141028	0.0481336860043	0.0942065329754	12	12
+three	unique_R2	behavior	temporal_scaling_gamma	0.0231361858772	0.0144655970485	0.0732147277338	12	12

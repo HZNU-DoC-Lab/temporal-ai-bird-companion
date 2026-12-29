@@ -1,0 +1,251 @@
+schema_version: "1.0"
+study_id: timing_geometry_v1
+study_mode: ordinary
+research_mode: exploratory
+design_revision_config: config/biological_revision_20260929.json
+exploratory_design: docs/PREDICTIVE_UPGRADE_20260929.md
+title: "Temporal Dynamics Across Tasks and Neural Systems: An Exploratory Atlas"
+master_seed: 20260819
+time_unit: seconds
+
+# Legacy section name retained for estimator/workflow compatibility, not claims.
+confirmatory:
+  legacy_analysis_ids: [H1, H2, H3, H4]
+  geometry_order:
+    - rotationality
+    - trajectory_closure
+    - participation_ratio
+    - temporal_scaling_gamma
+    - sequentiality
+    - boundary_convergence
+  primary_endpoint: biological_mean_standardized_geometry_mae
+  causal_endpoint: mouse_optogenetic_timing_and_population_progress
+  require_positive_improvement_over_marginal_mean: false
+  shuffled_null_count: 1000
+  permutation_plus_one_correction: true
+
+demand_space:
+  recurrence_depth: [1, 2, 3, 4, 6, 8]
+  anchoring_probability: [0.0, 0.3333333333333333, 0.6666666666666666, 1.0]
+  base_interval_seconds: [0.300, 0.627, 1.312, 2.744, 5.738, 12.000]
+  sequence_templates:
+    homogeneous: [1.0, 1.0, 1.0, 1.0, 1.0]
+    alternating: [1.0, 0.7, 1.3, 0.7, 1.3]
+    ordinal: [1.0, 0.6, 1.3, 0.8, 1.3]
+  architectures: [rate_rnn, gru, lstm]
+  seeds_per_cell: 5
+  expected_cells: 432
+  expected_full_networks: 6480
+
+task_generator:
+  dt_seconds: 0.010
+  calibration_pulses: 3
+  tempo_log_sd: 0.05
+  tempo_clip_fraction: [0.85, 1.15]
+  target_pulse_sigma_seconds: 0.020
+  primary_anchor_jitter_fraction: 0.01
+  primary_input_noise_sd: 0.02
+  pulse_amplitude: 1.0
+  end_padding_sigma: 4.0
+
+network:
+  hidden_units: 128
+  rate_time_constant_seconds: 0.100
+  initial_spectral_radius: 0.9
+  readout: sigmoid
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  gradient_clip_norm: 1.0
+  activity_penalty: 0.0001
+  batch_size: 128
+  microbatch_size: 16
+  max_updates: 50000
+  validation_trials: 2048
+  early_stopping_patience_updates: 5000
+  checkpoint_metric: validation_total_loss
+  mixed_precision: true
+
+event_detection:
+  probability_threshold: 0.5
+  refractory_interval_fraction: 0.25
+
+generalization:
+  tempo_multipliers: [0.75, 0.90, 1.10, 1.25]
+  shifted_anchor_fractions: [-0.10, 0.10]
+  tempo_step_fraction: 0.20
+  tempo_step_after_target: 3
+  perturbation_norm_fraction: 0.10
+  perturbation_phases: [0.10, 0.30, 0.50, 0.70, 0.90]
+  jitter_sensitivity_fractions: [0.0, 0.02, 0.05]
+  input_noise_sensitivity_sd: [0.0, 0.05, 0.10]
+
+causal_perturbation:
+  role: model_only_time_constant_sensitivity
+  legacy_temperature_labels: retained_for_compatibility_not_used_by_ordinary_study
+  architecture: rate_rnn
+  time_constant_multipliers: [0.8, 0.9, 1.1, 1.2]
+  warmed_primary_tau_multiplier: 0.8
+  cooled_primary_tau_multiplier: 1.2
+  matched_demand:
+    recurrence_depth: 1
+    anchoring_probability: 0.0
+    sequence_template: homogeneous
+    base_interval_seconds_min: 0.6
+    base_interval_seconds_max: 2.4
+  h3_single_shot_dataset_id: macaque_dmfc_dandi_000130
+  h3_recurrent_dataset_id: macaque_mpc_gnode_d315b3
+
+behaviour:
+  minimum_events: 4
+  sensitivity_interval_median_bounds: [0.25, 4.0]
+  variance_growth_min_sequences: 20
+  allan_deviation_robustness: true
+
+geometry:
+  observation_timebase:
+    rotationality: phase_normalized
+    trajectory_closure: phase_normalized
+    participation_ratio: phase_normalized
+    temporal_scaling_gamma: real_time_speed_from_phase_matched_path
+    sequentiality: phase_normalized
+    boundary_convergence: phase_normalized
+  pca_variance_threshold: 0.80
+  pca_max_components: 20
+  pca_sensitivity_thresholds: [0.70, 0.90]
+  linear_dynamics_ridge: 1.0e-6
+  derivative: central_difference
+  closure_aggregation: mean_consecutive_boundary_distance_over_median_radius
+  speed_definition: trajectory_path_length_over_physical_duration
+  scaling_regression: ordinary_least_squares_log_speed_on_log_interval
+  sequentiality:
+    smoothing_bins: 5
+    monotonic_violation_fraction: 0.10
+    peak_half_width_bins: 1
+    combination: arithmetic_mean_unimodality_and_ridge_contrast
+  convergence_aggregation: median_pairwise_boundary_distance_over_mid_interval_distance
+  degenerate_state_conventions:
+    rotationality_no_operator_energy: 0.0
+    closure_zero_radius: 0.0
+    participation_zero_variance: 0.0
+    temporal_scaling_insufficient_positive_speeds: 0.0
+    boundary_convergence_zero_midpoint_separation: 1.0
+    single_shot_closure_reference: production_start_to_only_target
+  control_realisations: 1000
+  informative_control_quantile: 0.99
+  standardization_reference: artificial_training_set
+
+mapping:
+  candidates: [sparse_variational_gp, ridge]
+  selection_split: leave_one_demand_cell_out
+  group_columns: [recurrence_depth, anchoring_probability, base_interval_seconds, sequence_template]
+  gp:
+    kernel: matern_3_2_ard
+    inducing_points: 256
+    inducing_initialization: kmeans
+    steps: 3000
+    learning_rate: 0.01
+    early_stopping_patience: 300
+  ridge:
+    penalties: [0.0001, 0.000177827941, 0.000316227766, 0.000562341325, 0.001, 0.00177827941, 0.00316227766, 0.00562341325, 0.01, 0.0177827941, 0.0316227766, 0.0562341325, 0.1, 0.177827941, 0.316227766, 0.562341325, 1.0, 1.77827941, 3.16227766, 5.62341325, 10.0, 17.7827941, 31.6227766, 56.2341325, 100.0, 177.827941, 316.227766, 562.341325, 1000.0, 1778.27941, 3162.27766, 5623.41325, 10000.0]
+  shuffle_columns: [recurrence_depth, anchoring_probability, sequence_template]
+  preserve_columns: [architecture, seed, base_interval_seconds]
+
+benchmark:
+  families: [scalar_accumulator, phase_oscillator, ordinal_sequence]
+  train_trials_per_cell: 5000
+  evaluation_trials_per_cell: 2000
+  primary_score: event_time_mse_over_interval_squared
+  complexity_penalty: 0.001
+  complexity_sensitivity: [0.0, 0.0001, 0.01, 0.1]
+
+controls:
+  network_families: [untrained, explicit_tempo, fixed_tempo, explicit_target_position]
+  representative_cells:
+    - [1, 0.0, 0.300, homogeneous]
+    - [1, 0.0, 12.000, homogeneous]
+    - [8, 0.0, 0.300, homogeneous]
+    - [8, 0.0, 12.000, homogeneous]
+    - [8, 1.0, 0.627, homogeneous]
+    - [8, 0.0, 0.627, ordinal]
+    - [4, 0.6666666666666666, 2.744, alternating]
+    - [3, 0.3333333333333333, 5.738, ordinal]
+  representative_seeds: [0, 1]
+  horizon_recurrence_depths: [1, 8]
+  horizon_anchoring_probability: 0.0
+  horizon_sequence_template: homogeneous
+
+execution_profiles:
+  smoke:
+    numerical_policy: legacy_warn_v1
+    recurrence_depth: [1, 3]
+    anchoring_probability: [0.0, 1.0]
+    base_interval_seconds: [0.300]
+    sequence_templates: [homogeneous, ordinal]
+    architectures: [rate_rnn]
+    seeds: [0]
+    hidden_units: 16
+    batch_size: 8
+    microbatch_size: 8
+    max_updates: 5
+    validation_trials: 16
+  pilot:
+    # Keep the active pilot's numerical semantics unchanged.
+    numerical_policy: legacy_warn_v1
+    explicit_cells:
+      - [1, 0.0, 0.300, homogeneous]
+      - [1, 0.0, 12.000, homogeneous]
+      - [8, 0.0, 0.300, homogeneous]
+      - [8, 0.0, 12.000, homogeneous]
+      - [8, 1.0, 0.627, homogeneous]
+      - [8, 0.0, 0.627, ordinal]
+      - [4, 0.6666666666666666, 2.744, alternating]
+      - [3, 0.3333333333333333, 5.738, ordinal]
+    architectures: [rate_rnn, gru, lstm]
+    seeds: [0, 1, 2, 3, 4]
+    max_updates: 2000
+    validation_trials: 512
+  full:
+    use_complete_demand_space: true
+    # A scheduled preflight produces this receipt before any full training.
+    numerical_policy: strict_cuda_v1
+    numerical_policy_receipt: provenance/cuda-determinism-20261004/receipt.json
+
+stage_gates:
+  stage0_required_files:
+    - results/environment_report.json
+    - registration/environment_lock.json
+    - results/stage0/qualification.tsv
+    - results/stage0/source_manifest.sha256
+    - results/stage0/demand_placements_adjudicated.tsv
+  stage1_required_files:
+    - results/full/stage1/network_index.parquet
+    - results/full/stage1/artificial_geometry.parquet
+    - results/full/stage1/artificial_behaviour.parquet
+    - results/full/stage1/benchmark_scores.parquet
+    - results/full/stage1/h1_variance_decomposition.parquet
+    - results/full/stage1/time_constant_perturbations.parquet
+    - results/full/stage1/control_geometry.parquet
+    - results/full/stage1/control_behaviour.parquet
+    - results/full/stage1/control_training.parquet
+  stage2_required_files:
+    - results/stage2/selected_mapping.json
+    - results/stage2/artificial_standardization.json
+    - results/stage2/biological_predictions.parquet
+    - results/stage2/marginal_mean_predictions.parquet
+    - results/stage2/demand_shuffle_predictions.parquet
+    - results/stage2/model_tau_sensitivity.json
+  forbidden_before_registration:
+    - "data/custodian/**/neural_geometry*"
+    - "data/custodian/**/rodent_temperature_geometry_long.parquet"
+    - "results/stage3/**"
+    - "**/observed_biological_geometry*"
+  stage3_approval_file: registration/UNBLIND_APPROVED.json
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  custodian: data/custodian
+  results: results
+  logs: logs
+  registration: registration

@@ -1,0 +1,4 @@
+label,estimate,lower,upper,unit,source
+Shuffle,-0.017687960835,-0.0284175743754,-0.0080742208917,Excess standardized MAE,frozen/paired.json
+Duration,0.0458003297453,0.0249090896613,0.0666915698294,Excess standardized MAE,frozen/paired.json
+No change,0.2293136787,0.179395979882,0.27348814339,Excess standardized MAE,frozen/paired.json

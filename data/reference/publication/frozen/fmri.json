@@ -1,0 +1,16 @@
+{
+  "people": 30,
+  "runs": 89,
+  "events": 2121,
+  "slices": [
+    35
+  ],
+  "pain": 3.368927937710438,
+  "neutral": 3.3378821825396825,
+  "delta_s": 0.03104575517075518,
+  "interval": [
+    -0.00741853511303505,
+    0.07301258664021158
+  ],
+  "alignment": "run only; no volume zero trigger"
+}

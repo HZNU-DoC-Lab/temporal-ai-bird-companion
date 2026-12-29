@@ -1,0 +1,85 @@
+panel,spec,contrast,metric,estimate,drop_cell_min,drop_cell_max,estimable_deletions,cells
+four,duration,lstm minus gru,rotationality,0.18882922,0.124509948,0.241698527,12,12
+four,duration,lstm minus gru,participation_ratio,0.130668745,-0.0939142123,0.28825063,12,12
+four,duration,lstm minus gru,sequentiality,-0.078574879,-0.0911423706,-0.0552976754,12,12
+four,duration,lstm minus gru,boundary_convergence,2.60456554,1.1339064,3.1323307,12,12
+four,duration,lstm minus gru,trajectory_closure,-1.82465326,-2.02856801,-1.53953242,12,12
+four,duration,lstm minus gru,temporal_scaling_gamma,0.323375868,0.0964430965,0.590907991,12,12
+four,duration,rate_rnn minus gru,rotationality,0.00244947635,-0.112979288,0.0834207736,12,12
+four,duration,rate_rnn minus gru,participation_ratio,-0.0650950324,-0.328728403,0.113377751,12,12
+four,duration,rate_rnn minus gru,sequentiality,-0.0636290323,-0.099048658,-0.0248217676,12,12
+four,duration,rate_rnn minus gru,boundary_convergence,0.8073517,-1.45047832,1.31704411,12,12
+four,duration,rate_rnn minus gru,trajectory_closure,-0.809790714,-1.06325145,-0.499367859,12,12
+four,duration,rate_rnn minus gru,temporal_scaling_gamma,0.499023718,0.167025526,0.643246679,12,12
+four,duration,tcn minus gru,rotationality,0.23258046,0.156737362,0.268993504,12,12
+four,duration,tcn minus gru,participation_ratio,5.72101069,4.98082024,6.15491423,12,12
+four,duration,tcn minus gru,sequentiality,-0.170716871,-0.188877156,-0.139740415,12,12
+four,duration,tcn minus gru,boundary_convergence,0.169004749,-0.641237636,0.40093873,12,12
+four,duration,tcn minus gru,trajectory_closure,0.103528708,-0.0236664117,0.310300578,12,12
+four,duration,tcn minus gru,temporal_scaling_gamma,0.148057478,-0.109568934,0.303335878,12,12
+four,adjusted,lstm minus gru,rotationality,0.221178398,0.162411954,0.262703403,12,12
+four,adjusted,lstm minus gru,participation_ratio,0.142213233,-0.0835360657,0.394770007,12,12
+four,adjusted,lstm minus gru,sequentiality,-0.0803893122,-0.0918646435,-0.05637772,12,12
+four,adjusted,lstm minus gru,boundary_convergence,2.69334286,1.07475673,3.10235979,12,12
+four,adjusted,lstm minus gru,trajectory_closure,-1.87444329,-2.08775013,-1.60602664,12,12
+four,adjusted,lstm minus gru,temporal_scaling_gamma,0.287826448,0.0285215614,0.567661638,12,12
+four,adjusted,rate_rnn minus gru,rotationality,0.158767207,0.0757979446,0.273937959,12,12
+four,adjusted,rate_rnn minus gru,participation_ratio,0.428810435,0.0134472325,0.94657288,12,12
+four,adjusted,rate_rnn minus gru,sequentiality,-0.118602718,-0.138210133,-0.0971318438,12,12
+four,adjusted,rate_rnn minus gru,boundary_convergence,2.49638822,0.879935385,3.06929349,12,12
+four,adjusted,rate_rnn minus gru,trajectory_closure,-1.42888302,-1.62782577,-1.13353937,12,12
+four,adjusted,rate_rnn minus gru,temporal_scaling_gamma,0.485516291,0.0169480535,0.967997421,12,12
+four,adjusted,tcn minus gru,rotationality,0.120174084,0.0649616639,0.182090709,12,12
+four,adjusted,tcn minus gru,participation_ratio,5.12307145,4.39393394,5.5766076,12,12
+four,adjusted,tcn minus gru,sequentiality,-0.146767863,-0.181839374,-0.122473141,12,12
+four,adjusted,tcn minus gru,boundary_convergence,-0.162447669,-1.15179185,0.512561789,12,12
+four,adjusted,tcn minus gru,trajectory_closure,0.471182813,0.274409776,0.63415623,12,12
+four,adjusted,tcn minus gru,temporal_scaling_gamma,0.293722654,-0.0349889621,0.505917453,12,12
+four,unique_R2,architecture,rotationality,0.075461389,0.0400877243,0.118633381,12,12
+four,unique_R2,architecture,participation_ratio,0.37186758,0.328003046,0.413152478,12,12
+four,unique_R2,architecture,sequentiality,0.253996272,0.203312916,0.362329516,12,12
+four,unique_R2,architecture,boundary_convergence,0.0678747383,0.0293380629,0.195414852,12,12
+four,unique_R2,architecture,trajectory_closure,0.405938789,0.354339599,0.454997236,12,12
+four,unique_R2,architecture,temporal_scaling_gamma,0.0417109264,0.00156861759,0.140308323,12,12
+four,unique_R2,behavior,rotationality,0.259241702,0.223486064,0.340998234,12,12
+four,unique_R2,behavior,participation_ratio,0.0387555926,0.0285316469,0.0684023735,12,12
+four,unique_R2,behavior,sequentiality,0.0901232319,0.0569230025,0.155778168,12,12
+four,unique_R2,behavior,boundary_convergence,0.0956815606,0.0474501428,0.243790526,12,12
+four,unique_R2,behavior,trajectory_closure,0.0792029467,0.0512879392,0.131841713,12,12
+four,unique_R2,behavior,temporal_scaling_gamma,0.126968016,0.0899563535,0.187206327,12,12
+three,duration,lstm minus gru,rotationality,0.0583960353,0.0169869643,0.0888154769,12,12
+three,duration,lstm minus gru,participation_ratio,0.195912709,0.0837929484,0.28907751,12,12
+three,duration,lstm minus gru,sequentiality,-0.0281941055,-0.034230889,-0.0168053019,12,12
+three,duration,lstm minus gru,boundary_convergence,0.290844727,-0.340218191,0.641814076,12,12
+three,duration,lstm minus gru,trajectory_closure,-1.1176001,-1.25626698,-0.958638984,12,12
+three,duration,lstm minus gru,temporal_scaling_gamma,0.125233352,-0.00795772479,0.214241506,12,12
+three,duration,rate_rnn minus gru,rotationality,-0.0108953795,-0.100780682,0.0268566336,12,12
+three,duration,rate_rnn minus gru,participation_ratio,-0.243450545,-0.417462118,-0.139360264,12,12
+three,duration,rate_rnn minus gru,sequentiality,-0.0493252829,-0.0668022355,-0.0240947268,12,12
+three,duration,rate_rnn minus gru,boundary_convergence,0.00920391139,-1.35964067,0.350548735,12,12
+three,duration,rate_rnn minus gru,trajectory_closure,-1.0156242,-1.11484963,-0.723892764,12,12
+three,duration,rate_rnn minus gru,temporal_scaling_gamma,0.541976064,0.430645286,0.630086628,12,12
+three,adjusted,lstm minus gru,rotationality,0.0827278589,0.0561532069,0.0933596475,12,12
+three,adjusted,lstm minus gru,participation_ratio,0.207258425,0.130842553,0.316024479,12,12
+three,adjusted,lstm minus gru,sequentiality,-0.0308177071,-0.0371583261,-0.0203344868,12,12
+three,adjusted,lstm minus gru,boundary_convergence,0.21383511,-0.395410392,0.649645469,12,12
+three,adjusted,lstm minus gru,trajectory_closure,-1.16175199,-1.32193927,-1.01482764,12,12
+three,adjusted,lstm minus gru,temporal_scaling_gamma,0.0923365796,-0.0668414775,0.186561158,12,12
+three,adjusted,rate_rnn minus gru,rotationality,0.167221718,0.0671059547,0.241374324,12,12
+three,adjusted,rate_rnn minus gru,participation_ratio,0.443235071,0.226005753,0.542738599,12,12
+three,adjusted,rate_rnn minus gru,sequentiality,-0.107050358,-0.123852423,-0.0736287246,12,12
+three,adjusted,rate_rnn minus gru,boundary_convergence,-0.151122141,-0.642432212,0.398876529,12,12
+three,adjusted,rate_rnn minus gru,trajectory_closure,-1.56978789,-1.79522297,-1.13310037,12,12
+three,adjusted,rate_rnn minus gru,temporal_scaling_gamma,0.441982044,0.0885370892,0.649773041,12,12
+three,unique_R2,architecture,rotationality,0.0446739834,0.0115962756,0.0892197026,12,12
+three,unique_R2,architecture,participation_ratio,0.0381182914,0.0124976268,0.0533214006,12,12
+three,unique_R2,architecture,sequentiality,0.163983095,0.0924552653,0.209953675,12,12
+three,unique_R2,architecture,boundary_convergence,0.000946145848,0.000321007241,0.0233126271,12,12
+three,unique_R2,architecture,trajectory_closure,0.217398232,0.166366521,0.278086263,12,12
+three,unique_R2,architecture,temporal_scaling_gamma,0.0342287307,0.00523061915,0.0674072862,12,12
+three,unique_R2,behavior,rotationality,0.162123567,0.127132718,0.212278292,12,12
+three,unique_R2,behavior,participation_ratio,0.225278972,0.184779495,0.270835513,12,12
+three,unique_R2,behavior,sequentiality,0.125752759,0.0963940378,0.194299776,12,12
+three,unique_R2,behavior,boundary_convergence,0.0334943013,0.032338893,0.0871461926,12,12
+three,unique_R2,behavior,trajectory_closure,0.0693629141,0.048133686,0.094206533,12,12
+three,unique_R2,behavior,temporal_scaling_gamma,0.0231361859,0.014465597,0.0732147277,12,12

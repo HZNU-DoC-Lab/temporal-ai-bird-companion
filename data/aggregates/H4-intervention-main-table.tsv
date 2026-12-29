@@ -1,0 +1,3 @@
+intervention	independent_animals	sessions	behavior_delay_seconds	behavior_ci_low	behavior_ci_high	neural_progress_seconds	neural_ci_low	neural_ci_high	point_verified_from_local_trial_source	neural_point_verified_from_original_trial_source
+ALM_silencing	11	22	0.5962690413952507	0.4434777405660752	0.7648075182103287	-0.22600389920971667	-0.3336902174896667	-0.11801182681043368	True	True
+bilateral_D1SPN_inhibition	6	6	1.5766242130800163	0.8540198876848707	2.3789721051807184	-0.5698533084399918	-0.7125462413533926	-0.4368501891891073	True	True

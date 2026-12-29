@@ -1,0 +1,27 @@
+{
+  "Herbst": {
+    "run": "birds-public-local-meg-behavior-d920c142cd09",
+    "task": "c5d00fa06559908584f2bcb6b7b2b27ab6c6ef355bd0d4b8ba7fc82fc7a6648e",
+    "attempt": "11d438bdb6374f369773879b400c5857",
+    "result": {
+      "people": 23,
+      "trials": 6746,
+      "cells": 138
+    }
+  },
+  "coverage": {
+    "Run": "birds-proposal-delivery-6b360c41d-00336314b",
+    "Task": "75de32407bc23a1675e0dc5630b2f29956a1d9be8cc05fe4cfe374fda12ecbe5",
+    "release": "7977e4490003a51a5ae96876cc3a08de39012739"
+  },
+  "Breska": {
+    "task": "44368a065d220f074c297239ef903c42bce453f8538d18ffba70f719dce1c79b",
+    "run": "birds-public-local-eeg-behavior-f1c102826e5d",
+    "attempt": "24a15357884e490f8bf4a37dcfc8bbdb",
+    "result": {
+      "people": 21,
+      "trials": 8423,
+      "cells": 472
+    }
+  }
+}

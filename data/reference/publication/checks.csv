@@ -1,0 +1,76 @@
+comparison,status
+full MAE gain,pass
+representative gain,pass
+distinct architecture cells,pass
+distinct representative positions,pass
+all_available gru denominators,pass
+all_available gru conditional timing,pass
+all_available lstm denominators,pass
+all_available lstm conditional timing,pass
+all_available rate_rnn denominators,pass
+all_available rate_rnn conditional timing,pass
+all_available tcn denominators,pass
+all_available tcn conditional timing,pass
+four gru denominators,pass
+four gru conditional timing,pass
+four lstm denominators,pass
+four lstm conditional timing,pass
+four rate_rnn denominators,pass
+four rate_rnn conditional timing,pass
+four tcn denominators,pass
+four tcn conditional timing,pass
+three gru denominators,pass
+three gru conditional timing,pass
+three lstm denominators,pass
+three lstm conditional timing,pass
+three rate_rnn denominators,pass
+three rate_rnn conditional timing,pass
+control model counts,pass
+distinct matched blocks,pass
+mouse cohort identity,pass
+EEG decomposition,pass
+EEG four-feature weights,pass
+paired EEG model,pass
+paired EEG duration,pass
+paired EEG mean,pass
+paired EEG shuffle,pass
+clock Hz,pass
+clock mean_interval_ms,pass
+fMRI event contrast,pass
+Herbst source n,pass
+Herbst target durations,pass
+F1a unique finite endpoint,pass
+F1b unique finite endpoint,pass
+F2a unique finite endpoint,pass
+F2b unique finite endpoint,pass
+F3a unique finite endpoint,pass
+F3b unique finite endpoint,pass
+F4a unique finite endpoint,pass
+F4b unique finite endpoint,pass
+F5a unique finite endpoint,pass
+F5b unique finite endpoint,pass
+F6a unique finite endpoint,pass
+F6b unique finite endpoint,pass
+F7a unique finite endpoint,pass
+F7b unique finite endpoint,pass
+S1a unique finite endpoint,pass
+S1b unique finite endpoint,pass
+S2a unique finite endpoint,pass
+S2b unique finite endpoint,pass
+baseline cells,pass
+S3a unique finite endpoint,pass
+S3b unique finite endpoint,pass
+S4a unique finite endpoint,pass
+S4b unique finite endpoint,pass
+S5a unique finite endpoint,pass
+S5b unique finite endpoint,pass
+S6a unique finite endpoint,pass
+S6b unique finite endpoint,pass
+S7a unique finite endpoint,pass
+S7b unique finite endpoint,pass
+S8a unique finite endpoint,pass
+S8b unique finite endpoint,pass
+S9a unique finite endpoint,pass
+S9b unique finite endpoint,pass
+Breska behavioral cells,pass
+Breska behavioral trials,pass

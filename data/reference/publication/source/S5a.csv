@@ -1,0 +1,4 @@
+label,estimate,lower,upper,unit,source
+1.6 s,15.5401221157,10.790632988,20.4231854876,Percentage points,frozen/Herbst.tsv
+2.4 s,15.3860522376,10.428061906,20.9078266752,Percentage points,frozen/Herbst.tsv
+3.6 s,11.9440745238,7.48204804633,16.4651409981,Percentage points,frozen/Herbst.tsv

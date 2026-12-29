@@ -1,0 +1,6 @@
+label,estimate,lower,upper,unit,source
+All four,0.529395797264,0.498931788453,0.548183990879,Excess standardized MAE,frozen/versus-shuffle.tsv
+Rotation,0.568038419584,0.50029866964,0.605533565849,Excess standardized MAE,frozen/versus-shuffle.tsv
+Endpoint,0.218861945247,0.212976164537,0.22327628078,Excess standardized MAE,frozen/versus-shuffle.tsv
+Dimension,0.4705754941,0.423220873173,0.49455746389,Excess standardized MAE,frozen/versus-shuffle.tsv
+Sequence,0.860107330126,0.837118497392,0.877348954675,Excess standardized MAE,frozen/versus-shuffle.tsv

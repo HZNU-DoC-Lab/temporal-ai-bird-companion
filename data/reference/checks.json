@@ -1,0 +1,10 @@
+{
+  "main_models": 4160,
+  "zero_detection": 1455,
+  "representative_models": 192,
+  "heldout_metric_errors": 1008,
+  "controls": 128,
+  "mechanism_cells": 432,
+  "sct_change_ms": -18.685097,
+  "perturbations": 240
+}

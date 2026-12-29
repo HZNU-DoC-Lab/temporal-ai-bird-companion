@@ -1,0 +1,5 @@
+label,estimate,lower,upper,unit,source
+ALM / lick,0.596269041395,0.443477740566,0.76480751821,Seconds,data/H4-intervention-main-table.tsv
+ALM / neural,-0.22600389921,-0.33369021749,-0.11801182681,Seconds,data/H4-intervention-main-table.tsv
+D1 / lick,1.57662421308,0.854019887685,2.37897210518,Seconds,data/H4-intervention-main-table.tsv
+D1 / neural,-0.56985330844,-0.712546241353,-0.436850189189,Seconds,data/H4-intervention-main-table.tsv

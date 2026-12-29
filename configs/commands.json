@@ -1,0 +1,68 @@
+{
+  "outputs": {
+    "figures": [
+      "visualization/build-statistics/**/*.png"
+    ],
+    "statistics": [
+      "outputs/grid/comparison.csv",
+      "outputs/shuffles/F1_shuffle.csv",
+      "outputs/shuffles/shuffle_errors.csv"
+    ]
+  },
+  "verify": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "scripts/check_release.py"
+      ]
+    }
+  ],
+  "statistics": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "research/main_grid.py",
+        "--output",
+        "outputs/grid",
+        "--reference",
+        "data/metric-errors.tsv"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "analysis.py"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "check_sensitivity.py"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "research/task_shuffles.py",
+        "--output",
+        "outputs/shuffles",
+        "--reference",
+        "visualization/source/F1_shuffle.csv"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "visualization/build.py"
+      ]
+    }
+  ]
+}
