@@ -1,4 +1,5 @@
 """Post hoc checks for Figs. 1h and 3g,h and Supplementary Note 5."""
+
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -190,6 +191,99 @@ def meg(root):
     return pd.DataFrame(output)
 
 
+def ica(root):
+    """Cross-check released group summaries and recompute Holm adjustments."""
+    from development.scripts.meg_duration import holm
+
+    def load(name):
+        return read(root / ("data/sensitivity/ica_" + name + ".csv"))
+
+    coverage = load("counts").set_index("branch")
+    qc = load("component_summary").set_index("stat")
+    if not coverage.index.is_unique or set(coverage.index) != {
+        "SSS50",
+        "ICA10",
+        "ICA10_paper",
+    }:
+        raise ValueError("Incorrect MEG branch keys")
+    h2, h3, draws, exclusions, conditions = map(
+        load, ["H2_comparison", "H3_comparison", "draws", "exclusions", "conditions"]
+    )
+    if len(draws) != 4000 or len(h2) != 6 or len(h3) != 72 or len(conditions) != 18:
+        raise ValueError("Unexpected MEG comparison size")
+    rows = []
+    for name in ["ICA10", "ICA10_paper"]:
+        n = coverage.loc[name]
+        trials = conditions[conditions.branch == name]
+        reasons = exclusions[exclusions.branch == name]
+        same(
+            [
+                trials.usable.sum(),
+                reasons.loc[reasons.reason == "retained", "trials"].sum(),
+                reasons.trials.sum(),
+            ],
+            [n.retained, n.analysed_trials, qc.loc["sum", "all"]],
+        )
+        same(
+            reasons.loc[reasons.original, "trials"].sum(),
+            coverage.loc["SSS50", "retained"],
+        )
+        if (
+            len(trials) != 6
+            or not trials.people.eq(20).all()
+            or n.people_all6 != 20
+            or n.cells != 120
+            or n.min_trials < 8
+        ):
+            raise ValueError("Incomplete MEG cohort")
+        comparisons = h3[h3.branch == name]
+        if (
+            len(comparisons) != 24
+            or not comparisons.n.eq(20).all()
+            or comparisons.duplicated(["total", "metric", "mode"]).any()
+        ):
+            raise ValueError("Paired trial grid mismatch")
+        same(holm(comparisons.p), comparisons.holm24)
+        for mode in ["paired", "duration_HC3"]:
+            part = comparisons[comparisons["mode"] == mode]
+            if len(part) != 12:
+                raise ValueError("Incomplete correction family")
+            same(holm(part.p), part.holm12)
+        for mode in ["frozen", "scale"]:
+            subset = h2[(h2.branch == name) & (h2["mode"] == mode)]
+            if len(subset) != 1:
+                raise ValueError("Invalid prediction key")
+            r = subset.iloc[0]
+            err = draws[(draws.branch == name) & (draws["mode"] == mode)].sort_values(
+                "shuffle"
+            )
+            same(err.shuffle, np.arange(1, 1001))
+            delta = err.mae - r.model
+            same(
+                [(delta < -1e-12).sum(), (delta.abs() <= 1e-12).sum()],
+                [r.null_better, r.null_tied],
+            )
+            same(
+                np.percentile(err.mae, [2.5, 50, 97.5]),
+                [r.null025, r.null50, r.null975],
+            )
+            same(
+                [r.model - r.total, r.model - r["mean"], r.model - r.duration],
+                [r.vs_total, r.vs_mean, r.vs_duration],
+            )
+            rows.append(
+                dict(
+                    branch=name,
+                    mode=mode,
+                    people=r.people,
+                    trials=n.retained,
+                    ai_minus_total=r.vs_total,
+                    better=r.null_better,
+                )
+            )
+    return pd.DataFrame(rows)
+
+
 def main():
     root = Path.cwd()
     out = root / "outputs/sensitivity"
@@ -202,6 +296,9 @@ def main():
         if name != "rate_tasks":
             print(frame.to_string(index=False))
     summary = meg(root)
+    checks = ica(root)
+    checks.to_csv(out / "ica_checks.csv", index=False)
+    print(checks.to_string(index=False))
     summary.to_csv(out / "threshold_checks.csv", index=False)
     print(summary.to_string(index=False))
 

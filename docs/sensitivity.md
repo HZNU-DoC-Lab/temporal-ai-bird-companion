@@ -4,7 +4,37 @@
 
 ## What changed
 
-This v0.1.1 release includes the MEG threshold analysis. An earlier build under the same version was withdrawn. Identify this edition by the presence of [meg_draws.csv](../data/sensitivity/meg_draws.csv) and verify the downloads against the SHA-256 file on the release page. The [v0.1.0 release](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.0) remains available.
+Version v0.1.2 adds two post hoc ICA variants to the [v0.1.1 analyses](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1). The original figures and the earlier releases remain unchanged.
+
+### Post hoc ICA sensitivity in Supplementary Note 5
+
+We used the same 20 participants and eight runs per participant in both variants. The [published study](https://doi.org/10.1016/j.isci.2025.114212) describes a 20,000 fT/cm gradiometer threshold. The [configuration](https://osf.io/p6m7s/) specifies 2,000 fT/cm. We reused one ICA solution per participant. The two settings retained 5,253 trials (code) and 5,468 (article), respectively, versus 5,719 in the original analysis. All participants contributed to every condition.
+
+At 1.6 s, the three-minus-one endpoint distance estimated at equal reproduction time was 0.582 or 0.625 (Holm P = 0.00059 or 0.00571 across 24 comparisons per procedure). Neither unadjusted comparison survived correction. At 2.4 s the article setting gave P = 0.0379 within the 12 adjusted tests and 0.0792 across 24. Corrections were separate for each preprocessing procedure. At 1.6 s only three people per ICA variant had a non-positive difference in response time. The number of presses also varied with interval count. Changes in filtering and epoch selection accompany ICA. These analyses share the same participants and do not independently replicate the effect.
+
+Neither calibrated model beat the total-duration or mean baseline. Of the 1,000 calibrated shuffles, 118 and 164 had lower error than the model. In both variants all 1,000 uncalibrated shuffles had lower error than the frozen model.
+
+| Table | Contents |
+|---|---|
+| [Counts](../data/sensitivity/ica_counts.csv) and [conditions](../data/sensitivity/ica_conditions.csv) | Sample coverage by branch, interval count and target duration in seconds |
+| [Components](../data/sensitivity/ica_component_summary.csv) and [trial exclusions](../data/sensitivity/ica_exclusions.csv) | Summary across participants and mutually exclusive reasons by original trial eligibility. The components are the union of ocular and cardiac selections. |
+| [Predictions](../data/sensitivity/ica_H2_comparison.csv) and [shuffle errors](../data/sensitivity/ica_draws.csv) | Group MAE, AI minus baseline differences, bootstrap intervals and all 4,000 group-level shuffle errors |
+| [Trajectory comparisons](../data/sensitivity/ica_H3_comparison.csv) | Paired differences, duration-adjusted HC3 intercepts, pointwise intervals and Holm corrections |
+
+SSS50 denotes the original analysis. ICA10 and ICA10_paper use the code and article settings, respectively. Run `python -B run.py statistics` to check the group summaries and recompute Holm corrections and shuffle counts. The original figures and tables retain the SSS50 results.
+
+#### Replay with local inputs
+
+Use [meg_ica.py](../scripts/meg_ica.py) with the same run list and sidecars described below. Use the original acquisition environment for raw data (MNE 1.9.0 and python-picard 0.8.1). Pin BLAS threads to one. Set the output and temporary paths to private locations. Alternatively, supply a directory with ICA10/geometry.tsv and ICA10_paper/geometry.tsv, using the same panel columns described below. Each file has 120 complete rows and positive measured durations.
+
+```bash
+python -B scripts/meg_ica.py --runs runs.txt --out outputs/ica-recordings
+python -B scripts/meg_ica.py --panels local-panels --out outputs/ica-panels
+```
+
+We used the original channel annotations and static SSS with run 01 as reference. We applied notches at 50, 100 and 150 Hz, low-pass filtering at 160 Hz and resampling to 250 Hz. We fitted Picard ICA to retention-locked epochs (−5 to +10 s) high-pass filtered at 1 Hz with a 50 pT fit rejection threshold. Parameters include 99.9% variance, decimation by four, seed 42, up to 1,500 iterations and five initial FastICA iterations. The [pipeline defaults](https://github.com/mne-tools/mne-bids-pipeline/blob/v1.7.0/mne_bids_pipeline/_config.py) supplied algorithm and seed. ECG CTPS and EOG z thresholds were 0.1 and 4. After applying ICA to the signal without the fitting high-pass filter, we screened the whole epoch at 10 pT plus the corresponding gradiometer threshold. The full button-press window had to fit inside the epoch. Trials with ambiguous retention markers were excluded by trial key. We reused the response-window geometry, calibration and tests described below.
+
+The release replay used both original local panels and compared group statistics and shuffle errors at absolute tolerance 1e-9. We did not run the entire raw recording workflow again during packaging. Individual observations, ICA solutions and recordings stay local.
 
 ### Figure 1h and Figure 3g,h
 

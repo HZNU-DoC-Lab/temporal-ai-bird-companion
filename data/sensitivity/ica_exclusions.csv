@@ -1,0 +1,15 @@
+reason,original,trials,branch
+behaviour,False,138,ICA10
+incomplete_epoch,True,25,ICA10
+response_outside_epoch,False,1,ICA10
+response_outside_epoch,True,129,ICA10
+retained,True,5253,ICA10
+threshold,False,3,ICA10
+threshold,True,312,ICA10
+behaviour,False,138,ICA10_paper
+incomplete_epoch,True,25,ICA10_paper
+response_outside_epoch,False,1,ICA10_paper
+response_outside_epoch,True,135,ICA10_paper
+retained,True,5468,ICA10_paper
+threshold,False,3,ICA10_paper
+threshold,True,91,ICA10_paper

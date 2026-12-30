@@ -44,6 +44,6 @@ The Python workflow has been executed for the release. The R script is a separat
 
 ## File checks
 
-The checks locate the required files using the inventory. To verify the archived SHA-256 values, use the [v0.1.1 source archive](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/archive/refs/tags/v0.1.1.zip) and its [manifest](../MANIFEST.csv).
+The checks locate the required files using the inventory. To verify the archived SHA-256 values, use the [v0.1.2 source archive](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/archive/refs/tags/v0.1.2.zip) and its [manifest](../MANIFEST.csv).
 
 [Commands, inputs and independent checks by analysis](analysis-reproduction.md).

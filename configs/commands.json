@@ -10,7 +10,8 @@
       "outputs/sensitivity/rate_summary.csv",
       "outputs/sensitivity/rate_tasks.csv",
       "outputs/sensitivity/permutation.csv",
-      "outputs/sensitivity/threshold_checks.csv"
+      "outputs/sensitivity/threshold_checks.csv",
+      "outputs/sensitivity/ica_checks.csv"
     ]
   },
   "verify": [

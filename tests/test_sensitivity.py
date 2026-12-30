@@ -60,3 +60,26 @@ class SensitivityTest(unittest.TestCase):
             module.pd.concat(frames).to_csv(dest / "shuffle_errors.csv", index=False)
             with self.assertRaises(ValueError):
                 module.permutations(root)
+
+    def test_ica_branch_identity(self):
+        import sys
+        import shutil
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as temp, patch.object(
+            sys, "path", [str(ROOT / "src/temporal_ai_birds"), *sys.path]
+        ):
+            root = Path(temp)
+            data = root / "data/sensitivity"
+            data.mkdir(parents=True)
+            for path in (ROOT / "data/sensitivity").glob("ica_*.csv"):
+                shutil.copyfile(path, data / path.name)
+            original = module.ica(root)
+            (root / "README.md").write_text("Independent documentation edit")
+            module.pd.testing.assert_frame_equal(module.ica(root), original)
+            file = data / "ica_draws.csv"
+            draws = module.read(file)
+            draws.loc[0, "shuffle"] = draws.loc[1, "shuffle"]
+            draws.to_csv(file, index=False)
+            with self.assertRaises(AssertionError):
+                module.ica(root)

@@ -1,7 +1,7 @@
 # Temporal AI Birds｜任务结构与时间动力学
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat)](#快速上手)
-[![Release](https://img.shields.io/badge/release-v0.1.1-286090?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1)
+[![Release](https://img.shields.io/badge/release-v0.1.2-286090?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.2)
 [![Code license](https://img.shields.io/badge/code-MIT-22863a?style=flat)](LICENSE)
 [![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-007C83?style=flat)](data/LICENSE.md)
 [![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion)
@@ -35,7 +35,7 @@
 | 任务要求能帮助预测新任务中的网络活动吗？ | 我们共评估 4,262 个 GRU 和 LSTM 模型。主分析纳入五个种子齐全的 4,160 个模型，合并两种架构拟合岭回归。等价任务整组留出，分架构评分。 | GRU 的 367 个任务组中，标准化平均绝对误差从 0.5013 降至 0.3959，在 LSTM 的 374 个任务组中从 0.6373 降至 0.4705。两种架构的每一折误差都比基线低。 |
 | 哪些特征的预测改善最大？ | 我们逐项比较六个特征，并检查没有检测到响应的任务组。 | 对神经单元在试次内依次活动的预测改善最大，GRU 和 LSTM 的误差分别下降 56.18% 和 50.74%。GRU 的边界收敛误差却上升 30.00%。未检测到响应的任务组也有总体增益。 |
 | 换一种网络结构，结果还成立吗？ | 我们在 12 个代表条件下分别拟合预测模型，比较放电率循环网络与因果时间卷积网络（TCN）。 | 放电率循环网络的误差增加 0.53%（五个种子）。TCN 的误差降低 23.39%，只测了种子 0。 |
-| 分三次计时会改变人的表现吗？ | 23 人分别复现一个或三个间隔，目标总时长依次为 1.6、2.4 和 3.6 秒。同时检查 20 人的脑磁图（MEG）。 | 分三次计时平均分别多用 249、369、430 毫秒。MEG 差异未通过 Holm 校正。 |
+| 分三次计时会改变人的表现吗？ | 23 人分别复现一个或三个间隔，目标总时长依次为 1.6、2.4 和 3.6 秒。同时检查 20 人的脑磁图（MEG）。 | 分三次计时平均分别多用 249、369、430 毫秒。原分析的 MEG 差异未通过 Holm 校正。ICA 后，1.6 秒条件下调整实际完成时间的起终点距离差异在两种梯度计阈值下均通过校正。 |
 | 人工网络中的规律能推广到脑记录吗？ | 我们将基于 575 个模型选定并冻结的高斯过程模型与均值基线比较。这项分析和主分析中的岭回归分别评估。 | 猕猴背内侧额叶皮层（DMFC）的预测误差比均值基线高 3.29%，15 人脑电（EEG）高 13.63%。探索性 EEG 和 MEG 再校准也未显示一致优势。 |
 
 我们还分析了 128 组 GRU 和 LSTM 训练对照、432 种简单机制条件、240 组时间常数扰动以及其他动物数据。各项比较的样本量与不确定性见[完整结果](docs/manuscript/RESULTS.md)和[图表索引](docs/results-map.md)。
@@ -46,7 +46,9 @@
 
 100 ms 时能检出反应的 8 个任务中，7 个在 120 ms 时序列性上升。平均增加 0.009，检出率下降 14.95 个百分点。MEG 在 3、4、5 pT 下的神经差异均未通过多重比较校正。5 pT 下，模型在可用样本中优于全部打乱结果。只比较各阈值下均符合条件的同一批 12 人时，有 104 次打乱的误差更低。
 
-[方法与 13 份新增 CSV](docs/sensitivity.md) · [逐任务变化](data/sensitivity/rate_tasks.csv) · [MEG 样本](data/sensitivity/meg_counts.csv) · [置换检验](data/sensitivity/permutation.csv)
+[方法与 20 份敏感性分析 CSV](docs/sensitivity.md) · [逐任务变化](data/sensitivity/rate_tasks.csv) · [MEG 样本](data/sensitivity/meg_counts.csv) · [置换检验](data/sensitivity/permutation.csv)
+
+[ICA 敏感性分析](docs/sensitivity.md#post-hoc-ica-sensitivity-in-supplementary-note-5) · [代码](scripts/meg_ica.py) · [模型预测](data/sensitivity/ica_H2_comparison.csv) · [轨迹差异](data/sensitivity/ica_H3_comparison.csv)
 
 ## 快速上手
 
@@ -125,13 +127,13 @@ python run.py figures --figure-python .venv-fig/bin/python
 
 ## 数据获取
 
-我们提供 185 份分析和绘图 CSV 以及 99 个图件文件。[记录来源](docs/DATA_SOURCES.md)列出了猕猴和人类原始数据的获取途径。图 1a 的[单独授权插图](docs/third-party-notices.md)未随包提供。
+我们提供 192 份分析和绘图 CSV 以及 99 个图件文件。[记录来源](docs/DATA_SOURCES.md)列出了猕猴和人类原始数据的获取途径。图 1a 的[单独授权插图](docs/third-party-notices.md)未随包提供。
 
-[下载源数据](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/plotting-data.zip) · [下载图件](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/figures.zip) · [数据来源与条款](docs/data-availability.md) · [全部下载](DOWNLOADS.md)
+[下载源数据](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/plotting-data.zip) · [下载图件](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/figures.zip) · [数据来源与条款](docs/data-availability.md) · [全部下载](DOWNLOADS.md)
 
 ## 引用
 
-引用软件时，请按 [CITATION.cff](CITATION.cff) 引用 HZNU-DoC-Lab 发布的 [v0.1.1](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1)。使用神经记录时，请同时引用[原始研究及对应数据版本](docs/DATA_SOURCES.md)。
+引用软件时，请按 [CITATION.cff](CITATION.cff) 引用 HZNU-DoC-Lab 发布的 [v0.1.2](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.2)。使用神经记录时，请同时引用[原始研究及对应数据版本](docs/DATA_SOURCES.md)。
 
 首次发布 · 2026-12-21 UTC
 

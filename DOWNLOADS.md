@@ -2,11 +2,11 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Methods](docs/methods.md) · [Figures and analyses](docs/results-map.md) · [Reproduction guide](docs/reproduction.md) · [Data sources](docs/data-availability.md) · **Downloads**
 
-## [v0.1.1](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1)
+## [v0.1.2](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.2)
 
-[Complete ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/temporal-ai-bird-companion-v0.1.1.zip) · [SHA-256](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/SHA256SUMS.txt) · [Data terms](data/LICENSE.md)
+[Complete ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/temporal-ai-bird-companion-v0.1.2.zip) · [SHA-256](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/SHA256SUMS.txt) · [Data terms](data/LICENSE.md)
 
-Source files · [plotting-data.zip](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/plotting-data.zip) · [figures.zip](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/figures.zip)
+Source files · [plotting-data.zip](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/plotting-data.zip) · [figures.zip](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/figures.zip)
 
 Extract the named ZIP and run `python -B run.py verify` from its root. SHA256SUMS.txt covers the uploaded files, excluding itself. GitHub also generates separate source archives.
 
@@ -32,11 +32,11 @@ Extract the named ZIP and run `python -B run.py verify` from its root. SHA256SUM
 
 ## Files and resources
 
-The two ZIP archives preserve figure identifiers and repository-relative paths. The plotting-data archive contains 185 numerical CSVs and three additional indexes.
+The two ZIP archives preserve figure identifiers and repository-relative paths. The plotting-data archive contains 192 numerical CSVs and three additional indexes.
 
 [Manuscript and supplementary figures](docs/paper_figures/README.md) · [Statistical review PDF reproduction](docs/publication/REVIEW.md)
 
-[Figure ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/figures.zip) · [185 CSVs and indexes ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/plotting-data.zip) · [File inventory](MANIFEST.csv)
+[Figure ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/figures.zip) · [192 CSVs and indexes ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/plotting-data.zip) · [File inventory](MANIFEST.csv)
 
 ## Manuscript figure source tables
 
@@ -276,6 +276,6 @@ The archival atlas includes seven main figures, continuation figures F4c and F5c
 
 ## Release checksums
 
-Use the [SHA-256 manifest](MANIFEST.csv) to check the files in the [v0.1.1 snapshot](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/tree/v0.1.1).
+Use the [SHA-256 manifest](MANIFEST.csv) to check the files in the [v0.1.2 snapshot](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/tree/v0.1.2).
 
 [Code license](LICENSE) · [Aggregate data and figures](data/LICENSE.md)

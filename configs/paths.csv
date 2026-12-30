@@ -446,3 +446,10 @@ data/sensitivity/meg_shuffle_check.csv,data/sensitivity/meg_shuffle_check.csv,st
 data/sensitivity/permutation.csv,data/sensitivity/permutation.csv,statistics
 data/sensitivity/rate_summary.csv,data/sensitivity/rate_summary.csv,statistics
 data/sensitivity/rate_tasks.csv,data/sensitivity/rate_tasks.csv,statistics
+data/sensitivity/ica_component_summary.csv,data/sensitivity/ica_component_summary.csv,statistics
+data/sensitivity/ica_conditions.csv,data/sensitivity/ica_conditions.csv,statistics
+data/sensitivity/ica_counts.csv,data/sensitivity/ica_counts.csv,statistics
+data/sensitivity/ica_draws.csv,data/sensitivity/ica_draws.csv,statistics
+data/sensitivity/ica_exclusions.csv,data/sensitivity/ica_exclusions.csv,statistics
+data/sensitivity/ica_H2_comparison.csv,data/sensitivity/ica_H2_comparison.csv,statistics
+data/sensitivity/ica_H3_comparison.csv,data/sensitivity/ica_H3_comparison.csv,statistics
