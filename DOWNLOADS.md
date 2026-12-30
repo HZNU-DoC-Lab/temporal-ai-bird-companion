@@ -2,23 +2,41 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [Methods](docs/methods.md) · [Figures and analyses](docs/results-map.md) · [Reproduction guide](docs/reproduction.md) · [Data sources](docs/data-availability.md) · **Downloads**
 
-## [v0.1.0](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.0)
+## [v0.1.1](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1)
 
-[Complete ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/temporal-ai-bird-companion-v0.1.0.zip) · [SHA-256](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/SHA256SUMS.txt) · [Data terms](data/LICENSE.md)
+[Complete ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/temporal-ai-bird-companion-v0.1.1.zip) · [SHA-256](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/SHA256SUMS.txt) · [Data terms](data/LICENSE.md)
 
-Source files · [plotting-data.zip](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/plotting-data.zip) · [figures.zip](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/figures.zip)
+Source files · [plotting-data.zip](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/plotting-data.zip) · [figures.zip](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/figures.zip)
 
 Extract the named ZIP and run `python -B run.py verify` from its root. SHA256SUMS.txt covers the uploaded files, excluding itself. GitHub also generates separate source archives.
 
 解压本版完整 ZIP，在根目录运行 `python -B run.py verify`。摘要清单覆盖上传附件，不含自身。GitHub 自动生成的源码包单独提供。
 
+## Sensitivity analyses
+
+[Methods and units](docs/sensitivity.md) · This edition includes MEG threshold results. Check SHA256SUMS.txt to distinguish it from the withdrawn build with the same version number.
+
+- [meg_complete_H3.csv](data/sensitivity/meg_complete_H3.csv)
+- [meg_complete_people.csv](data/sensitivity/meg_complete_people.csv)
+- [meg_conditions.csv](data/sensitivity/meg_conditions.csv)
+- [meg_counts.csv](data/sensitivity/meg_counts.csv)
+- [meg_draws.csv](data/sensitivity/meg_draws.csv)
+- [meg_forecasts.csv](data/sensitivity/meg_forecasts.csv)
+- [meg_H2_comparison.csv](data/sensitivity/meg_H2_comparison.csv)
+- [meg_H3_comparison.csv](data/sensitivity/meg_H3_comparison.csv)
+- [meg_peak_quantiles.csv](data/sensitivity/meg_peak_quantiles.csv)
+- [meg_shuffle_check.csv](data/sensitivity/meg_shuffle_check.csv)
+- [permutation.csv](data/sensitivity/permutation.csv)
+- [rate_summary.csv](data/sensitivity/rate_summary.csv)
+- [rate_tasks.csv](data/sensitivity/rate_tasks.csv)
+
 ## Files and resources
 
-The two ZIP archives preserve figure identifiers and repository-relative paths. The plotting-data archive contains 172 numerical CSVs and three additional indexes.
+The two ZIP archives preserve figure identifiers and repository-relative paths. The plotting-data archive contains 185 numerical CSVs and three additional indexes.
 
 [Manuscript and supplementary figures](docs/paper_figures/README.md) · [Statistical review PDF reproduction](docs/publication/REVIEW.md)
 
-[Figure ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/figures.zip) · [172 CSVs and indexes ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/plotting-data.zip) · [File inventory](MANIFEST.csv)
+[Figure ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/figures.zip) · [185 CSVs and indexes ZIP](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/plotting-data.zip) · [File inventory](MANIFEST.csv)
 
 ## Manuscript figure source tables
 
@@ -258,6 +276,6 @@ The archival atlas includes seven main figures, continuation figures F4c and F5c
 
 ## Release checksums
 
-Use the [SHA-256 manifest](MANIFEST.csv) to check the files in the [v0.1.0 snapshot](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/tree/v0.1.0).
+Use the [SHA-256 manifest](MANIFEST.csv) to check the files in the [v0.1.1 snapshot](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/tree/v0.1.1).
 
 [Code license](LICENSE) · [Aggregate data and figures](data/LICENSE.md)

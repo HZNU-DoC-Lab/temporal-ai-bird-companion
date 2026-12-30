@@ -4,7 +4,7 @@ title: "Temporal AI Birds"
 type: software
 authors:
   - name: "HZNU-DoC-Lab"
-version: "0.1.0"
-date-released: 2026-12-29
+version: "0.1.1"
+date-released: 2026-12-30
 repository-code: "https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion"
 license: MIT

@@ -1,7 +1,7 @@
 # Temporal AI Birds｜任务结构与时间动力学
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat)](#快速上手)
-[![Release](https://img.shields.io/badge/release-v0.1.0-286090?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.0)
+[![Release](https://img.shields.io/badge/release-v0.1.1-286090?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1)
 [![Code license](https://img.shields.io/badge/code-MIT-22863a?style=flat)](LICENSE)
 [![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-007C83?style=flat)](data/LICENSE.md)
 [![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion)
@@ -41,6 +41,12 @@
 我们还分析了 128 组 GRU 和 LSTM 训练对照、432 种简单机制条件、240 组时间常数扰动以及其他动物数据。各项比较的样本量与不确定性见[完整结果](docs/manuscript/RESULTS.md)和[图表索引](docs/results-map.md)。
 
 [研究细节与补充结果](docs/analysis-guide.zh-CN.md)
+
+### 敏感性分析
+
+100 ms 时能检出反应的 8 个任务中，7 个在 120 ms 时序列性上升。平均增加 0.009，检出率下降 14.95 个百分点。MEG 在 3、4、5 pT 下的神经差异均未通过多重比较校正。5 pT 下，模型在可用样本中优于全部打乱结果。只比较各阈值下均符合条件的同一批 12 人时，有 104 次打乱的误差更低。
+
+[方法与 13 份新增 CSV](docs/sensitivity.md) · [逐任务变化](data/sensitivity/rate_tasks.csv) · [MEG 样本](data/sensitivity/meg_counts.csv) · [置换检验](data/sensitivity/permutation.csv)
 
 ## 快速上手
 
@@ -119,13 +125,13 @@ python run.py figures --figure-python .venv-fig/bin/python
 
 ## 数据获取
 
-我们提供 172 份分析和绘图 CSV 以及 99 个图件文件。[记录来源](docs/DATA_SOURCES.md)列出了猕猴和人类原始数据的获取途径。图 1a 的[单独授权插图](docs/third-party-notices.md)未随包提供。
+我们提供 185 份分析和绘图 CSV 以及 99 个图件文件。[记录来源](docs/DATA_SOURCES.md)列出了猕猴和人类原始数据的获取途径。图 1a 的[单独授权插图](docs/third-party-notices.md)未随包提供。
 
-[下载源数据](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/plotting-data.zip) · [下载图件](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/figures.zip) · [数据来源与条款](docs/data-availability.md) · [全部下载](DOWNLOADS.md)
+[下载源数据](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/plotting-data.zip) · [下载图件](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/figures.zip) · [数据来源与条款](docs/data-availability.md) · [全部下载](DOWNLOADS.md)
 
 ## 引用
 
-引用软件时，请按 [CITATION.cff](CITATION.cff) 引用 HZNU-DoC-Lab 发布的 [v0.1.0](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.0)。使用神经记录时，请同时引用[原始研究及对应数据版本](docs/DATA_SOURCES.md)。
+引用软件时，请按 [CITATION.cff](CITATION.cff) 引用 HZNU-DoC-Lab 发布的 [v0.1.1](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1)。使用神经记录时，请同时引用[原始研究及对应数据版本](docs/DATA_SOURCES.md)。
 
 首次发布 · 2026-12-21 UTC
 

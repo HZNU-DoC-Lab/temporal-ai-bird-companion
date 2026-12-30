@@ -1,7 +1,7 @@
 # Temporal AI Birds: task structure and temporal dynamics
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat)](#getting-started)
-[![Release](https://img.shields.io/badge/release-v0.1.0-286090?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.0)
+[![Release](https://img.shields.io/badge/release-v0.1.1-286090?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1)
 [![Code license](https://img.shields.io/badge/code-MIT-22863a?style=flat)](LICENSE)
 [![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-007C83?style=flat)](data/LICENSE.md)
 [![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion)
@@ -42,6 +42,12 @@ The study also reports 128 GRU/LSTM control positions, 432 simple mechanisms, 24
 
 [Study details and supplementary results](docs/analysis-guide.md)
 
+### Sensitivity analyses
+
+Among the eight tasks with detectable responses at 100 ms, seven showed increased sequentiality at 120 ms. The mean increase was 0.009 while detection fell by 14.95 percentage points. The MEG comparisons remained inconclusive after correction at 3, 4 and 5 pT. At 5 pT the calibrated model beat all shuffles in the available sample, but 104 shuffles performed better in the same 12 participants across thresholds.
+
+[Methods and 13 new CSV files](docs/sensitivity.md) · [Task contrasts](data/sensitivity/rate_tasks.csv) · [MEG coverage](data/sensitivity/meg_counts.csv) · [Permutation tests](data/sensitivity/permutation.csv)
+
 ## Getting started
 
 ### Environment and commands
@@ -56,7 +62,7 @@ python run.py statistics
 
 ### Expected output
 
-The commands check the file manifest and report results for 140 plotting tables and 32 original panels. Each run prints its directory under `outputs/`. The statistics command [replays the 1,000 task shuffles for Figure 1h](src/temporal_ai_birds/analysis/task_shuffles.py) and writes the errors and summary to `outputs/shuffles/` inside that run directory.
+The commands check the file manifest and report results for 140 plotting tables and 32 original panels. The 13 sensitivity tables include group-level shuffle errors and frozen model forecasts. Each run prints its directory under `outputs/`. The statistics command [replays the 1,000 task shuffles for Figure 1h](src/temporal_ai_birds/analysis/task_shuffles.py) and writes the errors and summary to `outputs/shuffles/` inside that run directory.
 
 ### Redraw the manuscript figures
 
@@ -119,13 +125,13 @@ To run all three steps together, use `python run.py reproduce --figure-python .v
 
 ## Data availability
 
-We provide 172 CSV files for the analyses and plots, along with 99 figure files. The [recording guide](docs/DATA_SOURCES.md) links to the original macaque and human datasets. The [separately licensed illustration](docs/third-party-notices.md) in Fig. 1a is omitted.
+We provide 185 CSV files for the analyses and plots, along with 99 figure files. The [recording guide](docs/DATA_SOURCES.md) links to the original macaque and human datasets. The [separately licensed illustration](docs/third-party-notices.md) in Fig. 1a is omitted.
 
-[Download Source Data](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/plotting-data.zip) · [Download figures](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.0/figures.zip) · [Data sources and terms](docs/data-availability.md) · [All downloads](DOWNLOADS.md)
+[Download Source Data](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/plotting-data.zip) · [Download figures](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.1/figures.zip) · [Data sources and terms](docs/data-availability.md) · [All downloads](DOWNLOADS.md)
 
 ## Citation
 
-For the software, cite HZNU-DoC-Lab, [v0.1.0](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.0), using [CITATION.cff](CITATION.cff). When using the recordings, also cite the [original studies and data releases](docs/DATA_SOURCES.md).
+For the software, cite HZNU-DoC-Lab, [v0.1.1](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1), using [CITATION.cff](CITATION.cff). When using the recordings, also cite the [original studies and data releases](docs/DATA_SOURCES.md).
 
 First release · 2026-12-21 UTC
 

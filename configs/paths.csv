@@ -133,7 +133,7 @@ development/config/study.yaml,src/temporal_ai_birds/development/config/study.yam
 development/scripts/calibrate_transfer.py,src/temporal_ai_birds/development/scripts/calibrate_transfer.py,
 development/scripts/compute_geometry.py,src/temporal_ai_birds/development/scripts/compute_geometry.py,
 development/scripts/evaluate_network.py,src/temporal_ai_birds/development/scripts/evaluate_network.py,
-development/scripts/meg_duration.py,src/temporal_ai_birds/development/scripts/meg_duration.py,
+development/scripts/meg_duration.py,src/temporal_ai_birds/development/scripts/meg_duration.py,statistics
 development/scripts/run_benchmark.py,src/temporal_ai_birds/development/scripts/run_benchmark.py,
 development/scripts/train_network.py,src/temporal_ai_birds/development/scripts/train_network.py,
 development/src/timing_geometry/__init__.py,src/temporal_ai_birds/development/src/timing_geometry/__init__.py,
@@ -432,3 +432,17 @@ development/scripts/verify_stage3_inputs.py,src/temporal_ai_birds/development/sc
 development/src/timing_geometry/artifact_inputs.py,src/temporal_ai_birds/development/src/timing_geometry/artifact_inputs.py,
 check_sensitivity.py,src/check_sensitivity.py,statistics
 research/task_shuffles.py,src/temporal_ai_birds/analysis/task_shuffles.py,statistics
+sensitivity.py,src/temporal_ai_birds/analysis/sensitivity.py,statistics
+data/sensitivity/meg_complete_H3.csv,data/sensitivity/meg_complete_H3.csv,statistics
+data/sensitivity/meg_complete_people.csv,data/sensitivity/meg_complete_people.csv,statistics
+data/sensitivity/meg_conditions.csv,data/sensitivity/meg_conditions.csv,statistics
+data/sensitivity/meg_counts.csv,data/sensitivity/meg_counts.csv,statistics
+data/sensitivity/meg_draws.csv,data/sensitivity/meg_draws.csv,statistics
+data/sensitivity/meg_forecasts.csv,data/sensitivity/meg_forecasts.csv,statistics
+data/sensitivity/meg_H2_comparison.csv,data/sensitivity/meg_H2_comparison.csv,statistics
+data/sensitivity/meg_H3_comparison.csv,data/sensitivity/meg_H3_comparison.csv,statistics
+data/sensitivity/meg_peak_quantiles.csv,data/sensitivity/meg_peak_quantiles.csv,statistics
+data/sensitivity/meg_shuffle_check.csv,data/sensitivity/meg_shuffle_check.csv,statistics
+data/sensitivity/permutation.csv,data/sensitivity/permutation.csv,statistics
+data/sensitivity/rate_summary.csv,data/sensitivity/rate_summary.csv,statistics
+data/sensitivity/rate_tasks.csv,data/sensitivity/rate_tasks.csv,statistics

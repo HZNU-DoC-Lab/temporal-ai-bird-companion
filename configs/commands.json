@@ -6,7 +6,11 @@
     "statistics": [
       "outputs/grid/comparison.csv",
       "outputs/shuffles/F1_shuffle.csv",
-      "outputs/shuffles/shuffle_errors.csv"
+      "outputs/shuffles/shuffle_errors.csv",
+      "outputs/sensitivity/rate_summary.csv",
+      "outputs/sensitivity/rate_tasks.csv",
+      "outputs/sensitivity/permutation.csv",
+      "outputs/sensitivity/threshold_checks.csv"
     ]
   },
   "verify": [
@@ -53,6 +57,13 @@
         "outputs/shuffles",
         "--reference",
         "visualization/source/F1_shuffle.csv"
+      ]
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "sensitivity.py"
       ]
     }
   ],
