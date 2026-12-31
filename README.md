@@ -1,7 +1,7 @@
 # Temporal AI Birds: task structure and temporal dynamics
 
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat)](#getting-started)
-[![Release](https://img.shields.io/badge/release-v0.1.2-286090?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.2)
+[![Release](https://img.shields.io/badge/release-v0.1.3-286090?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.3)
 [![Code license](https://img.shields.io/badge/code-MIT-22863a?style=flat)](LICENSE)
 [![Data license](https://img.shields.io/badge/data-CC%20BY%204.0-007C83?style=flat)](data/LICENSE.md)
 [![Repository size](https://img.shields.io/github/repo-size/HZNU-DoC-Lab/temporal-ai-bird-companion?style=flat)](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion)
@@ -35,7 +35,7 @@ We held out groups of equivalent tasks together and tested each architecture sep
 | Do task demands help predict activity on new tasks? | Of 4,262 GRU and LSTM models evaluated, 4,160 had complete five-seed coverage. We fitted ridge regression across both architectures, held equivalent tasks out together and scored each architecture separately. | Standardised mean absolute error fell from 0.5013 to 0.3959 across 367 GRU task groups and from 0.6373 to 0.4705 across 374 LSTM groups. Error fell in all five folds for both architectures. |
 | Which features became easier to predict? | We compared the six activity features separately and also examined task groups with no detected responses. | Whole-trial sequentiality showed the largest gains. Error fell by 56.18% in GRUs and 50.74% in LSTMs. GRU boundary convergence error rose by 30.00%. The overall gain persisted in groups without detected responses. |
 | Does the gain extend to other architectures? | We fitted separate predictors for each architecture on 12 representative conditions, including rate RNNs and a causal temporal convolutional network (TCN). | Error rose by 0.53% for rate RNNs across five seeds. It fell by 23.39% for the TCN, evaluated only at seed 0. |
-| Does splitting an interval change human timing? | Twenty-three people reproduced one or three intervals with matched totals of 1.6, 2.4 and 3.6 seconds. We also examined magnetoencephalography (MEG) in 20 people. | Reproducing three intervals took an extra 249, 369 and 430 ms on average, respectively. The original MEG differences did not survive Holm correction. After ICA, the duration-adjusted endpoint difference at 1.6 s survived correction under both gradiometer settings. |
+| Does splitting an interval change human timing? | Twenty-three people reproduced one or three intervals with matched totals of 1.6, 2.4 and 3.6 seconds. We also examined magnetoencephalography (MEG) in 20 people. | Reproducing three intervals took an extra 249, 369 and 430 ms on average, respectively. The original MEG differences did not survive Holm correction. After ICA, the duration-adjusted endpoint difference at 1.6 s survived Holm correction across 144 tests under both gradiometer settings. The unadjusted contrasts did not. |
 | Do predictions transfer to neural recordings? | We compared a frozen Gaussian process mapping selected on an earlier set of 575 models with a mean baseline. We evaluated this mapping separately from the main ridge analysis. | Error exceeded the mean baseline by 3.29% in macaque dorsomedial frontal cortex (DMFC) and 13.63% in human EEG from 15 people. Exploratory EEG and MEG recalibration gave little consistent advantage. |
 
 The study also reports 128 GRU/LSTM control positions, 432 simple mechanisms, 240 representative rate-network perturbations and complementary animal analyses. See the [study results by stage](docs/manuscript/RESULTS.md) and [figure-to-result map](docs/results-map.md) for denominators, effect sizes and uncertainty.
@@ -49,6 +49,8 @@ Among the eight tasks with detectable responses at 100 ms, seven showed increase
 [Methods and 20 sensitivity CSV files](docs/sensitivity.md) · [Task contrasts](data/sensitivity/rate_tasks.csv) · [MEG coverage](data/sensitivity/meg_counts.csv) · [Permutation tests](data/sensitivity/permutation.csv)
 
 [ICA analysis](docs/sensitivity.md#post-hoc-ica-sensitivity-in-supplementary-note-5) · [Code](scripts/meg_ica.py) · [Predictions](data/sensitivity/ica_H2_comparison.csv) · [Endpoint contrasts](data/sensitivity/ica_H3_comparison.csv)
+
+At 1.6 s the estimated differences remained positive in all 40 refits. Only three people per setting took no extra time for three intervals. [All 144 comparisons](data/sensitivity/meg_holm144.csv) · [Leave-one-participant-out summary](data/sensitivity/ica_loo.csv)
 
 ## Getting started
 
@@ -64,7 +66,7 @@ python run.py statistics
 
 ### Expected output
 
-The commands check the file manifest and report results for 140 plotting tables and 32 original panels. The 20 sensitivity tables include group-level shuffle errors and frozen model forecasts. Each run prints its directory under `outputs/`. The statistics command [replays the 1,000 task shuffles for Figure 1h](src/temporal_ai_birds/analysis/task_shuffles.py) and writes the errors and summary to `outputs/shuffles/` inside that run directory.
+The commands check the file manifest and report results for 140 plotting tables and 32 original panels. The 22 sensitivity tables include group-level shuffle errors and frozen model forecasts. Each run prints its directory under `outputs/`. The statistics command [replays the 1,000 task shuffles for Figure 1h](src/temporal_ai_birds/analysis/task_shuffles.py) and writes the errors and summary to `outputs/shuffles/` inside that run directory.
 
 ### Redraw the manuscript figures
 
@@ -127,13 +129,13 @@ To run all three steps together, use `python run.py reproduce --figure-python .v
 
 ## Data availability
 
-We provide 192 CSV files for the analyses and plots, along with 99 figure files. The [recording guide](docs/DATA_SOURCES.md) links to the original macaque and human datasets. The [separately licensed illustration](docs/third-party-notices.md) in Fig. 1a is omitted.
+We provide 194 CSV files for the analyses and plots, along with 99 figure files. The [recording guide](docs/DATA_SOURCES.md) links to the original macaque and human datasets. The [separately licensed illustration](docs/third-party-notices.md) in Fig. 1a is omitted.
 
-[Download Source Data](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/plotting-data.zip) · [Download figures](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/figures.zip) · [Data sources and terms](docs/data-availability.md) · [All downloads](DOWNLOADS.md)
+[Download Source Data](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.3/plotting-data.zip) · [Download figures](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.3/figures.zip) · [Data sources and terms](docs/data-availability.md) · [All downloads](DOWNLOADS.md)
 
 ## Citation
 
-For the software, cite HZNU-DoC-Lab, [v0.1.2](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.2), using [CITATION.cff](CITATION.cff). When using the recordings, also cite the [original studies and data releases](docs/DATA_SOURCES.md).
+For the software, cite HZNU-DoC-Lab, [v0.1.3](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.3), using [CITATION.cff](CITATION.cff). When using the recordings, also cite the [original studies and data releases](docs/DATA_SOURCES.md).
 
 First release · 2026-12-21 UTC
 

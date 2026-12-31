@@ -10,7 +10,7 @@ The released [CSV index](../data/aggregates/figures/index.csv) lists 140 files w
 
 The [current manuscript figure map](paper_figures/README.md) identifies the source tables for each main and supplementary data figure. The archival statistical atlas is documented separately. Figure 1a awaits publication permission.
 
-The archive also includes [20 sensitivity tables](sensitivity.md), bringing the total to 192 numerical CSV files plus three indexes.
+The archive also includes [22 sensitivity tables](sensitivity.md), bringing the total to 194 numerical CSV files plus three indexes.
 
 ## Recording sources
 
@@ -18,4 +18,4 @@ Human and animal recordings used in the study are available from the identified 
 
 ## Downloads
 
-[Plotting CSV archive](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/plotting-data.zip) · [Figure archive](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.2/figures.zip) · [Individual files](../DOWNLOADS.md) · [File hashes](../MANIFEST.csv).
+[Plotting CSV archive](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.3/plotting-data.zip) · [Figure archive](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/download/v0.1.3/figures.zip) · [Individual files](../DOWNLOADS.md) · [File hashes](../MANIFEST.csv).

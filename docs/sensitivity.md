@@ -4,13 +4,13 @@
 
 ## What changed
 
-Version v0.1.2 adds two post hoc ICA variants to the [v0.1.1 analyses](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1). The original figures and the earlier releases remain unchanged.
+Version v0.1.3 adds an analysis of participant influence and a correction across preprocessing procedures. Version v0.1.2 added two post hoc ICA variants to the [v0.1.1 analyses](https://github.com/HZNU-DoC-Lab/temporal-ai-bird-companion/releases/tag/v0.1.1). The original figures and the earlier releases remain unchanged.
 
 ### Post hoc ICA sensitivity in Supplementary Note 5
 
 We used the same 20 participants and eight runs per participant in both variants. The [published study](https://doi.org/10.1016/j.isci.2025.114212) describes a 20,000 fT/cm gradiometer threshold. The [configuration](https://osf.io/p6m7s/) specifies 2,000 fT/cm. We reused one ICA solution per participant. The two settings retained 5,253 trials (code) and 5,468 (article), respectively, versus 5,719 in the original analysis. All participants contributed to every condition.
 
-At 1.6 s, the three-minus-one endpoint distance estimated at equal reproduction time was 0.582 or 0.625 (Holm P = 0.00059 or 0.00571 across 24 comparisons per procedure). Neither unadjusted comparison survived correction. At 2.4 s the article setting gave P = 0.0379 within the 12 adjusted tests and 0.0792 across 24. Corrections were separate for each preprocessing procedure. At 1.6 s only three people per ICA variant had a non-positive difference in response time. The number of presses also varied with interval count. Changes in filtering and epoch selection accompany ICA. These analyses share the same participants and do not independently replicate the effect.
+At 1.6 s, the three-minus-one endpoint distance estimated at equal reproduction time was 0.582 or 0.625 (Holm P = 0.00059 or 0.00571 across 24 comparisons per procedure). Neither unadjusted comparison survived correction. At 2.4 s the article setting gave P = 0.0379 within the 12 adjusted tests and 0.0792 across 24. These P values use separate corrections for each procedure. At 1.6 s only three people per ICA variant had a non-positive difference in response time. The number of presses also varied with interval count. Changes in filtering and epoch selection accompany ICA. These analyses share the same participants and do not independently replicate the effect.
 
 Neither calibrated model beat the total-duration or mean baseline. Of the 1,000 calibrated shuffles, 118 and 164 had lower error than the model. In both variants all 1,000 uncalibrated shuffles had lower error than the frozen model.
 
@@ -24,6 +24,14 @@ Neither calibrated model beat the total-duration or mean baseline. Of the 1,000 
 SSS50 denotes the original analysis. ICA10 and ICA10_paper use the code and article settings, respectively. Run `python -B run.py statistics` to check the group summaries and recompute Holm corrections and shuffle counts. The original figures and tables retain the SSS50 results.
 
 #### Replay with local inputs
+
+### Combined correction and participant influence
+
+Run `python -B run.py statistics` from the repository root. The [combined table](../data/sensitivity/meg_holm144.csv) is recomputed from unadjusted two-sided P values in [four magnetometer thresholds](../data/sensitivity/meg_H3_comparison.csv) and [two ICA variants](../data/sensitivity/ica_H3_comparison.csv). The duplicate 50 pT reference is checked and counted once. Each procedure contributes three durations, four features and two tests. The two duration-adjusted endpoint contrasts at 1.6 s passed Holm correction across all 144 tests (P = 0.00352 and 0.0340). All paired contrasts without adjustment for reproduction time fell short.
+
+The [deletion summary](../data/sensitivity/ica_loo.csv) reports one row per ICA setting. The public statistics command checks summary consistency. To refit the regressions, use either command for the local ICA panels or recordings below. For each setting, omit each of the 20 paired observations once. Regress three-minus-one endpoint distance on the corresponding difference in reproduction time. Estimate the intercept and a pointwise two-sided 95% interval using HC3 standard errors and 17 degrees of freedom. The refits are influence diagnostics outside the full-sample Holm family. No participant identifiers or individual estimates are included.
+
+The intercepts ranged from 0.513 to 0.620 at 2,000 fT/cm and 0.560 to 0.722 at 20,000 fT/cm. All pointwise intervals excluded zero. The columns low_min and high_max give the extreme interval bounds across refits. The signed shift uses the refit with the largest absolute change from the full estimate. The nonpositive counts refer to participants whose three-interval response took no extra time, before and after that omission.
 
 Use [meg_ica.py](../scripts/meg_ica.py) with the same run list and sidecars described below. Use the original acquisition environment for raw data (MNE 1.9.0 and python-picard 0.8.1). Pin BLAS threads to one. Set the output and temporary paths to private locations. Alternatively, supply a directory with ICA10/geometry.tsv and ICA10_paper/geometry.tsv, using the same panel columns described below. Each file has 120 complete rows and positive measured durations.
 

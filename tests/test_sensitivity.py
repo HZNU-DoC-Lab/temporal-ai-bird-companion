@@ -1,4 +1,5 @@
 """Exercise the released aggregates without access to individual recordings."""
+
 import importlib.util
 from pathlib import Path
 import tempfile
@@ -13,6 +14,41 @@ SPEC.loader.exec_module(module)
 
 
 class SensitivityTest(unittest.TestCase):
+    def test_full_meg_family(self):
+        import shutil
+        import sys
+        from unittest.mock import patch
+
+        with (
+            tempfile.TemporaryDirectory() as folder,
+            patch.object(sys, "path", [str(ROOT / "src/temporal_ai_birds"), *sys.path]),
+        ):
+            root = Path(folder)
+            dest = root / "data/sensitivity"
+            dest.mkdir(parents=True)
+            for name in (
+                "meg_H3_comparison",
+                "ica_H3_comparison",
+                "meg_holm144",
+                "ica_loo",
+            ):
+                shutil.copyfile(
+                    ROOT / "data/sensitivity" / (name + ".csv"), dest / (name + ".csv")
+                )
+            expected = module.combined_meg(root)
+            path = dest / "ica_H3_comparison.csv"
+            rows = module.read(path).iloc[::-1].copy()
+            rows.to_csv(path, index=False)
+            self.assertEqual(len(expected), 144)
+            module.same(expected.holm144, module.combined_meg(root).holm144)
+            rows.iloc[1:].to_csv(path, index=False)
+            with self.assertRaises((ValueError, AssertionError)):
+                module.combined_meg(root)
+            rows.loc[rows.branch == "SSS50", "p"] = 0
+            rows.to_csv(path, index=False)
+            with self.assertRaises(AssertionError):
+                module.combined_meg(root)
+
     def test_panel_alignment(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -66,8 +102,9 @@ class SensitivityTest(unittest.TestCase):
         import shutil
         from unittest.mock import patch
 
-        with tempfile.TemporaryDirectory() as temp, patch.object(
-            sys, "path", [str(ROOT / "src/temporal_ai_birds"), *sys.path]
+        with (
+            tempfile.TemporaryDirectory() as temp,
+            patch.object(sys, "path", [str(ROOT / "src/temporal_ai_birds"), *sys.path]),
         ):
             root = Path(temp)
             data = root / "data/sensitivity"

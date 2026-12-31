@@ -11,7 +11,8 @@
       "outputs/sensitivity/rate_tasks.csv",
       "outputs/sensitivity/permutation.csv",
       "outputs/sensitivity/threshold_checks.csv",
-      "outputs/sensitivity/ica_checks.csv"
+      "outputs/sensitivity/ica_checks.csv",
+      "outputs/sensitivity/meg_holm144.csv"
     ]
   },
   "verify": [

@@ -284,6 +284,85 @@ def ica(root):
     return pd.DataFrame(rows)
 
 
+def combined_meg(root):
+    """Correct the six full-sample families once, using raw two-sided probabilities."""
+    from development.scripts.meg_duration import holm, METRICS
+    from itertools import product
+
+    data = root / "data/sensitivity"
+    threshold = read(data / "meg_H3_comparison.csv")
+    ica_frames = read(data / "ica_H3_comparison.csv")
+    keys = ["total", "metric", "mode"]
+    original = threshold.loc[threshold.pT.eq(50)].drop(columns="pT")
+    repeat = ica_frames.loc[ica_frames.branch.eq("SSS50")].drop(columns="branch")
+    pd.testing.assert_frame_equal(
+        original.set_index(keys).sort_index(),
+        repeat.set_index(keys).sort_index(),
+        rtol=0,
+        atol=1e-10,
+        check_dtype=False,
+    )
+    joined = pd.concat(
+        [
+            threshold.rename(columns={"pT": "branch"}).assign(
+                branch=threshold.pT.astype(str)
+            ),
+            ica_frames[ica_frames.branch != "SSS50"],
+        ],
+        ignore_index=True,
+    )
+    keys = ["branch"] + keys
+    expected = set(
+        product(
+            ["50", "3", "4", "5", "ICA10", "ICA10_paper"],
+            [1.6, 2.4, 3.6],
+            METRICS,
+            ["paired", "duration_HC3"],
+        )
+    )
+    if joined.duplicated(keys).any() or set(joined.set_index(keys).index) != expected:
+        raise ValueError("Missing, duplicate or unexpected MEG comparison")
+    joined["holm144"] = holm(joined.p)
+    ref = read(data / "meg_holm144.csv")
+    pd.testing.assert_frame_equal(
+        joined.set_index(keys).sort_index(),
+        ref.set_index(keys).sort_index(),
+        check_dtype=False,
+        atol=1e-10,
+        rtol=0,
+    )
+    # The aggregate checks below do not refit participant-level regressions.
+    loo = read(data / "ica_loo.csv").set_index("branch").sort_index()
+    full = (
+        joined.loc[
+            (joined.total == 1.6)
+            & (joined.metric == "window_endpoint_distance")
+            & (joined["mode"] == "duration_HC3")
+            & joined.branch.isin(["ICA10", "ICA10_paper"])
+        ]
+        .set_index("branch")
+        .sort_index()
+    )
+    if (
+        not loo.index.equals(full.index)
+        or not loo.total.eq(1.6).all()
+        or not loo.refits.eq(full.n).all()
+        or not loo.nonpositive_full.eq(full.nonpositive).all()
+        or not loo.positive.between(0, loo.refits).all()
+        or not loo.ci_positive.between(0, loo.positive).all()
+        or not (loo.low_min.gt(0) == loo.ci_positive.eq(loo.refits)).all()
+        or not (loo.effect_min <= loo.effect_max).all()
+    ):
+        raise ValueError("Inconsistent 1.6 s case-deletion summary")
+    same(loo.full, full.effect)
+    same(
+        loo.max_abs_shift,
+        np.maximum(abs(loo.effect_min - loo.full), abs(loo.effect_max - loo.full)),
+    )
+    same(loo.signed_shift.abs(), loo.max_abs_shift)
+    return joined.sort_values("p")
+
+
 def main():
     root = Path.cwd()
     out = root / "outputs/sensitivity"
@@ -297,6 +376,15 @@ def main():
             print(frame.to_string(index=False))
     summary = meg(root)
     checks = ica(root)
+    combined = combined_meg(root)
+    combined.to_csv(out / "meg_holm144.csv", index=False)
+    print(
+        "Holm across MEG procedures:",
+        len(combined),
+        "tests,",
+        int((combined.holm144 < 0.05).sum()),
+        "below 0.05",
+    )
     checks.to_csv(out / "ica_checks.csv", index=False)
     print(checks.to_string(index=False))
     summary.to_csv(out / "threshold_checks.csv", index=False)

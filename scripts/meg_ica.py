@@ -271,6 +271,41 @@ def check(data, name, keys, out):
     data.to_csv(out / f"ica_{name}.csv", index=False)
 
 
+def deletion_summary(differences, branch):
+    """Refit the 1.6 s endpoint regression after omitting each paired observation."""
+    from meg_duration import estimate
+
+    pairs = differences[differences.total == 1.6].sort_values("subject")
+    if len(pairs) != 20 or pairs.subject.nunique() != len(pairs):
+        raise ValueError("Expected 20 unique pairs at 1.6 s")
+    x = pairs.seconds.to_numpy()
+    y = pairs.window_endpoint_distance.to_numpy()
+    full = estimate(y, x)["effect"]
+    fits = pd.DataFrame(
+        [estimate(np.delete(y, j), np.delete(x, j)) for j in range(len(pairs))]
+    )
+    changes = fits.effect - full
+    j = changes.abs().idxmax()
+    return dict(
+        branch=branch,
+        total=1.6,
+        full=full,
+        refits=len(fits),
+        positive=int((fits.effect > 0).sum()),
+        ci_positive=int((fits.low > 0).sum()),
+        effect_min=fits.effect.min(),
+        effect_max=fits.effect.max(),
+        low_min=fits.low.min(),
+        high_max=fits.high.max(),
+        nominal_p_min=fits.p.min(),
+        nominal_p_max=fits.p.max(),
+        max_abs_shift=abs(changes[j]),
+        signed_shift=changes[j],
+        nonpositive_full=int((x <= 0).sum()),
+        nonpositive_left=int((np.delete(x, j) <= 0).sum()),
+    )
+
+
 def evaluate(panels, out):
     forecasts = pd.read_csv(DATA / "meg_forecasts.csv", float_precision="round_trip")
     tables = defaultdict(list)
@@ -302,7 +337,8 @@ def evaluate(panels, out):
         )
         tables["conditions"].append(cells.assign(branch=branch))
         scores, draws = score(v, forecasts)
-        _, stats = analyze(v)
+        differences, stats = analyze(v)
+        tables["loo"].append(pd.DataFrame([deletion_summary(differences, branch)]))
         for name, table in [
             ("H2_comparison", scores),
             ("H3_comparison", stats),
@@ -314,6 +350,7 @@ def evaluate(panels, out):
         ("H2_comparison", ["mode"]),
         ("H3_comparison", ["mode", "metric", "total"]),
         ("draws", ["mode", "shuffle"]),
+        ("loo", ["total"]),
     ]:
         frame = pd.concat(tables[name], ignore_index=True)
         check(frame, name, ["branch"] + keys, out)
